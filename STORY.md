@@ -11,6 +11,9 @@
 
 - Cap 3, rama B (PRUEBA, no programado; cap3b/cap3b_anim.mp4): Matías dispara solo y mete el gol, pero nadie celebra; Santi: "Lindo gol. Para ti solito."; Carolina: "no solo miro goles"; llamada: la abuela tuvo un mareo, ya está bien, pregunta por él. Objeto: la notica. Decisión: A) se queda a la prueba final  B) regresa a Medellín con su abuela.
 
+## Intro de resumen (desde el cap 2)
+Cada capítulo (menos el 1) empieza con 5-6 s: "Ayer tú decidiste. Ganó la opción X: <qué pasó>" (tools/recap_intro.py). Se genera y se antepone con concat -c copy antes de subir. Cap 2 final: cap2/cap2_anim_v3.mp4 (con intro).
+
 ## Hilos abiertos (la opción NO elegida sigue viva)
 Regla: cada decisión deja una consecuencia pendiente de la rama descartada. Antes de escribir un capítulo, revisar esta lista y hacer que al menos un hilo avance, se mencione o pese en la escena. Cerrar un hilo solo con una resolución explícita.
 - Cap 1, rama B descartada (se quedaba con la abuela): como Matías viajó, la abuela queda enferma y sola en Medellín. Pendiente: quién la cuida, cómo está, la notica y las llamadas. Debe pesar en la conciencia de Matías y reaparecer pronto.
