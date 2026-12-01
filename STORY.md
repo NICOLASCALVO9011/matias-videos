@@ -16,3 +16,8 @@
 4. audio_capN.py -> música + mezcla; luego ffmpeg concat -c copy + mux audio + loudnorm
 5. Subir a cap<N>/cap<N>.mp4 y programar en Buffer (IG reel, YouTube short, TikTok) con la URL raw de GitHub.
 Rutas de trabajo: /home/claude/matias_video2/{frames,tmp}; modelos TTS en /home/claude/tts_models (GitHub releases de sherpa-onnx).
+
+## Animación (desde el cap 2)
+- Los capítulos se renderizan con tools/anim.py: cabezas como sprites con boca sincronizada con la voz (3 estados), parpadeo, cabeceo y vaivén; sprites sueltos (balón, Matías corriendo, corazones). Plantilla sin cabezas: art_cap2.py con SPLIT=True.
+- Cap 2 animado: cap2/cap2_anim.mp4 (programado jue 3-dic). Adelanto: teaser2/teaser2_anim.mp4 (programado mié 2-dic).
+- Para cap N: copiar tts_cap2/art_cap2/build_cap2/audio_cap2/anim_cap2 a *_capN, cambiar guion y escenas, correr: tts -> audio -> anim_capN.py -> concat -> mux.
