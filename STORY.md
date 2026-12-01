@@ -14,6 +14,9 @@
 ## Intro de resumen (desde el cap 2)
 Cada capítulo (menos el 1) empieza con 5-6 s: "Ayer tú decidiste. Ganó la opción X: <qué pasó>" (tools/recap_intro.py). Se genera y se antepone con concat -c copy antes de subir. Cap 2 final: cap2/cap2_anim_v3.mp4 (con intro).
 
+## Portada (regla)
+El primer fotograma nunca debe ser negro: la intro ya no hace fundido desde negro y trae el título dibujado desde el fotograma 0. En Buffer, para Instagram y TikTok se fija thumbnailOffset (ms) en un fotograma con personajes y título (cap 2: 6700 ms); YouTube toma el primer fotograma. Versión actual publicada del cap 2: cap2/cap2_anim_v4.mp4.
+
 ## Hilos abiertos (la opción NO elegida sigue viva)
 Regla: cada decisión deja una consecuencia pendiente de la rama descartada. Antes de escribir un capítulo, revisar esta lista y hacer que al menos un hilo avance, se mencione o pese en la escena. Cerrar un hilo solo con una resolución explícita.
 - Cap 1, rama B descartada (se quedaba con la abuela): como Matías viajó, la abuela queda enferma y sola en Medellín. Pendiente: quién la cuida, cómo está, la notica y las llamadas. Debe pesar en la conciencia de Matías y reaparecer pronto.
