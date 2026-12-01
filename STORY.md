@@ -9,6 +9,11 @@
 - Cap 1 (cap1/cap1.mp4): oportunidad en Bogotá; abuela mal. A) viaja con Don Hernán  B) se queda. -> ganó A (usada en cap 2).
 - Cap 2 (cap2/cap2.mp4): bus nocturno, nota de la abuela "Juegue con alegría", prueba en Bogotá, conos. Decisión: A) pasa a Santi y juegan en equipo  B) se la juega solo y dispara. Música alegre (Do mayor, 112 bpm). Programado jue 3-dic-2026.
 
+## Hilos abiertos (la opción NO elegida sigue viva)
+Regla: cada decisión deja una consecuencia pendiente de la rama descartada. Antes de escribir un capítulo, revisar esta lista y hacer que al menos un hilo avance, se mencione o pese en la escena. Cerrar un hilo solo con una resolución explícita.
+- Cap 1, rama B descartada (se quedaba con la abuela): como Matías viajó, la abuela queda enferma y sola en Medellín. Pendiente: quién la cuida, cómo está, la notica y las llamadas. Debe pesar en la conciencia de Matías y reaparecer pronto.
+- Cap 2, ramas por decidir: la que no gane (pasar a Santi / disparar solo) deja pendiente su costo (por ejemplo, la relación con Santi o la mirada de Carolina).
+
 ## Pipeline (tools/)
 1. tts_capN.py -> voces Kokoro (sherpa-onnx 1.12.40, modelo kokoro-multi-lang v1.0; niños con pyworld) + timeline.json
 2. art_capN.py -> 5 escenas PNG 1080x1920 (usa art2.py)
