@@ -186,7 +186,7 @@ def frames(plate_path, dur, layers, vib=0):
             yield fr.tobytes()
 
 
-def render_video(idx, dur, zoom, fx, fy, items, gen, tmp):
+def render_video(idx, dur, zoom, fx, fy, items, gen, tmp, fade_in=True):
     """Recibe los fotogramas por una tubería, aplica zoom suave y subtítulos, y escribe sceneN.mp4."""
     n = int(dur * FPS)
     inputs = ["-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
@@ -205,7 +205,8 @@ def render_video(idx, dur, zoom, fx, fy, items, gen, tmp):
               f";[{last}][c{j}]overlay=x={int(cx - w / 2)}:y={int(cy - h / 2)}:format=auto[o{j}]")
         last = f"o{j}"
         nxt += 1
-    f += f";[{last}]fade=t=in:st=0:d=0.3,fade=t=out:st={dur - 0.3}:d=0.3[v]"
+    fin = "fade=t=in:st=0:d=0.3," if fade_in else ""
+    f += f";[{last}]{fin}fade=t=out:st={dur - 0.3}:d=0.3[v]"
     out_tmp = f"{tmp}/scene{idx}.part.mp4"
     out = f"{tmp}/scene{idx}.mp4"
     cmd = ["ffmpeg", "-y", "-loglevel", "error"] + inputs + ["-filter_complex", f, "-map", "[v]", "-frames:v", str(n),

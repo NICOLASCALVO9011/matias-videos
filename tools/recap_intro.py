@@ -132,6 +132,13 @@ for a in range(0, 360, 20):  # rayos suaves
             (540 + r1 * math.cos(a1), 880 + r1 * math.sin(a1))], (255, 236, 160, 22))
 c.blur(3)
 c.save("plate", shift=0, vignette=0.4)
+# portada: el título ya está dibujado en el primer fotograma (nunca negro)
+from PIL import Image, ImageDraw, ImageFont
+_im = Image.open(f"{WORK}/plate.png").convert("RGB")
+_d = ImageDraw.Draw(_im)
+_d.text((540, 250), "MATÍAS", font=ImageFont.truetype(b.FB, 170), fill=(255, 255, 255), anchor="mm", stroke_width=11, stroke_fill=(40, 20, 50))
+_d.text((540, 400), "TÚ DECIDES", font=ImageFont.truetype(b.FB, 96), fill=(250, 204, 21), anchor="mm", stroke_width=9, stroke_fill=(40, 20, 50))
+_im.save(f"{WORK}/plate.png")
 
 
 def badge(cc):
@@ -184,10 +191,10 @@ yellow = dict(fg=(30, 24, 10), bg=(250, 204, 21, 250))
 t_a, wa, ha = b.C("r_ayer", "AYER TÚ DECIDISTE", dict(fg=(255, 255, 255), bg=(0, 0, 0, 0)), size=84, maxw=1000, sw=8)
 t_g, wg, hg = b.C("r_gano", f"GANÓ LA OPCIÓN {LETTER}", yellow, size=68, maxw=1000)
 t_o, wo, ho = b.C("r_op", SCREEN, b.VO, size=54, maxw=900)
-items = [(t_a, wa, ha, 540, 470, 0.15, DUR),
+items = [(t_a, wa, ha, 540, 600, 0.15, DUR),
          (t_g, wg, hg, 540, 1230, TP, DUR),
          (t_o, wo, ho, 540, 1420, T2 + 1.0, DUR)]
-vid = render_video(0, DUR, (1.0, 1.06), (0.5, 0.5), (0.5, 0.5), items, frames(f"{WORK}/plate.png", DUR, [badge_l, stars_l]), WORK)
+vid = render_video(0, DUR, (1.0, 1.06), (0.5, 0.5), (0.5, 0.5), items, frames(f"{WORK}/plate.png", DUR, [badge_l, stars_l]), WORK, fade_in=False)
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", vid, "-i", f"{WORK}/audio.wav", "-map", "0:v", "-map", "1:a",
                 "-c:v", "copy", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k", "-shortest",
                 "-movflags", "+faststart", OUT_MP4], check=True)
