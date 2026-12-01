@@ -101,7 +101,7 @@ def limb(c, pts, col, w):
     c.line([(x - w * 0.22, y - w * 0.2) for x, y in pts], shade(col, 1.12), w * 0.22)
 
 
-def head(c, cx, cy, sc, skin=SKIN, hair=HAIR, style="messy", mood="determined", look=0, old=False, tone=None):
+def head(c, cx, cy, sc, skin=SKIN, hair=HAIR, style="messy", mood="determined", look=0, old=False, tone=None, mouth=None, blink=False):
     r = 90 * sc
     sh = shade(skin, 0.82)
     hl = shade(skin, 1.08)
@@ -156,11 +156,15 @@ def head(c, cx, cy, sc, skin=SKIN, hair=HAIR, style="messy", mood="determined", 
     ex = 34 * sc
     for sgn in (-1, 1):
         ox = cx + sgn * ex
-        c.ell(ox, cy + 12 * sc, 19 * sc, 22 * sc, WHITE)
-        c.ell(ox + look * 5 * sc, cy + 14 * sc, 13 * sc, 16 * sc, (74, 44, 30))
-        c.ell(ox + look * 5 * sc, cy + 14 * sc, 7 * sc, 9 * sc, (12, 8, 8))
-        c.ell(ox + look * 5 * sc - 5 * sc, cy + 7 * sc, 4.5 * sc, 4.5 * sc, (255, 255, 255))
-        c.arc(ox, cy + 12 * sc, 19 * sc, 22 * sc, 195, 345, (30, 18, 16), 5 * sc)
+        if blink:
+            c.ell(ox, cy + 14 * sc, 21 * sc, 14 * sc, shade(skin, 0.97))
+            c.arc(ox, cy + 8 * sc, 19 * sc, 10 * sc, 20, 160, (30, 18, 16), 6 * sc)
+        else:
+            c.ell(ox, cy + 12 * sc, 19 * sc, 22 * sc, WHITE)
+            c.ell(ox + look * 5 * sc, cy + 14 * sc, 13 * sc, 16 * sc, (74, 44, 30))
+            c.ell(ox + look * 5 * sc, cy + 14 * sc, 7 * sc, 9 * sc, (12, 8, 8))
+            c.ell(ox + look * 5 * sc - 5 * sc, cy + 7 * sc, 4.5 * sc, 4.5 * sc, (255, 255, 255))
+            c.arc(ox, cy + 12 * sc, 19 * sc, 22 * sc, 195, 345, (30, 18, 16), 5 * sc)
         # cejas
         inner_up = mood in ("worry",)
         inner_low = mood in ("determined",)
@@ -174,7 +178,12 @@ def head(c, cx, cy, sc, skin=SKIN, hair=HAIR, style="messy", mood="determined", 
     c.ell(cx, cy + 40 * sc, 10 * sc, 7 * sc, shade(skin, 0.86))
     c.ell(cx - 2 * sc, cy + 36 * sc, 5 * sc, 3 * sc, (hl[0], hl[1], hl[2], 200))
     # boca
-    if mood == "smile":
+    if mouth == "small":
+        c.ell(cx, cy + 66 * sc, 15 * sc, 9 * sc, (90, 28, 34))
+    elif mouth == "wide":
+        c.ell(cx, cy + 68 * sc, 18 * sc, 17 * sc, (90, 28, 34))
+        c.ell(cx, cy + 75 * sc, 10 * sc, 6 * sc, (200, 90, 100))
+    elif mood == "smile":
         c.arc(cx, cy + 56 * sc, 28 * sc, 16 * sc, 15, 165, (110, 40, 40), 6 * sc)
     elif mood == "worry":
         c.arc(cx, cy + 84 * sc, 22 * sc, 12 * sc, 200, 340, (110, 40, 40), 6 * sc)
