@@ -38,9 +38,9 @@ def build(which):
     S = {}
     # ---- Escena 1
     t, w, h = C("c2_t1", "MATÍAS", dict(fg=(255, 255, 255), bg=(0, 0, 0, 0)), size=150, maxw=1000, sw=10)
-    p1 = (t, w, h, 540, 250, 0.2, 2.1)
+    p1 = (t, w, h, 540, 120, 0.2, 2.1)
     t, w, h = C("c2_t2", "TÚ DECIDES", dict(fg=(250, 204, 21), bg=(0, 0, 0, 0)), size=84, maxw=1000, sw=8)
-    p2 = (t, w, h, 540, 385, 0.2, 2.1)
+    p2 = (t, w, h, 540, 250, 0.2, 2.1)
     S[1] = partial(scene, 1, D[1], (1.0, 1.06), (0.5, 0.5), (0.5, 0.45), [
         p1, p2, pill("c2_cap", "Capítulo 2 · Rumbo a Bogotá", 2.2, L["s1_b"]["t0"] - 0.1),
         pill("c2_h", "Don Hernán", L["s1_b"]["t0"] - 0.1, D[1]),
@@ -60,14 +60,14 @@ def build(which):
         cap("s4_b", DLG), cap("s4_c", VO, end=D[4])])
     # ---- Escena 5
     t, w, h = C("s5_q", "¿QUÉ HACE MATÍAS?", dict(fg=(30, 24, 10), bg=(250, 204, 21, 250)), size=76, maxw=1000)
-    q = (t, w, h, 540, 890, L["s5_q"]["t0"] - 0.1, D[5])
-    t, w, h = C("s5_A", L["s5_A"]["screen"], VO, size=46, maxw=780)
-    A = (t, w, h, 610, 300, L["s5_A"]["t0"] - 0.1, D[5])
-    t, w, h = C("s5_B", L["s5_B"]["screen"], VO, size=46, maxw=780)
-    B = (t, w, h, 610, 1045, L["s5_B"]["t0"] - 0.1, D[5])
-    t, w, h = C("s5_v", L["s5_v"]["screen"], PILL, size=46)
-    v = (t, w, h, 540, 1560, L["s5_v"]["t0"] - 0.1, D[5])
-    S[5] = partial(scene, 5, D[5], (1.0, 1.04), (0.5, 0.5), (0.5, 0.5), [cap("s5_a", DLG, cy=1500), q, A, B, v])
+    q = (t, w, h, 540, 978, L["s5_q"]["t0"] - 0.1, D[5])
+    t, w, h = C("s5_A", L["s5_A"]["screen"], VO, size=46, maxw=1000)
+    A = (t, w, h, 610, 250, L["s5_A"]["t0"] - 0.1, D[5])
+    t, w, h = C("s5_B", L["s5_B"]["screen"], VO, size=46, maxw=1000)
+    B = (t, w, h, 610, 1078, L["s5_B"]["t0"] - 0.1, D[5])
+    t, w, h = C("s5_v", L["s5_v"]["screen"], PILL, size=40)
+    v = (t, w, h, 540, 1868, L["s5_v"]["t0"] - 0.1, D[5])
+    S[5] = partial(scene, 5, D[5], (1.0, 1.04), (0.5, 0.5), (0.5, 0.5), [cap("s5_a", DLG, cy=250), q, A, B, v])
     for i in which:
         print("escena", i, S[i]())
 

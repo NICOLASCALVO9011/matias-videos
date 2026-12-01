@@ -102,7 +102,7 @@ def prepare(i):
         def stars(fr, t, f):
             if t > tsw + 0.2:
                 return
-            for k, (x, y, s) in enumerate(((170, 400, 1.0), (590, 400, 0.8), (380, 380, 1.2), (110, 700, 0.7), (650, 720, 0.7))):
+            for k, (x, y, s) in enumerate(((80, 330, 1.0), (680, 330, 0.8), (380, 250, 1.1), (60, 640, 0.7), (700, 660, 0.7))):
                 ph = (t * 1.6 + k * 0.37) % 1.0
                 st.draw(fr, x, y - ph * 60, scale=s * (0.6 + 0.6 * math.sin(math.pi * ph)),
                         alpha=min(1.0, max(0.0, (tsw + 0.2 - t) * 2)) * math.sin(math.pi * ph), angle=ph * 60)
