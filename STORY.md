@@ -1,0 +1,18 @@
+# Matías: Tú decides — canon y estado
+
+## Canon
+- Matías Palacios, 9 años, pie DERECHO, de un barrio de ladera en Medellín (Antioquia). Camiseta amarilla, short azul con el 14.
+- Abuela Eulalia (vende empanadas, salud frágil), Don Hernán (entrenador del barrio, lo acompaña), Carolina Mejía (ojeadora, Real Andino FC), Santi Ferro (rival, camiseta roja, llegó en carro).
+- Todo inventado: sin equipos, jugadores ni marcas reales.
+
+## Capítulos
+- Cap 1 (cap1/cap1.mp4): oportunidad en Bogotá; abuela mal. A) viaja con Don Hernán  B) se queda. -> ganó A (usada en cap 2).
+- Cap 2 (cap2/cap2.mp4): bus nocturno, nota de la abuela "Juegue con alegría", prueba en Bogotá, conos. Decisión: A) pasa a Santi y juegan en equipo  B) se la juega solo y dispara. Música alegre (Do mayor, 112 bpm). Programado jue 3-dic-2026.
+
+## Pipeline (tools/)
+1. tts_capN.py -> voces Kokoro (sherpa-onnx 1.12.40, modelo kokoro-multi-lang v1.0; niños con pyworld) + timeline.json
+2. art_capN.py -> 5 escenas PNG 1080x1920 (usa art2.py)
+3. build_capN.py -> MP4 por escena (usa build.py)
+4. audio_capN.py -> música + mezcla; luego ffmpeg concat -c copy + mux audio + loudnorm
+5. Subir a cap<N>/cap<N>.mp4 y programar en Buffer (IG reel, YouTube short, TikTok) con la URL raw de GitHub.
+Rutas de trabajo: /home/claude/matias_video2/{frames,tmp}; modelos TTS en /home/claude/tts_models (GitHub releases de sherpa-onnx).
