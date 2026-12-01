@@ -9,9 +9,12 @@
 - Cap 1 (cap1/cap1.mp4): oportunidad en Bogotá; abuela mal. A) viaja con Don Hernán  B) se queda. -> ganó A (usada en cap 2).
 - Cap 2 (cap2/cap2.mp4): bus nocturno, nota de la abuela "Juegue con alegría", prueba en Bogotá, conos. Decisión: A) pasa a Santi y juegan en equipo  B) se la juega solo y dispara. Música alegre (Do mayor, 112 bpm). Programado jue 3-dic-2026.
 
+- Cap 3, rama B (PRUEBA, no programado; cap3b/cap3b_anim.mp4): Matías dispara solo y mete el gol, pero nadie celebra; Santi: "Lindo gol. Para ti solito."; Carolina: "no solo miro goles"; llamada: la abuela tuvo un mareo, ya está bien, pregunta por él. Objeto: la notica. Decisión: A) se queda a la prueba final  B) regresa a Medellín con su abuela.
+
 ## Hilos abiertos (la opción NO elegida sigue viva)
 Regla: cada decisión deja una consecuencia pendiente de la rama descartada. Antes de escribir un capítulo, revisar esta lista y hacer que al menos un hilo avance, se mencione o pese en la escena. Cerrar un hilo solo con una resolución explícita.
 - Cap 1, rama B descartada (se quedaba con la abuela): como Matías viajó, la abuela queda enferma y sola en Medellín. Pendiente: quién la cuida, cómo está, la notica y las llamadas. Debe pesar en la conciencia de Matías y reaparecer pronto.
+- Cap 3B (prueba): la abuela tuvo un mareo y está sola; Santi quedó dolido por el tiro solitario; Carolina vigila el trabajo en equipo.
 - Cap 2, ramas por decidir: la que no gane (pasar a Santi / disparar solo) deja pendiente su costo (por ejemplo, la relación con Santi o la mirada de Carolina).
 
 ## Pipeline (tools/)
