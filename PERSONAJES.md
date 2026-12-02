@@ -10,7 +10,7 @@ Todo es inventado: sin equipos, jugadores ni marcas reales.
 - **Santi Ferro**: rival de Matías en la prueba, de Bogotá. Camiseta roja con el 9, gorra roja. Llegó en carro. Quedó dolido porque Matías no le pasó el balón.
 
 ## Secundarios
-- **Doña Rosa**: persona de Medellín que avisa a Don Hernán por teléfono del mareo de la abuela.
+- **Doña Rosa**: vecina de la abuela en Medellín. Avisa por teléfono a Don Hernán del mareo de la abuela (cap 3: "¿Aló? ¿Doña Rosa, la vecina?"). Su voz no se oye.
 
 ## Dónde van los hilos abiertos
 - Abuela: mareo y soledad en Medellín.

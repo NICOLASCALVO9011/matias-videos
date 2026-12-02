@@ -43,7 +43,7 @@ LINES = [
     ("s2_b", 2, "Lindo gol. Para ti solito.", "Lindo gol. Para ti solito.", "S"),
     ("s3_a", 3, "Qué pierna tienes, Matías. Hay un cupo para ti en el equipo.", "Qué pierna tienes, Matías. Hay un cupo para ti en el equipo.", "C"),
     ("s3_b", 3, "Pero tendrías que vivir en Bogotá.", "Pero tendrías que vivir en Bogotá.", "C"),
-    ("s4_a", 4, "¿Aló? ¿Doña Rosa? ¿Cómo así?", "¿Aló? ¿Doña Rosa? ¿Cómo así?", "H"),
+    ("s4_a", 4, "¿Aló? ¿Doña Rosa, la vecina? ¿Cómo así?", "¿Aló? ¿Doña Rosa, la vecina? ¿Cómo así?", "H"),
     ("s4_b", 4, "Su abuela tuvo un mareo, mijo. Ya está bien... pero pregunta por usted.", "Su abuela tuvo un mareo, mijo. Ya está bien... pero pregunta por usted.", "H"),
     ("s4_c", 4, "Mi sueño por fin llegó. Pero ella, tan lejos.", "Mi sueño por fin llegó. Pero ella, tan lejos.", "M"),
     ("s5_a", 5, "Matías ya es del equipo. Pero Bogotá queda lejos de Medellín.", "Matías ya es del equipo. Pero Bogotá queda lejos de Medellín.", "N"),

@@ -55,7 +55,7 @@ def build(which):
         cap("s3_a", DLG), cap("s3_b", DLG, end=D[3])])
     # ---- Escena 4
     S[4] = partial(scene, 4, D[4], (1.0, 1.08), (0.5, 0.5), (0.5, 0.5), [
-        pill("c3_ll", "Una llamada desde Medellín", 0.3, L["s4_a"]["t0"] - 0.1, cy=250, cx=540),
+        pill("c3_ll", "Doña Rosa, vecina de la abuela", 0.3, L["s4_a"]["t0"] - 0.1, cy=250, cx=540),
         pill("c3_h", "Don Hernán", L["s4_a"]["t0"] - 0.1, L["s4_b"]["t1"] + 0.35, cy=250, cx=740),
         cap("s4_a", DLG), cap("s4_b", DLG), cap("s4_c", VO, end=D[4])])
     # ---- Escena 5
