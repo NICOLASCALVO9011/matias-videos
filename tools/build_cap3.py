@@ -51,7 +51,7 @@ def build(which):
         cap("s2_b", DLG, end=D[2])])
     # ---- Escena 3
     S[3] = partial(scene, 3, D[3], (1.0, 1.08), (0.5, 0.5), (0.5, 0.5), [
-        pill("c3_car", "Carolina Mejía · Real Andino FC", 0.2, L["s3_b"]["t1"] + 0.35, cy=215, cx=720),
+        pill("c3_car", "Carolina Mejía · Real Andino FC", 0.2, L["s3_b"]["t1"] + 0.35, cy=215, cx=660),
         cap("s3_a", DLG), cap("s3_b", DLG, end=D[3])])
     # ---- Escena 4
     S[4] = partial(scene, 4, D[4], (1.0, 1.08), (0.5, 0.5), (0.5, 0.5), [
