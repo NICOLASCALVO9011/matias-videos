@@ -1,0 +1,18 @@
+# Personajes de "Matías: Tú decides"
+
+Todo es inventado: sin equipos, jugadores ni marcas reales.
+
+## Principales
+- **Matías Palacios**: 9 años, juega con el pie derecho. De un barrio de ladera en Medellín. Camiseta amarilla, short azul con el 14. Sueña con ser futbolista. Lleva la notica de su abuela.
+- **Abuela Eulalia**: abuela de Matías. Vende empanadas en Medellín. Salud frágil: en el cap 3 tuvo un mareo y está sola. Su nota "Juegue con alegría" acompaña a Matías.
+- **Don Hernán**: entrenador del barrio. Acompañó a Matías a Bogotá. Gorra roja, camisa azul, bastón. En el cap 3 recibe la llamada sobre la abuela.
+- **Carolina Mejía**: ojeadora del Real Andino FC (club inventado). Pelo largo, camiseta azul oscura. Le ofrece a Matías un cupo en el equipo, con la condición de vivir en Bogotá.
+- **Santi Ferro**: rival de Matías en la prueba, de Bogotá. Camiseta roja con el 9, gorra roja. Llegó en carro. Quedó dolido porque Matías no le pasó el balón.
+
+## Secundarios
+- **Doña Rosa**: persona de Medellín que avisa a Don Hernán por teléfono del mareo de la abuela.
+
+## Dónde van los hilos abiertos
+- Abuela: mareo y soledad en Medellín.
+- Santi: dolido por el tiro solitario.
+- Carolina: vigila si Matías sabe jugar en equipo.
