@@ -50,37 +50,43 @@ class ArmRig:
         frame.paste(im, (int(self.pos[0] + dx), int(self.pos[1] + dy)), im)
 
 
+def mood_cap(cap, mood):
+    cx, cy, sc, a, k = cap
+    return (cx, cy, sc, tuple(a[:3]) + (mood,), k)
+
+
+def swap(h1, h2, tsw):
+    def layer(fr, t, f):
+        (h1 if t < tsw else h2)(fr, t, f)
+    return layer
+
+
+def hand(frame, cx, cy, length, ang_deg, col=(200, 40, 50), w=6):
+    from PIL import ImageDraw
+    a = math.radians(ang_deg - 90)
+    ImageDraw.Draw(frame).line([(cx, cy), (cx + length * math.cos(a), cy + length * math.sin(a))], fill=col, width=w)
+
+
 def prepare(i):
-    shift = 0 if i in (2, 5) else 150
+    shift = 0 if i in (3, 4) else 150
     caps = anim.capturing(getattr(A, f"scene{i}"))
     plate = f"{PL}/s{i}.png"
     layers, vib = [], 0
+    star = Spr(lambda c: A3.star(c, 300, 300, 26, (255, 236, 150, 240)), 0)
     if i == 1:
-        layers = [HeadActor(caps[0], env(1, "M"), 1, shift), HeadActor(caps[1], env(1, "A"), 2, shift)]
+        layers = [HeadActor(caps[0], env(1, "C"), 1, shift), HeadActor(caps[1], env(1, "M"), 2, shift),
+                  HeadActor(caps[2], env(1, "S"), 3, shift)]
     elif i == 2:
-        dot = Spr(lambda c: c.glow(300, 300, 64, (255, 214, 140), 1.0), 0)
-        far = [(k * 131 % 880, 380 + (k * 71) % 260, 0.5 + (k % 3) * 0.15) for k in range(9)]
-        near = [(k * 197 % 880, 640 + (k * 53) % 300, 1.1 + (k % 3) * 0.3) for k in range(6)]
-
-        def lights(fr, t, f):
-            for spd, arr, al in ((90, far, 0.8), (260, near, 1.0)):
-                for (x0, y, s) in arr:
-                    x = 120 + ((x0 - spd * t) % 880)
-                    fade = min(1.0, (x - 110) / 70, (980 - x) / 70)
-                    if fade > 0.02:
-                        dot.draw(fr, x, y, scale=s, alpha=al * max(0, fade))
-        layers = [lights, HeadActor(caps[0], None, 3, shift), HeadActor(caps[1], env(2, "A"), 4, shift)]
-        vib = 2
-    elif i == 3:
         stir = ArmRig(A.scene3_arm_stir, shift)
-        wave = ArmRig(A.scene3_arm_wave, shift)
         puff = Spr(lambda c: c.glow(300, 300, 46, (255, 255, 255), 0.9), 0)
-        hab = HeadActor(caps[0], env(3, "A"), 5, shift)
-        hmat = HeadActor(caps[1], env(3, "M"), 6, shift)
+        td = L["s2_c"]["t0"]
+        hab = HeadActor(caps[0], env(2, "A"), 5, shift)
+        hm1 = HeadActor(caps[1], env(2, "M"), 6, shift)
+        hm2 = HeadActor(mood_cap(caps[1], "worry"), None, 7, shift)
 
         def arms(fr, t, f):
-            stir.draw(fr, angle=6 * math.sin(TAU * t * 1.1), dx=7 * math.cos(TAU * t * 1.1), dy=3 * math.sin(TAU * t * 1.1))
-            wave.draw(fr, angle=15 * math.sin(TAU * t * 1.5))
+            k = 1.0 if t < td else max(0.0, 1 - (t - td) / 0.5)
+            stir.draw(fr, angle=6 * k * math.sin(TAU * t * 1.1), dx=7 * k * math.cos(TAU * t * 1.1), dy=3 * k * math.sin(TAU * t * 1.1))
 
         def steam(fr, t, f):
             for k in range(6):
@@ -88,21 +94,25 @@ def prepare(i):
                 x = 495 + 26 * math.sin(TAU * (age * 1.5 + k * 0.3))
                 y = 1186 - shift - age * 300
                 puff.draw(fr, x, y, scale=0.6 + age * 1.0, alpha=min(1.0, age * 5) * (1 - age) * 0.7)
-        layers = [arms, steam, hab, hmat]
-    elif i == 4:
-        layers = [HeadActor(caps[0], env(4, "C"), 7, shift), HeadActor(caps[1], env(4, "S"), 8, shift),
-                  HeadActor(caps[2], env(4, "M"), 9, shift)]
-    elif i == 5:
-        hs = [HeadActor(caps[k], None, 10 + k, shift) for k in range(4)]
-        star = Spr(lambda c: A3.star(c, 300, 300, 26, (255, 236, 150, 240)), 0)
 
         def dizzy(fr, t, f):
-            if t < 0.3 or t > SC[5]["dur"] - 0.2:
+            if t < td - 0.1:
                 return
             for k in range(3):
-                a = TAU * (t / 1.6 + k / 3.0)
-                star.draw(fr, 790 + 105 * math.cos(a), 1318 + 26 * math.sin(a), scale=0.9 + 0.2 * math.sin(a), angle=t * 120)
-        layers = hs + [dizzy]
+                a_ = TAU * ((t - td) / 1.5 + k / 3.0)
+                star.draw(fr, 230 + 95 * math.cos(a_), 690 + 24 * math.sin(a_), scale=0.9 + 0.2 * math.sin(a_), angle=t * 120)
+        layers = [arms, steam, hab, swap(hm1, hm2, td - 0.1), dizzy]
+    elif i == 3:
+        hm = HeadActor(caps[0], env(3, "M"), 8, shift)
+        hab = HeadActor(caps[1], env(3, "A"), 9, shift)
+
+        def tick(fr, t, f):
+            hand(fr, 640, 330, 120, t * 12)
+        layers = [hm, hab, tick]
+        vib = 1
+    elif i == 4:
+        hs = [HeadActor(caps[k], None, 10 + k, shift) for k in range(4)]
+        layers = hs
     return plate, layers, vib
 
 
@@ -119,4 +129,4 @@ def my_scene(idx, dur, zoom, fx, fy, items, ball=False):
 if __name__ == "__main__":
     import build_cap4
     build_cap4.scene = my_scene
-    build_cap4.build([int(x) for x in sys.argv[1:]] or [1, 2, 3, 4, 5])
+    build_cap4.build([int(x) for x in sys.argv[1:]] or [1, 2, 3, 4])

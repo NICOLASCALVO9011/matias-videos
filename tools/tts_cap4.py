@@ -36,22 +36,19 @@ VOICES = {
 CHILD = {"M": (1.75, 1.22), "S": (1.5, 1.14)}
 
 LINES = [
-    ("s1_a", 1, "Abuela, véngase conmigo a Bogotá.", "Abuela, véngase conmigo a Bogotá.", "M"),
-    ("s1_b", 1, "¿Y mis empanadas, mijo? ¿Y mi casita?", "¿Y mis empanadas, mijo? ¿Y mi casita?", "A"),
-    ("s1_c", 1, "Mi casa es donde esté usted.", "Mi casa es donde esté usted.", "M"),
-    ("s2_a", 2, "Nunca había salido de mi barrio, mijo.", "Nunca había salido de mi barrio, mijo.", "A"),
-    ("s2_b", 2, "Se trajo la olla y la ruana. Todo lo demás se quedó atrás.", "Se trajo la olla y la ruana. Todo lo demás se quedó atrás.", "N"),
-    ("s3_a", 3, "Qué cuartico tan chiquito.", "Qué cuartico tan chiquito.", "A"),
-    ("s3_b", 3, "Usted lo vuelve grande, abuela.", "Usted lo vuelve grande, abuela.", "M"),
-    ("s3_c", 3, "Mañana, empanadas para todo el equipo.", "Mañana, empanadas para todo el equipo.", "A"),
-    ("s4_a", 4, "Santi, traje empanadas. Son de mi abuela.", "Santi, traje empanadas. Son de mi abuela.", "M"),
-    ("s4_b", 4, "No tengo hambre.", "No tengo hambre.", "S"),
-    ("s4_c", 4, "Hoy se entrena en equipo, Matías.", "Hoy se entrena en equipo, Matías.", "C"),
-    ("s5_a", 5, "Santi sigue dolido. Y en el cuartico, la abuela se marea por la altura.", "Santi sigue dolido. Y en el cuartico, la abuela se marea por la altura.", "N"),
-    ("s5_q", 5, "¿QUÉ HACE MATÍAS?", "¿Qué hace Matías?", "N"),
-    ("s5_A", 5, "Se queda y le pide perdón a Santi", "Opción A: se queda, y le pide perdón a Santi.", "N"),
-    ("s5_B", 5, "Corre a cuidar a su abuela", "Opción B: corre a cuidar a su abuela.", "N"),
-    ("s5_v", 5, "Comenta A o B", "Tú decides. Comenta A o B.", "N"),
+    ("s1_a", 1, "Mañana a las ocho juegas el partido que decide tu cupo.", "Mañana, a las ocho, juegas el partido que decide tu cupo.", "C"),
+    ("s1_b", 1, "Y si no llegas, el cupo es mío.", "Y si no llegas, el cupo es mío.", "S"),
+    ("s1_c", 1, "Voy a llegar. Se lo prometo.", "Voy a llegar. Se lo prometo.", "M"),
+    ("s2_a", 2, "Mañana le hago el desayuno de campeón, mijo.", "Mañana le hago el desayuno de campeón, mijo.", "A"),
+    ("s2_b", 2, "Gracias, abuela. Mañana la dejo orgullosa.", "Gracias, abuela. Mañana la dejo orgullosa.", "M"),
+    ("s2_c", 2, "Ay... me mareé un poquito.", "Ay... me mareé un poquito.", "A"),
+    ("s3_a", 3, "Vaya a su partido, mijo. Yo estoy bien.", "Vaya a su partido, mijo. Yo estoy bien.", "A"),
+    ("s3_b", 3, "Pero estaba pálida. Y el reloj no se detenía.", "Pero estaba pálida. Y el reloj no se detenía.", "N"),
+    ("s4_a", 4, "A las ocho se decide su sueño. Y su abuela lo necesita ahora.", "A las ocho se decide su sueño. Y su abuela lo necesita ahora.", "N"),
+    ("s4_q", 4, "¿EQUIPO O FAMILIA?", "¿Equipo o familia?", "N"),
+    ("s4_A", 4, "Va al partido: su equipo", "Opción A: va al partido, con su equipo.", "N"),
+    ("s4_B", 4, "Se queda con su abuela: su familia", "Opción B: se queda con su abuela, su familia.", "N"),
+    ("s4_v", 4, "Comenta A o B", "Tú decides. Comenta A o B.", "N"),
 ]
 
 
@@ -116,7 +113,7 @@ for key, sc, screen, spoken, voice in LINES:
     print(f"{key:6s} {voice} {d:5.2f}s  {start:5.2f}-{start + d:5.2f}  {spoken[:50]}")
 
 t0 = 0.0
-for sc in range(1, 6):
+for sc in range(1, 5):
     dur = round(scene_t[sc] + 1.0, 2)
     timeline["scenes"][str(sc)] = dict(start=round(t0, 2), dur=dur)
     t0 += dur

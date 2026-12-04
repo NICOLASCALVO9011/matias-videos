@@ -244,11 +244,144 @@ def scene5():
     c.save("s5", shift=0)
 
 
+# ======================= Versión 2: una sola decisión (equipo o familia) =======================
+def banner(c, x, y, w, text, size=46):
+    c.rr(x - w / 2, y - 50, x + w / 2, y + 50, 16, (30, 40, 90))
+    c.rr(x - w / 2 + 8, y - 42, x + w / 2 - 8, y + 42, 10, (250, 204, 21))
+    c.text(x, y, text, size, (30, 30, 30))
+
+
+def clock(c, x, y, r, hh=7, mm=20):
+    c.ell(x, y, r + 14, r + 14, (90, 60, 44))
+    c.ell(x, y, r, r, (250, 246, 236))
+    for k in range(12):
+        a = math.radians(k * 30 - 90)
+        c.line([(x + (r - 26) * math.cos(a), y + (r - 26) * math.sin(a)), (x + (r - 8) * math.cos(a), y + (r - 8) * math.sin(a))], (40, 34, 34), 6)
+    ah = math.radians((hh % 12 + mm / 60) * 30 - 90)
+    am = math.radians(mm * 6 - 90)
+    c.line([(x, y), (x + r * 0.5 * math.cos(ah), y + r * 0.5 * math.sin(ah))], (30, 26, 26), 11)
+    c.line([(x, y), (x + r * 0.78 * math.cos(am), y + r * 0.78 * math.sin(am))], (30, 26, 26), 7)
+    c.ell(x, y, 10, 10, (200, 40, 50))
+
+
+def n1():
+    """Gancho: el ultimátum. Carolina, Matías y Santi en la cancha."""
+    c = C()
+    gold_pitch(c, 900)
+    c.rect(0, 0, W, 1920, (255, 255, 255, 18))
+    goal(c, 640, 640, 1010, 880)
+    for (x, y, s) in ((110, 1040, 0.7), (990, 1090, 0.7)):
+        cone(c, x, y, s)
+    c.blur(5)
+    c.ell(540, 1522, 190, 28, (0, 0, 0, 60))
+    carolina(c, 540, 1500, 1.1, cheer=False)
+    c.ell(215, 1522, 200, 30, (0, 0, 0, 60))
+    matias_stand(c, 215, 1500, 1.15, mood="determined")
+    c.ell(865, 1522, 200, 30, (0, 0, 0, 60))
+    santi_stand(c, 865, 1500, 1.15, mood="smile")
+    c.save("s1")
+
+
+def n2():
+    """Noche en el cuartico: la abuela revuelve la olla y se marea."""
+    c = C()
+    c.grad(0, 1920, (118, 82, 74), (74, 48, 52))
+    c.rect(0, 1500, W, 1920, (92, 64, 54))
+    c.rect(0, 1490, W, 1510, (60, 40, 36))
+    c.rr(640, 380, 960, 760, 18, (80, 54, 44))
+    c.rr(660, 400, 940, 740, 10, (46, 50, 104))
+    for (xx, yy) in ((690, 660), (730, 620), (790, 670), (850, 610), (900, 650), (760, 560)):
+        c.rect(xx, yy, xx + 14, yy + 18, (255, 220, 140))
+    c.rect(796, 400, 804, 740, (80, 54, 44))
+    c.rr(720, 1250, 1100, 1500, 16, (150, 70, 82))
+    c.rr(720, 1210, 1100, 1290, 16, (236, 226, 206))
+    c.rr(300, 1280, 700, 1500, 14, (88, 66, 56))
+    c.rect(300, 1280, 700, 1316, (176, 176, 184))
+    c.rr(360, 1170, 630, 1290, 26, (84, 88, 98))
+    c.rr(372, 1180, 618, 1206, 12, (120, 126, 140))
+    c.ell(495, 1186, 118, 16, (226, 150, 62))
+    c.rect(330, 1316, 670, 1330, (255, 140, 60, 180))
+    c.blur(4)
+    c.glow(495, 1230, 480, (255, 180, 100), 0.5)
+    abuela_stand(c, 230, 1500, 1.0, mood="smile", arms=False)
+    ty = 1500 - 560
+    limb(c, [(230 - 88, ty + 56), (230 - 130, ty + 150), (230 - 80, ty + 230)], SKIN_A, 40)
+    c.ell(230 - 78, ty + 236, 21, 21, SKIN_A)
+    matias_body(c, 810, 1500, 1.0, right_arm=True, left_arm=True)
+    head(c, 810, 1500 - 640 + 0 - 92, 1.02, SKIN, HAIR, "messy", "smile")
+    c.save("s2")
+
+
+n2_arm_stir = scene3_arm_stir
+
+
+def n3():
+    """Amanece: la abuela pálida en la cama, el reloj marca las 7:20."""
+    c = C()
+    c.grad(0, 1920, (150, 112, 96), (84, 58, 62))
+    c.rect(0, 1560, W, 1920, (96, 68, 60))
+    c.blur(4)
+    c.glow(130, 300, 700, (255, 190, 120), 0.5)
+    c.rr(40, 160, 260, 560, 14, (80, 54, 44))                # ventana con luz de amanecer
+    c.rr(56, 176, 244, 544, 8, (255, 204, 150))
+    clock(c, 640, 330, 150, 7, 20)
+    c.rr(540, 1520, 1000, 1700, 24, (150, 70, 82))           # cobija de la abuela
+    c.blur(3)
+    # maleta del partido
+    c.rr(60, 1630, 300, 1790, 30, (30, 44, 100))
+    c.rr(60, 1630, 300, 1680, 30, (250, 204, 21))
+    # Matías (busto) y la abuela pálida
+    c.rr(130, 1480, 480, 1920, 70, YEL)
+    c.rr(300, 1490, 480, 1920, 70, (YEL_SH[0], YEL_SH[1], YEL_SH[2], 150))
+    head(c, 300, 1350, 1.05, SKIN, HAIR, "messy", "worry", look=1)
+    c.rr(610, 1540, 960, 1920, 70, (170, 130, 190))
+    head(c, 790, 1400, 1.12, (216, 176, 152), HAIR, "bun", "worry", old=True)
+    note(c, 470, 1760, 0.9)
+    c.save("s3", shift=0)
+
+
+def n4():
+    """Decisión única: A) el partido (equipo)  B) la abuela (familia)."""
+    c = C()
+    c.grad(0, 560, (255, 196, 140), (255, 230, 180))
+    mountains(c, 520, (200, 150, 170), (110, 156, 110), seed=9)
+    c.rect(0, 600, W, 940, (88, 170, 70))
+    c.grad(600, 940, (120, 190, 80), (70, 150, 60))
+    goal(c, 640, 400, 1000, 600)
+    for (x, y, s) in ((120, 760, 0.55), (220, 840, 0.6), (900, 800, 0.6)):
+        cone(c, x, y, s)
+    c.grad(940, 1920, (126, 76, 62), (70, 42, 58))
+    c.rect(0, 1760, W, 1920, (58, 40, 50))
+    c.blur(5)
+    c.glow(560, 1460, 760, (255, 200, 120), 0.45)
+    c.rr(130, 620, 480, 940, 70, YEL)
+    c.rr(300, 630, 480, 940, 70, (YEL_SH[0], YEL_SH[1], YEL_SH[2], 150))
+    head(c, 300, 500, 1.05, SKIN, HAIR, "messy", "determined", look=1)
+    c.rr(600, 620, 950, 940, 70, (28, 44, 100))
+    c.rr(780, 630, 950, 940, 70, (20, 32, 78, 150))
+    head(c, 780, 500, 1.0, SKIN_C, (30, 22, 24), "long", "smile")
+    c.rr(130, 1560, 480, 1900, 70, YEL)
+    c.rr(300, 1570, 480, 1900, 70, (YEL_SH[0], YEL_SH[1], YEL_SH[2], 150))
+    head(c, 300, 1420, 1.05, SKIN, HAIR, "messy", "worry", look=1)
+    c.rr(640, 1560, 940, 1900, 70, (170, 130, 190))
+    head(c, 790, 1470, 1.12, (216, 176, 152), HAIR, "bun", "worry", old=True)
+    note(c, 470, 1810, 0.9)
+    c.rect(0, 930, W, 950, (255, 255, 255))
+    c.rr(30, 980, 150, 1100, 30, (250, 204, 21))
+    c.text(90, 1040, "B", 90, (30, 30, 30))
+    c.rr(30, 40, 150, 160, 30, (250, 204, 21))
+    c.text(90, 100, "A", 90, (30, 30, 30))
+    c.save("s4", shift=0)
+
+
+scene1, scene2, scene3, scene4 = n1, n2, n3, n4
+
+
 if __name__ == "__main__":
-    scene1(); scene2(); scene3(); scene4(); scene5()
+    scene1(); scene2(); scene3(); scene4()
     from PIL import Image
-    ims = [Image.open(f"{OUT4}/s{i}.png").resize((324, 576)) for i in range(1, 6)]
-    sheet = Image.new("RGB", (324 * 5 + 40, 576), (20, 20, 20))
+    ims = [Image.open(f"{OUT4}/s{i}.png").resize((324, 576)) for i in range(1, 5)]
+    sheet = Image.new("RGB", (324 * 4 + 30, 576), (20, 20, 20))
     for i, im in enumerate(ims):
         sheet.paste(im, (i * 334, 0))
     sheet.save("/home/claude/matias_video4/tmp/contact.png")

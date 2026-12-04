@@ -39,105 +39,93 @@ def pad(inst, t0, ln, notes, vel=40):
         add(inst, t0, ln, n, vel)
 
 
-# ---------------------------------------------------------------- Escena 1: Medellín al amanecer (La menor, 76 bpm)
+# ---------------------------------------------------------------- Escena 1: el ultimátum (Re menor, 100 bpm, tenso)
 s, d = SC[1]["start"], SC[1]["dur"]
-beat = 60 / 76
-prog = [(45, [57, 60, 64]), (41, [53, 57, 60]), (48, [55, 60, 64]), (43, [55, 59, 62])]
-for b in range(4):
-    t = s + b * 4 * beat
-    if t > s + d:
-        break
-    bar_fingerpick("guitar", t, beat, prog[b][0], prog[b][1], vel=58)
-    if b >= 1:
-        pad("strings", t, 4 * beat, prog[b][1], vel=34)
-# motivo de la abuela (flauta) cuando termina de hablar
-tf = s + L["s1_b"]["t1"] + 0.1
-for k, (n, ln) in enumerate([(69, 0.6), (72, 0.6), (74, 0.6), (72, 1.2)]):
-    add("flute", tf + k * 0.62, ln, n, 62)
-
-# ---------------------------------------------------------------- Escena 2: bus nocturno (62 bpm)
-s, d = SC[2]["start"], SC[2]["dur"]
-beat = 60 / 62
-prog = [(45, [57, 60, 64]), (40, [55, 59, 64]), (41, [53, 57, 60]), (48, [55, 60, 64])]
-for b in range(3):
-    t = s + b * 4 * beat
-    root, tones = prog[b]
-    pad("cello", t, 4 * beat, [root], vel=60)
-    pad("strings", t, 4 * beat, tones, vel=36)
-    for k in range(4):
-        add("piano", t + k * beat, beat * 1.5, tones[k % 3] + 12, 48 + 6 * (k == 0))
-for k in range(5):
-    add("celesta", s + 0.8 + k * 1.37, 1.2, 88 + [0, 2, -3, 4, -1][k], 46)
-
-# ---------------------------------------------------------------- Escena 3: el cuartico (104 bpm, Do mayor, cálido)
-s, d = SC[3]["start"], SC[3]["dur"]
-beat = 60 / 104
-prog = [(48, [64, 67, 72]), (43, [62, 67, 71]), (45, [64, 69, 72]), (41, [65, 69, 72])]
-for b in range(4):
-    t = s + b * 4 * beat
-    if t > s + d:
-        break
-    root, tones = prog[b]
-    for k in range(8):
-        add("marimba", t + k * beat / 2, beat * 0.45, tones[[0, 1, 2, 1, 0, 1, 2, 1][k]], 68 + 8 * (k % 4 == 0))
-    for k in (0, 2):
-        add("pizz", t + k * beat, beat * 0.9, root, 80)
-    for k in (1, 3):
-        pad("guitar", t + k * beat, beat * 0.5, tones[:3], vel=52)
-tsw = s + L["s3_b"]["t0"]
-pad("strings", tsw, 2.2, [60, 64, 67, 72], vel=52)        # sube la emoción cuando Matías dice "usted lo vuelve grande"
-for k in range(3):
-    add("woodblock" if False else "marimba", s + 0.9 + k * 1.9, 0.12, 96, 40)
-
-# ---------------------------------------------------------------- Escena 4: la cancha (92 bpm, Re menor, juguetón y tenso)
-s, d = SC[4]["start"], SC[4]["dur"]
-beat = 60 / 92
+beat = 60 / 100
+add("drums", s + 0.05, 0.4, 45, 110)                        # golpe de tom: gancho
+pad("strings", s + 0.05, 1.8, [50, 57, 62, 65], vel=70)
 prog = [(50, [57, 62, 65]), (46, [58, 62, 65]), (43, [58, 62, 67]), (45, [61, 64, 69])]
-t_drop = s + L["s4_b"]["t0"] - 0.1
+t_c = s + L["s1_c"]["t0"] - 0.1
 for b in range(4):
-    t = s + b * 4 * beat
+    t = s + 2.0 + b * 4 * beat
     if t > s + d:
         break
     root, tones = prog[b]
     for k in range(8):
         tk = t + k * beat / 2
-        if tk < t_drop:
-            add("marimba", tk, beat * 0.3, tones[[0, 2, 1, 2, 0, 2, 1, 2][k]] + 12, 66)
-    for k in (0, 1, 2, 3):
+        if tk < t_c:
+            add("marimba", tk, beat * 0.3, tones[[0, 2, 1, 2, 0, 2, 1, 2][k]] + 12, 58)
+    for k in range(4):
         tk = t + k * beat
-        add("pizz", tk, beat * 0.8, root, 74 if tk < t_drop else 56)
-        if tk < t_drop:
-            add("drums", tk, 0.1, 36, 80)
-            add("drums", tk + beat / 2, 0.05, 42, 52)
-    for k in (1, 3):
-        tk = t + k * beat
-        if tk < t_drop:
-            add("drums", tk, 0.1, 38, 66)
-pad("cello", t_drop, 4.5, [38, 45], vel=58)               # baja la energía: Santi dice "no tengo hambre"
-pad("strings", t_drop, 4.5, [57, 62, 65], vel=30)
+        if tk < t_c:
+            add("pizz", tk, beat * 0.8, root, 70)
+            add("drums", tk, 0.1, 36, 74)
+            if k % 2:
+                add("drums", tk, 0.1, 38, 60)
+add("cello", s + L["s1_b"]["t0"], 1.9, 38, 70)               # amenaza de Santi
+pad("strings", t_c, 4.5, [53, 57, 60, 65], vel=52)             # la promesa de Matías: se abre el acorde (Fa)
+add("guitar", t_c + 0.3, 1.5, 65, 60)
+add("guitar", t_c + 0.8, 1.5, 69, 60)
 
-# ---------------------------------------------------------------- Escena 5: decisión (72 bpm, suspenso suave)
-s, d = SC[5]["start"], SC[5]["dur"]
+# ---------------------------------------------------------------- Escena 2: la noche en el cuartico (Do mayor, 104 bpm, cálido) y el mareo
+s, d = SC[2]["start"], SC[2]["dur"]
+beat = 60 / 104
+td = s + L["s2_c"]["t0"]
+prog = [(48, [64, 67, 72]), (43, [62, 67, 71]), (45, [64, 69, 72]), (41, [65, 69, 72])]
+for b in range(4):
+    t = s + b * 4 * beat
+    if t >= td - 0.3:
+        break
+    root, tones = prog[b]
+    for k in range(8):
+        tk = t + k * beat / 2
+        if tk < td - 0.2:
+            add("marimba", tk, beat * 0.45, tones[[0, 1, 2, 1, 0, 1, 2, 1][k]], 66 + 8 * (k % 4 == 0))
+    for k in (0, 2):
+        add("pizz", t + k * beat, beat * 0.9, root, 78)
+    for k in (1, 3):
+        if t + k * beat < td - 0.2:
+            pad("guitar", t + k * beat, beat * 0.5, tones[:3], vel=50)
+pad("strings", s + L["s2_b"]["t0"], 2.4, [60, 64, 67, 72], vel=48)   # "la dejo orgullosa"
+# el mareo: la música se corta y quedan un clavo disonante y el latido
+add("drums", td - 0.05, 0.3, 56, 90)                                   # clanc de la cuchara
+pad("strings", td, d - L["s2_c"]["t0"], [53, 59, 66], vel=44)
+for k in range(24):
+    add("violin", td + 0.1 + k * 0.08, 0.07, 84 if k % 2 == 0 else 85, 30)
+add("bell", td + 0.2, 2.0, 59, 60)
+for k in range(3):
+    add("drums", td + 0.2 + k * 0.7, 0.3, 41, 70)                      # latido
+
+# ---------------------------------------------------------------- Escena 3: amanece, el reloj corre (La menor, 60 bpm)
+s, d = SC[3]["start"], SC[3]["dur"]
+for k in range(int(d / 0.5)):
+    add("drums", s + k * 0.5, 0.05, 77 if k % 2 == 0 else 76, 46 + min(30, k * 1.6))   # tic-tac del reloj, cada vez más fuerte
+pad("cello", s, d, [45], vel=56)
+for k, n in enumerate([69, 72, 71, 67, 69]):
+    add("piano", s + 0.4 + k * 1.5, 1.6, n, 46 + 3 * k)
+for k in range(8):
+    pad("strings", s + 0.5 + k * 1.0, 1.4, [57, 60, 64][: 1 + k // 3], vel=28 + 3 * k)
+
+# ---------------------------------------------------------------- Escena 4: la decisión (La menor, 72 bpm, suspenso)
+s, d = SC[4]["start"], SC[4]["dur"]
 beat = 60 / 72
 prog = [(45, [57, 60, 64]), (41, [53, 57, 60]), (48, [55, 60, 64]), (43, [55, 59, 62])]
-nb = int(d / (4 * beat)) + 1
-for b in range(nb):
+for b in range(int(d / (4 * beat)) + 1):
     t = s + b * 4 * beat
     if t > s + d:
         break
     root, tones = prog[b % 4]
     for k in range(8):
         add("piano", t + k * beat / 2, beat * 0.9, ([root] + tones)[[0, 2, 1, 3, 2, 1, 3, 2][k]] + (12 if k else 0), 54 + 8 * (k == 0))
-    pad("strings", t, 4 * beat, tones, vel=38)
-# temblor de cuerdas mientras la abuela se marea
-for k in range(30):
-    add("violin", s + 0.5 + k * 0.1, 0.09, 81 if k % 2 == 0 else 83, 34)
-add("bell", s + 1.0, 2.0, 57, 60)
-tq = s + L["s5_q"]["t0"]
-for k, n in enumerate([69, 72, 76]):                      # arpegio ascendente al aparecer la pregunta
+    pad("strings", t, 4 * beat, tones, vel=40)
+    for k in range(4):
+        add("drums", t + k * beat, 0.2, 41, 44)                # latido
+for k in range(int(d / 0.5)):
+    add("drums", s + k * 0.5, 0.05, 77 if k % 2 == 0 else 76, 34)
+tq = s + L["s4_q"]["t0"]
+for k, n in enumerate([69, 72, 76]):
     add("harp", tq + k * 0.18, 1.2, n, 70)
-# final suspendido
-pad("strings", s + d - 3.2, 3.0, [55, 60, 62], vel=40)
+pad("strings", s + d - 3.2, 3.0, [55, 60, 62], vel=44)
 
 # ---------------------------------------------------------------- render
 x = render(ev, DUR + 1.0)[: int(DUR * SR)]
@@ -152,17 +140,12 @@ x = x + wet
 N = len(x)
 t_all = np.arange(N) / SR
 noise = rng.standard_normal(N)
-# motor del bus (escena 2)
+# hervor de la olla (escena 2, hasta el mareo)
 s2, d2 = SC[2]["start"], SC[2]["dur"]
-low = lfilter([0.02], [1, -0.98], noise)
-fx = np.zeros(N)
-m2 = (t_all >= s2) & (t_all < s2 + d2)
-fx[m2] = low[m2] * (0.9 + 0.1 * np.sin(2 * np.pi * 9 * t_all[m2])) * 0.9
-# hervor de la olla (escena 3)
-s3, d3 = SC[3]["start"], SC[3]["dur"]
 hi = noise - lfilter([0.3], [1, -0.7], noise)
-m3 = (t_all >= s3) & (t_all < s3 + d3)
-fx[m3] += hi[m3] * 0.010 * (0.7 + 0.3 * np.sin(2 * np.pi * 0.8 * t_all[m3]))
+fx = np.zeros(N)
+m2 = (t_all >= s2) & (t_all < s2 + L["s2_c"]["t0"] + 0.0)
+fx[m2] += hi[m2] * 0.010 * (0.7 + 0.3 * np.sin(2 * np.pi * 0.8 * t_all[m2]))
 # música normalizada por RMS
 rms = np.sqrt((x ** 2).mean())
 x = x / rms * 0.085
