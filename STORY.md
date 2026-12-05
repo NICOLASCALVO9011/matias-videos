@@ -39,3 +39,9 @@ Rutas de trabajo: /home/claude/matias_video2/{frames,tmp}; modelos TTS en /home/
 - Los capítulos se renderizan con tools/anim.py: cabezas como sprites con boca sincronizada con la voz (3 estados), parpadeo, cabeceo y vaivén; sprites sueltos (balón, Matías corriendo, corazones). Plantilla sin cabezas: art_cap2.py con SPLIT=True.
 - Cap 2 animado: cap2/cap2_anim.mp4 (programado jue 3-dic). Adelanto: teaser2/teaser2_anim.mp4 (programado mié 2-dic).
 - Para cap N: copiar tts_cap2/art_cap2/build_cap2/audio_cap2/anim_cap2 a *_capN, cambiar guion y escenas, correr: tts -> audio -> anim_capN.py -> concat -> mux.
+
+
+## Cap 5 (rama A ganó: Matías va al partido; la abuela va al médico) — 5 dic 2026
+Una sola decisión: ¿quién patea el penal del cupo? A) lo patea Matías (se la juega) B) se lo pasa a Santi (confía en su rival).
+Gancho en el fotograma 0: "Su abuela, en el médico. Él, en el penal." Sin recap inicial; 40,4 s.
+Hilos abiertos: resultado de la consulta de la abuela (se revela en el cap. 6 sea cual sea la opción); Santi dolido ("la otra vez no me la pasaste"); Carolina anota todo; el cupo depende del penal.
