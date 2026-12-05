@@ -45,4 +45,5 @@ Rutas de trabajo: /home/claude/matias_video2/{frames,tmp}; modelos TTS en /home/
 Matías gana el cupo en el partido. El médico dice que la abuela necesita cuidado todos los días; ella le pide que no le diga nada a Carolina. Carolina: "Antes de firmar... ¿hay algo que yo deba saber?"
 Una sola decisión: A) le cuenta la verdad a Carolina B) se calla y firma.
 Gancho en el fotograma 0: "Ganó el cupo. Pero su abuela está enferma." Sin recap inicial; 38,5 s.
-Hilos abiertos: Santi pierde el cupo (dolido); diagnóstico/cuidado diario de la abuela; si A: reacción de Carolina (¿retira el cupo o ayuda?); si B: el secreto pesa y la abuela lo sabe.
+Votación del cap 4: no se pudo contar (faltan YOUTUBE_API_KEY e INSTAGRAM_TOKEN; TikTok no es legible); el piloto automático eligió A (más costo emocional: el cupo ganado choca con la abuela enferma, y mantiene vivo el hilo de su cuidado). Publicado cap5/cap5_a.mp4, programado sáb 5-dic (IG 12:15, YT 12:25, TikTok 12:35).
+Hilos abiertos: rama B descartada del cap 4 (quedarse con la abuela): Matías no estuvo a su lado en la mañana del mareo, culpa que pesa; Santi pierde el cupo (dolido); diagnóstico/cuidado diario de la abuela; si A: reacción de Carolina (¿retira el cupo o ayuda?); si B: el secreto pesa y la abuela lo sabe.
