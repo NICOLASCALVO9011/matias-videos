@@ -42,6 +42,7 @@ Rutas de trabajo: /home/claude/matias_video2/{frames,tmp}; modelos TTS en /home/
 
 
 ## Cap 5 (rama A ganó: Matías va al partido; la abuela va al médico) — 5 dic 2026
-Una sola decisión: ¿quién patea el penal del cupo? A) lo patea Matías (se la juega) B) se lo pasa a Santi (confía en su rival).
-Gancho en el fotograma 0: "Su abuela, en el médico. Él, en el penal." Sin recap inicial; 40,4 s.
-Hilos abiertos: resultado de la consulta de la abuela (se revela en el cap. 6 sea cual sea la opción); Santi dolido ("la otra vez no me la pasaste"); Carolina anota todo; el cupo depende del penal.
+Matías gana el cupo en el partido. El médico dice que la abuela necesita cuidado todos los días; ella le pide que no le diga nada a Carolina. Carolina: "Antes de firmar... ¿hay algo que yo deba saber?"
+Una sola decisión: A) le cuenta la verdad a Carolina B) se calla y firma.
+Gancho en el fotograma 0: "Ganó el cupo. Pero su abuela está enferma." Sin recap inicial; 38,5 s.
+Hilos abiertos: Santi pierde el cupo (dolido); diagnóstico/cuidado diario de la abuela; si A: reacción de Carolina (¿retira el cupo o ayuda?); si B: el secreto pesa y la abuela lo sabe.

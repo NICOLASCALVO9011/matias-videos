@@ -73,13 +73,12 @@ def prepare(i):
     plate = f"{PL}/s{i}.png"
     layers, vib = [], 0
     if i == 1:
-        layers = [HeadActor(caps[0], None, 1, shift), HeadActor(caps[1], env(1, "M"), 2, shift),
-                  HeadActor(caps[2], env(1, "S"), 3, shift)]
+        layers = [HeadActor(caps[0], env(1, "C"), 1, shift), HeadActor(caps[1], env(1, "M"), 2, shift),
+                  HeadActor(caps[2], None, 3, shift)]
     elif i == 2:
-        layers = [HeadActor(caps[0], env(2, "A"), 5, shift)]
+        layers = [HeadActor(caps[0], None, 4, shift), HeadActor(caps[1], env(2, "A"), 5, shift)]
     elif i == 3:
-        layers = [HeadActor(caps[0], None, 6, shift), HeadActor(caps[1], None, 7, shift),
-                  HeadActor(caps[2], env(3, "S"), 8, shift)]
+        layers = [HeadActor(caps[0], None, 6, shift), HeadActor(caps[1], env(3, "C"), 7, shift)]
     elif i == 4:
         layers = [HeadActor(caps[k], None, 10 + k, shift) for k in range(len(caps))]
     return plate, layers, vib

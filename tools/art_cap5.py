@@ -25,7 +25,7 @@ def spot(c, x, y):
 
 
 def n1():
-    """Gancho: el penal del cupo. Matías, Carolina y Santi; el balón en el punto penal."""
+    """Gancho: Matías gana el cupo. Carolina lo felicita; Santi, atrás, agacha la cabeza."""
     c = C()
     gold_pitch(c, 900)
     c.rect(0, 0, W, 1920, (255, 255, 255, 18))
@@ -34,13 +34,11 @@ def n1():
         cone(c, x, y, s)
     c.blur(5)
     c.ell(540, 1522, 190, 28, (0, 0, 0, 60))
-    carolina(c, 540, 1500, 1.1, cheer=False)
+    carolina(c, 540, 1500, 1.1, cheer=True)
     c.ell(215, 1522, 200, 30, (0, 0, 0, 60))
-    matias_stand(c, 215, 1500, 1.15, mood="determined")
+    matias_stand(c, 215, 1500, 1.15, mood="smile")
     c.ell(865, 1522, 200, 30, (0, 0, 0, 60))
-    santi_stand(c, 865, 1500, 1.15, mood="smile")
-    spot(c, 400, 1596)
-    ball(c, 400, 1578, 30)
+    santi_stand(c, 865, 1500, 1.15, mood="worry")
     c.save("s1")
 
 
@@ -66,55 +64,56 @@ def n2():
     c.rr(780, 470, 1050, 540, 12, (30, 64, 175))
     c.text(915, 505, "CONSULTORIO 2", 28, (255, 255, 255))
     c.blur(3)
-    chair(c, 40, 1180, 300, 1920)
-    chair(c, 780, 1180, 1040, 1920)
-    # la abuela (busto) en la silla del centro
-    c.rr(330, 1180, 760, 1920, 60, (52, 120, 150))
-    c.rr(380, 1500, 720, 1920, 70, (170, 130, 190))
-    c.rr(540, 1510, 720, 1920, 70, (130, 96, 150, 150))
-    head(c, 550, 1380, 1.12, SKIN_AB, HAIR, "bun", "worry", old=True)
-    note(c, 550, 1640, 1.1)
-    c.ell(480, 1640, 26, 26, SKIN_AB)
-    c.ell(620, 1640, 26, 26, SKIN_AB)
+    c.rr(330, 1180, 1040, 1920, 60, (52, 120, 150))
+    # Matías (busto, a la izquierda) y la abuela (a la derecha) con la orden médica
+    c.rr(70, 1500, 430, 1920, 70, YEL)
+    c.rr(250, 1510, 430, 1920, 70, (YEL_SH[0], YEL_SH[1], YEL_SH[2], 150))
+    head(c, 250, 1370, 1.08, SKIN, HAIR, "messy", "worry", look=1)
+    c.rr(560, 1500, 960, 1920, 70, (170, 130, 190))
+    c.rr(760, 1510, 960, 1920, 70, (130, 96, 150, 150))
+    head(c, 760, 1360, 1.12, SKIN_AB, HAIR, "bun", "worry", old=True)
+    note(c, 760, 1650, 1.1)
+    c.ell(690, 1650, 26, 26, SKIN_AB)
+    c.ell(830, 1650, 26, 26, SKIN_AB)
     c.save("s2", shift=0)
 
 
 def n3():
-    """Matías y Santi cara a cara; Carolina atrás, con su libreta."""
+    """Carolina pregunta: ¿hay algo que deba saber? Bustos de Matías y Carolina."""
     c = C()
     gold_pitch(c, 780)
     c.rect(0, 0, W, 1920, (255, 255, 255, 12))
     goal(c, 300, 430, 780, 700)
     c.blur(5)
-    carolina(c, 540, 1250, 0.62, cheer=False)
     c.rr(120, 1180, 480, 1920, 70, YEL)
     c.rr(300, 1190, 480, 1920, 70, (YEL_SH[0], YEL_SH[1], YEL_SH[2], 150))
     head(c, 300, 1050, 1.1, SKIN, HAIR, "messy", "worry", look=1)
-    c.rr(600, 1180, 960, 1920, 70, RED)
-    c.rr(780, 1190, 960, 1920, 70, (150, 30, 40, 150))
-    head(c, 780, 1050, 1.08, SKIN_S, (60, 40, 30), "cap", "worry")
+    c.rr(600, 1180, 960, 1920, 70, (28, 44, 100))
+    c.rr(780, 1190, 960, 1920, 70, (20, 32, 78, 150))
+    head(c, 780, 1050, 1.08, SKIN_C, (30, 22, 24), "long", "smile")
     c.save("s3", shift=0)
 
 
 def n4():
-    """Decisión única. A) lo patea él  B) se lo pasa a Santi."""
+    """Decisión única. A) le cuenta la verdad a Carolina  B) se calla y firma (secreto con la abuela)."""
     c = C()
     pitch_bg(c, 560)                                   # panel A
     c.rect(0, 940, W, 1920, (88, 150, 76))             # panel B
-    c.grad(940, 1920, (126, 100, 70), (70, 62, 50))
+    c.grad(940, 1920, (126, 76, 62), (70, 42, 58))
     c.blur(5)
-    c.glow(560, 1460, 760, (255, 200, 120), 0.4)
+    c.glow(560, 1460, 760, (255, 200, 120), 0.45)
     c.rr(130, 620, 480, 940, 70, YEL)
     c.rr(300, 630, 480, 940, 70, (YEL_SH[0], YEL_SH[1], YEL_SH[2], 150))
-    head(c, 300, 500, 1.05, SKIN, HAIR, "messy", "determined", look=1)
-    spot(c, 790, 880)
-    ball(c, 790, 856, 42)
+    head(c, 300, 500, 1.05, SKIN, HAIR, "messy", "worry", look=1)
+    c.rr(600, 620, 950, 940, 70, (28, 44, 100))
+    c.rr(780, 630, 950, 940, 70, (20, 32, 78, 150))
+    head(c, 780, 500, 1.0, SKIN_C, (30, 22, 24), "long", "smile")
     c.rr(130, 1560, 480, 1900, 70, YEL)
     c.rr(300, 1570, 480, 1900, 70, (YEL_SH[0], YEL_SH[1], YEL_SH[2], 150))
-    head(c, 300, 1420, 1.05, SKIN, HAIR, "messy", "smile", look=1)
-    c.rr(600, 1560, 950, 1900, 70, RED)
-    c.rr(780, 1570, 950, 1900, 70, (150, 30, 40, 150))
-    head(c, 780, 1420, 1.05, SKIN_S, (60, 40, 30), "cap", "smile")
+    head(c, 300, 1420, 1.05, SKIN, HAIR, "messy", "worry", look=1)
+    c.rr(640, 1560, 940, 1900, 70, (170, 130, 190))
+    head(c, 790, 1470, 1.12, SKIN_AB, HAIR, "bun", "worry", old=True)
+    note(c, 470, 1810, 0.9)
     c.rect(0, 930, W, 950, (255, 255, 255))
     c.rr(30, 980, 150, 1100, 30, (250, 204, 21))
     c.text(90, 1040, "B", 90, (30, 30, 30))

@@ -42,25 +42,25 @@ def build(which):
     p1 = (t, w, h, 540, 120, 0.0, 3.6)
     t, w, h = C("c5_t2", "TÚ DECIDES", dict(fg=(250, 204, 21), bg=(0, 0, 0, 0)), size=84, maxw=1000, sw=8)
     p2 = (t, w, h, 540, 250, 0.0, 3.6)
-    t, w, h = C("c5_hook", "SU ABUELA, EN EL MÉDICO. ÉL, EN EL PENAL.", dict(fg=(20, 20, 20), bg=(255, 205, 0, 255)), size=56, maxw=860)
+    t, w, h = C("c5_hook", "GANÓ EL CUPO. PERO SU ABUELA ESTÁ ENFERMA.", dict(fg=(20, 20, 20), bg=(255, 205, 0, 255)), size=56, maxw=860)
     hook = (t, w, h, 540, 1215, 0.0, 3.6)
     t, w, h = C("c5_recap", "Matías, 9 años, sueña con ser futbolista", VO, size=36, maxw=980)
     recap = (t, w, h, 540, 1385, 0.0, 3.6)
     S[1] = partial(scene, 1, D[1], (1.0, 1.06), (0.5, 0.5), (0.5, 0.45), [
         p1, p2, hook, recap,
-        pill("c5_santi", "Santi Ferro", L["s1_b"]["t0"] - 0.1, L["s1_b"]["t1"] + 0.35, cy=430, cx=865),
-        cap("s1_a", VO, end=L["s1_a"]["t1"] + 0.35), cap("s1_b", DLG), cap("s1_c", DLG, end=D[1])])
-    # ---- Escena 2 (la abuela sola)
+        pill("c5_car", "Carolina Mejía", L["s1_a"]["t0"] - 0.1, L["s1_a"]["t1"] + 0.35, cy=430, cx=540),
+        cap("s1_a", DLG), cap("s1_b", DLG, end=D[1])])
+    # ---- Escena 2 (la clínica)
     S[2] = partial(scene, 2, D[2], (1.0, 1.06), (0.5, 0.5), (0.5, 0.6), [
         pill("c5_clin", "En la clínica", 0.2, L["s2_a"]["t0"] + 2.6, cy=700, cx=380),
-        cap("s2_a", VO, cy=1000), cap("s2_b", DLG, cy=1000), cap("s2_c", VO, cy=1000, end=D[2])])
-    # ---- Escena 3 (Matías y Santi)
+        cap("s2_a", VO, cy=1000), cap("s2_b", DLG, cy=1000, end=D[2])])
+    # ---- Escena 3 (Carolina pregunta)
     S[3] = partial(scene, 3, D[3], (1.0, 1.08), (0.5, 0.5), (0.5, 0.6), [
-        pill("c5_santi2", "Santi Ferro", L["s3_a"]["t0"] - 0.1, L["s3_a"]["t1"] + 0.35, cy=900, cx=780),
+        pill("c5_car2", "Carolina Mejía", L["s3_a"]["t0"] - 0.1, L["s3_a"]["t1"] + 0.35, cy=900, cx=780),
         cap("s3_a", DLG), cap("s3_b", VO, end=D[3])])
     # ---- Escena 4 (decisión única)
     cap5 = cap("s4_a", VO, size=44, cy=225, maxw=1000)
-    t, w, h = C("s4_q", "¿QUIÉN PATEA EL PENAL?", dict(fg=(30, 24, 10), bg=(250, 204, 21, 250)), size=60, maxw=1000)
+    t, w, h = C("s4_q", "¿LE CUENTA O SE CALLA?", dict(fg=(30, 24, 10), bg=(250, 204, 21, 250)), size=60, maxw=1000)
     q = (t, w, h, 540, 978, L["s4_q"]["t0"] - 0.1, D[4])
     t, w, h = C("s4_A", L["s4_A"]["screen"], VO, size=46, maxw=1000)
     A = (t, w, h, 610, 250, L["s4_A"]["t0"] - 0.1, D[4])

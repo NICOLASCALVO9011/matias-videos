@@ -39,43 +39,33 @@ def pad(inst, t0, ln, notes, vel=40):
         add(inst, t0, ln, n, vel)
 
 
-# ---------------------------------------------------------------- Escena 1: el ultimátum (Re menor, 100 bpm, tenso)
+# ---------------------------------------------------------------- Escena 1: gana el cupo (Do mayor, alegre) y se enfría al hablar de la abuela
 s, d = SC[1]["start"], SC[1]["dur"]
-beat = 60 / 100
-add("drums", s + 0.05, 0.4, 45, 110)                        # golpe de tom: gancho
-pad("strings", s + 0.05, 1.8, [50, 57, 62, 65], vel=70)
-prog = [(50, [57, 62, 65]), (46, [58, 62, 65]), (43, [58, 62, 67]), (45, [61, 64, 69])]
-t_c = s + L["s1_c"]["t0"] - 0.1
-for b in range(4):
-    t = s + 2.0 + b * 4 * beat
-    if t > s + d:
-        break
-    root, tones = prog[b]
+beat = 60 / 112
+tb = s + L["s1_b"]["t0"] - 0.1
+add("drums", s + 0.05, 0.4, 45, 100)
+pad("strings", s + 0.05, 2.0, [48, 55, 64, 67], vel=60)
+for b_ in range(4):
+    t = s + 0.4 + b_ * 4 * beat
     for k in range(8):
         tk = t + k * beat / 2
-        if tk < t_c:
-            add("marimba", tk, beat * 0.3, tones[[0, 2, 1, 2, 0, 2, 1, 2][k]] + 12, 58)
-    for k in range(4):
-        tk = t + k * beat
-        if tk < t_c:
-            add("pizz", tk, beat * 0.8, root, 70)
-            add("drums", tk, 0.1, 36, 74)
-            if k % 2:
-                add("drums", tk, 0.1, 38, 60)
-add("cello", s + L["s1_b"]["t0"], 1.9, 38, 70)               # amenaza de Santi
-pad("strings", t_c, 4.5, [53, 57, 60, 65], vel=52)             # la promesa de Matías: se abre el acorde (Fa)
-add("guitar", t_c + 0.3, 1.5, 65, 60)
-add("guitar", t_c + 0.8, 1.5, 69, 60)
+        if tk < tb:
+            add("marimba", tk, beat * 0.4, [64, 67, 72, 67, 64, 67, 71, 67][k], 60 + 8 * (k % 4 == 0))
+    for k in (0, 2):
+        if t + k * beat < tb:
+            add("pizz", t + k * beat, beat * 0.8, 48 if b_ % 2 == 0 else 43, 72)
+pad("strings", tb, d - L["s1_b"]["t0"], [45, 52, 57, 60], vel=44)   # el acorde se vuelve menor
+add("guitar", tb + 0.3, 1.5, 64, 56)
 
 # ---------------------------------------------------------------- Escena 2: la clínica, la abuela sola (La menor, 66 bpm)
 s, d = SC[2]["start"], SC[2]["dur"]
 pad("strings", s, d, [45, 52, 57, 60], vel=34)
 for k, n in enumerate([69, 64, 67, 64, 72, 67, 69, 64]):
     add("piano", s + 0.3 + k * 1.0, 1.4, n, 44 + 2 * (k % 3))
-tn = s + L["s2_c"]["t0"]
+tn = s + L["s2_b"]["t1"] + 0.2
 add("bell", tn, 2.4, 79, 66)                                   # "ding" del turno
 add("drums", tn, 0.2, 41, 60)
-pad("strings", tn, d - L["s2_c"]["t0"], [48, 55, 60, 64], vel=40)
+pad("strings", tn, d - L["s2_b"]["t1"] - 0.2, [48, 55, 60, 64], vel=40)
 
 # ---------------------------------------------------------------- Escena 3: frente a frente (tic-tac y pulso, 72 bpm)
 s, d = SC[3]["start"], SC[3]["dur"]

@@ -36,18 +36,16 @@ VOICES = {
 CHILD = {"M": (1.75, 1.22), "S": (1.5, 1.14)}
 
 LINES = [
-    ("s1_a", 1, "Minuto 90. Uno a uno. Penal para su equipo.", "Minuto noventa. Uno a uno. Penal para su equipo.", "N"),
-    ("s1_b", 1, "Pásamela, Matías. Yo la pateo.", "Pásamela, Matías. Yo la pateo.", "S"),
-    ("s1_c", 1, "Es el penal del cupo, Santi.", "Es el penal del cupo, Santi.", "M"),
-    ("s2_a", 2, "Mientras tanto, su abuela esperaba al médico. Sola.", "Mientras tanto, su abuela esperaba al médico. Sola.", "N"),
-    ("s2_b", 2, "Que le vaya bien a mi muchacho.", "Que le vaya bien a mi muchacho.", "A"),
-    ("s2_c", 2, "Y llamaron su nombre.", "Y llamaron su nombre.", "N"),
-    ("s3_a", 3, "La otra vez no me la pasaste.", "La otra vez no me la pasaste.", "S"),
-    ("s3_b", 3, "Carolina lo anotaba todo. Y su abuela entraba sola al consultorio.", "Carolina lo anotaba todo. Y su abuela entraba sola al consultorio.", "N"),
-    ("s4_a", 4, "Su sueño, en el balón. Su abuela, en el consultorio.", "Su sueño, en el balón. Su abuela, en el consultorio.", "N"),
-    ("s4_q", 4, "¿QUIÉN PATEA EL PENAL?", "¿Quién patea el penal?", "N"),
-    ("s4_A", 4, "Él: se la juega", "Opción A: lo patea él.", "N"),
-    ("s4_B", 4, "Santi: confía en su rival", "Opción B: se lo pasa a Santi.", "N"),
+    ("s1_a", 1, "¡Felicitaciones, Matías! El cupo es tuyo.", "¡Felicitaciones, Matías! El cupo es tuyo.", "C"),
+    ("s1_b", 1, "¿Puedo ir a ver a mi abuela?", "¿Puedo ir a ver a mi abuela?", "M"),
+    ("s2_a", 2, "El médico fue claro: su abuela necesita cuidado todos los días.", "El médico fue claro: su abuela necesita cuidado todos los días.", "N"),
+    ("s2_b", 2, "No le diga nada a la seño, mijo. Usted firme ese cupo.", "No le diga nada a la seño, mijo. Usted firme ese cupo.", "A"),
+    ("s3_a", 3, "Antes de firmar... ¿hay algo que yo deba saber?", "Antes de firmar... ¿hay algo que yo deba saber?", "C"),
+    ("s3_b", 3, "Si lo cuenta, quizá pierda el cupo. Si lo calla, tendrá que mentir.", "Si lo cuenta, quizá pierda el cupo. Si lo calla, tendrá que mentir.", "N"),
+    ("s4_a", 4, "Un cupo en juego. Una abuela enferma. Y una verdad.", "Un cupo en juego. Una abuela enferma. Y una verdad.", "N"),
+    ("s4_q", 4, "¿LE CUENTA O SE CALLA?", "¿Le cuenta o se calla?", "N"),
+    ("s4_A", 4, "Le cuenta la verdad", "Opción A: le cuenta la verdad.", "N"),
+    ("s4_B", 4, "Se calla y firma", "Opción B: se calla y firma.", "N"),
     ("s4_v", 4, "Comenta A o B", "Tú decides. Comenta A o B.", "N"),
 ]
 
