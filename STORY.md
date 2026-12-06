@@ -47,3 +47,15 @@ Una sola decisión: A) le cuenta la verdad a Carolina B) se calla y firma.
 Gancho en el fotograma 0: "Ganó el cupo. Pero su abuela está enferma." Sin recap inicial; 38,5 s.
 Votación del cap 4: no se pudo contar (faltan YOUTUBE_API_KEY e INSTAGRAM_TOKEN; TikTok no es legible); el piloto automático eligió A (más costo emocional: el cupo ganado choca con la abuela enferma, y mantiene vivo el hilo de su cuidado). Publicado cap5/cap5_a.mp4, programado sáb 5-dic (IG 12:15, YT 12:25, TikTok 12:35).
 Hilos abiertos: rama B descartada del cap 4 (quedarse con la abuela): Matías no estuvo a su lado en la mañana del mareo, culpa que pesa; Santi pierde el cupo (dolido); diagnóstico/cuidado diario de la abuela; si A: reacción de Carolina (¿retira el cupo o ayuda?); si B: el secreto pesa y la abuela lo sabe.
+
+## Cap 6 (ganó A del cap 5: Matías le cuenta la verdad a Carolina) — 6 dic 2026
+Intro "Ayer tú decidiste. Ganó la opción A" (5,9 s) + 54,5 s = 60,4 s. Archivo: cap6/cap6_anim.mp4 (scripts tools/*_cap6.py).
+Matías le dice a Carolina que su abuela necesita cuidado diario; Carolina cierra la carpeta sin firmar: "Gracias por decirme la verdad. Déjame hablar con el club." En la clínica la abuela se entera ("Yo no quería ser un estorbo") y le acomoda la camiseta sin decir más. Esa noche Carolina llama: el club les presta un apartamentico con enfermera, pero por tres años en Bogotá. La abuela mira la notica: "Mijo... yo extraño mi casa."
+Una sola decisión: A) se quedan en Bogotá con la ayuda del club  B) vuelven a Medellín y el cupo es para Santi.
+Votación del cap 5: no se pudo contar (faltan YOUTUBE_API_KEY e INSTAGRAM_TOKEN en el entorno; TikTok no es legible). El piloto automático eligió A: la verdad abre la reacción de Carolina y hace pesar el hilo de la rama B (la abuela pidió silencio, ahora se siente un estorbo). Programado dom 6-dic (IG 12:15, YT 12:25, TikTok 12:35), thumbnailOffset 6500 ms.
+Hilos abiertos tras el cap 6:
+- Rama B descartada del cap 5 (callar y firmar): Matías rompió el pedido de la abuela; ella se siente un estorbo. Avanzado (escena de la camiseta); sigue abierto hasta que ella lo diga en voz alta o lo perdone.
+- Lo que la abuela dejó atrás (cap 3B): su casa, su barrio, los fritos. Avanzado: "yo extraño mi casa". Abierto.
+- Cuidado diario de la abuela: el club ofrece enfermera (solo si se quedan). Abierto.
+- Santi perdió el cupo y está dolido. Abierto (si gana B, el cupo vuelve a él).
+- Si gana A: la abuela lejos de su barrio, tristeza de ella; si gana B: Matías sin club, ¿Don Hernán y una segunda oportunidad desde Medellín?
