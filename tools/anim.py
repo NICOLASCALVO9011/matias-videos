@@ -186,7 +186,7 @@ def frames(plate_path, dur, layers, vib=0):
             yield fr.tobytes()
 
 
-def render_video(idx, dur, zoom, fx, fy, items, gen, tmp, fade_in=True):
+def render_video(idx, dur, zoom, fx, fy, items, gen, tmp, fade_in=True, fade_out=True):
     """Recibe los fotogramas por una tubería, aplica zoom suave y subtítulos, y escribe sceneN.mp4."""
     n = int(dur * FPS)
     inputs = ["-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
@@ -201,12 +201,15 @@ def render_video(idx, dur, zoom, fx, fy, items, gen, tmp, fade_in=True):
     last, nxt = "bg0", 1
     for j, it in enumerate(items):
         png, w, h, cx, cy, t0, t1 = it
-        f += (f";[{nxt}:v]format=rgba,fade=t=in:st={t0}:d=0.35:alpha=1,fade=t=out:st={t1 - 0.3}:d=0.3:alpha=1[c{j}]"
+        fi_ = f",fade=t=in:st={t0}:d=0.35:alpha=1" if t0 > 0.01 else ""
+        fo_ = f",fade=t=out:st={t1 - 0.3}:d=0.3:alpha=1" if t1 < dur - 0.05 else ""
+        f += (f";[{nxt}:v]format=rgba{fi_}{fo_}[c{j}]"
               f";[{last}][c{j}]overlay=x={int(cx - w / 2)}:y={int(cy - h / 2)}:format=auto[o{j}]")
         last = f"o{j}"
         nxt += 1
     fin = "fade=t=in:st=0:d=0.3," if fade_in else ""
-    f += f";[{last}]{fin}fade=t=out:st={dur - 0.3}:d=0.3[v]"
+    fout = f"fade=t=out:st={dur - 0.3}:d=0.3" if fade_out else "null"
+    f += f";[{last}]{fin}{fout}[v]"
     out_tmp = f"{tmp}/scene{idx}.part.mp4"
     out = f"{tmp}/scene{idx}.mp4"
     cmd = ["ffmpeg", "-y", "-loglevel", "error"] + inputs + ["-filter_complex", f, "-map", "[v]", "-frames:v", str(n),

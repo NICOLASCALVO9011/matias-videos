@@ -15,7 +15,7 @@ TL = json.load(open(f"{TMP}/timeline.json"))
 SC = {int(k): v for k, v in TL["scenes"].items()}
 L = TL["lines"]
 DUR = TL["total"]
-rng = np.random.default_rng(5)
+rng = np.random.default_rng(6)
 ev = []
 
 
@@ -39,50 +39,37 @@ def pad(inst, t0, ln, notes, vel=40):
         add(inst, t0, ln, n, vel)
 
 
-# ---------------------------------------------------------------- Escena 1: la verdad (empieza tibio y se vuelve menor tras la confesión)
-s, d = SC[1]["start"], SC[1]["dur"]
-beat = 60 / 112
-tb = s + L["s1_a"]["t0"] + 0.3
-add("drums", s + 0.05, 0.4, 45, 100)
-pad("strings", s + 0.05, 2.0, [48, 55, 64, 67], vel=60)
-for b_ in range(4):
-    t = s + 0.4 + b_ * 4 * beat
-    for k in range(8):
-        tk = t + k * beat / 2
-        if tk < tb:
-            add("marimba", tk, beat * 0.4, [64, 67, 72, 67, 64, 67, 71, 67][k], 60 + 8 * (k % 4 == 0))
-    for k in (0, 2):
-        if t + k * beat < tb:
-            add("pizz", t + k * beat, beat * 0.8, 48 if b_ % 2 == 0 else 43, 72)
-pad("strings", tb, d - 0.8, [45, 52, 57, 60], vel=44)
-add("piano", s + L["s1_c"]["t0"], 2.0, 60, 48)
-add("piano", s + L["s1_c"]["t0"], 2.0, 64, 44)   # el acorde se vuelve menor
-add("guitar", tb + 0.3, 1.5, 64, 56)
-
-# ---------------------------------------------------------------- Escena 2: la clínica, la abuela sola (La menor, 66 bpm)
-s, d = SC[2]["start"], SC[2]["dur"]
-pad("strings", s, d, [45, 52, 57, 60], vel=34)
-for k, n in enumerate([69, 64, 67, 64, 72, 67, 69, 64]):
-    add("piano", s + 0.3 + k * 1.0, 1.4, n, 44 + 2 * (k % 3))
-tn = s + L["s2_b"]["t1"] + 0.2
-pad("strings", tn, d - L["s2_b"]["t1"] - 0.2, [48, 55, 60, 64], vel=40)
-
-# ---------------------------------------------------------------- Escena 3: frente a frente (tic-tac y pulso, 72 bpm)
+# ---------------------------------------------------------------- Escenas 1-2: golpe + acorde tenso, silencio con pulso
+s1, d1 = SC[1]["start"], SC[1]["dur"]
+s2, d2 = SC[2]["start"], SC[2]["dur"]
+add("drums", s1 + 0.0, 0.5, 45, 118)                          # golpe de tom en el fotograma 0
+add("drums", s1 + 0.0, 0.3, 49, 100)
+pad("strings", s1, d1 + d2, [45, 52, 57, 60], vel=62)
+pad("cello", s1, d1 + d2, [33], vel=70)
+for k in range(3):
+    add("drums", s1 + 0.1 + k * 0.75, 0.25, 41, 70)           # latido
+add("drums", s2 + 0.0, 0.6, 45, 112)                          # segundo golpe al cortar a Carolina
+for k in range(20):
+    add("violin", s2 + 0.05 + k * 0.07, 0.07, 88 if k % 2 == 0 else 89, 30 + k)   # tremolo que sube
+# ---------------------------------------------------------------- Escena 3: reglamento (tenso, tic-tac)
 s, d = SC[3]["start"], SC[3]["dur"]
-pad("cello", s, d, [38], vel=60)
+pad("strings", s, d, [50, 57, 62, 65], vel=40)
+pad("cello", s, d, [38], vel=56)
 for k in range(int(d / 0.5)):
-    add("drums", s + k * 0.5, 0.05, 77 if k % 2 == 0 else 76, 40 + min(26, k * 1.8))
-for k in range(int(d / 0.8)):
-    add("drums", s + k * 0.8, 0.2, 41, 52 + min(20, k * 2))    # latido que acelera
-for k in range(8):
-    pad("strings", s + 0.3 + k * 0.9, 1.2, [50, 57, 62][: 1 + k // 3], vel=26 + 3 * k)
-add("piano", s + L["s3_b"]["t0"] + 1.4, 2.4, 52, 56)             # la notica
-add("piano", s + L["s3_b"]["t0"] + 1.4, 2.4, 59, 50)
-for k, n in enumerate([64, 62, 60, 57]):
-    add("guitar", s + L["s3_c"]["t1"] + 0.1 + k * 0.25, 1.4, n, 58)   # "yo extraño mi casa"
-
-# ---------------------------------------------------------------- Escena 4: la decisión (La menor, 72 bpm, suspenso)
+    add("drums", s + k * 0.5, 0.05, 77 if k % 2 == 0 else 76, 38 + min(24, k * 2))
+# ---------------------------------------------------------------- Escena 4: la oferta (se abre la luz, piano)
 s, d = SC[4]["start"], SC[4]["dur"]
+pad("strings", s, d, [48, 55, 60, 64], vel=44)
+for k, n in enumerate([72, 67, 64, 67, 72, 76]):
+    add("piano", s + 0.2 + k * 0.7, 1.2, n, 56 + 2 * k)
+# ---------------------------------------------------------------- Escena 5: Santi (amenaza)
+s, d = SC[5]["start"], SC[5]["dur"]
+add("cello", s + 0.1, d, 38, 80)
+add("drums", s + 0.1, 0.5, 45, 100)
+pad("strings", s + 0.3, d, [50, 56, 62], vel=46)
+
+# ---------------------------------------------------------------- Escena 6: la decisión (La menor, 72 bpm, suspenso)
+s, d = SC[6]["start"], SC[6]["dur"]
 beat = 60 / 72
 prog = [(45, [57, 60, 64]), (41, [53, 57, 60]), (48, [55, 60, 64]), (43, [55, 59, 62])]
 for b in range(int(d / (4 * beat)) + 1):
@@ -97,7 +84,7 @@ for b in range(int(d / (4 * beat)) + 1):
         add("drums", t + k * beat, 0.2, 41, 44)                # latido
 for k in range(int(d / 0.5)):
     add("drums", s + k * 0.5, 0.05, 77 if k % 2 == 0 else 76, 34)
-tq = s + L["s4_q"]["t0"]
+tq = s + L["s6_q"]["t0"]
 for k, n in enumerate([69, 72, 76]):
     add("harp", tq + k * 0.18, 1.2, n, 70)
 pad("strings", s + d - 3.2, 3.0, [55, 60, 62], vel=44)

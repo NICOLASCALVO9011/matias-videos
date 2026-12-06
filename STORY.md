@@ -59,3 +59,13 @@ Hilos abiertos tras el cap 6:
 - Cuidado diario de la abuela: el club ofrece enfermera (solo si se quedan). Abierto.
 - Santi perdió el cupo y está dolido. Abierto (si gana B, el cupo vuelve a él).
 - Si gana A: la abuela lejos de su barrio, tristeza de ella; si gana B: Matías sin club, ¿Don Hernán y una segunda oportunidad desde Medellín?
+
+Hilos abiertos: Santi pierde el cupo (dolido); diagnóstico/cuidado diario de la abuela; si A: reacción de Carolina (¿retira el cupo o ayuda?); si B: el secreto pesa y la abuela lo sabe.
+
+
+## Cap 6, versión final (ganó A; planos cortos) — 6 dic 2026
+(La versión anterior de este capítulo, generada por el piloto automático, queda como borrador descartado.)
+Carolina agradece la verdad, pero el reglamento dice que quien falta a un entrenamiento pierde el cupo. Su oferta: una semana de permiso para llevar a la abuela al especialista; esa semana el titular sería Santi.
+Una sola decisión: A) acepta el permiso y cuida a su abuela B) lo rechaza y entrena por su cupo.
+Formato nuevo (retención): planos cortos de 2–6 s con zoom a la cara, gancho de texto en el fotograma 0, pregunta de curiosidad en el segundo 2, sin título grande ni recap. 33 s.
+Hilos abiertos: diagnóstico y cuidado de la abuela; Santi como titular o rival; el cupo condicionado a los entrenamientos.

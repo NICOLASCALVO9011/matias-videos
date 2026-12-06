@@ -1,4 +1,4 @@
-"""Capítulo 6 animado. Uso: python3 anim_cap6.py 1 2 3 4 5
+"""Capítulo 6 animado. Uso: python3 anim_cap4.py 1 2 3 4 5
 Novedades frente al cap 3: brazos articulados (ArmRig), luces del bus en movimiento, vapor, estrellitas de mareo."""
 import json
 import math
@@ -10,7 +10,6 @@ import anim
 import art2
 import art_cap2 as A2
 import art_cap3 as A3
-import art_cap5 as A5
 import art_cap6 as A
 from anim import HeadActor, Spr, voice_env, frames, render_video, to_sprite, lit
 from PIL import Image
@@ -19,7 +18,7 @@ TMP = "/home/claude/matias_video6/tmp"
 PL = "/home/claude/matias_video6/plates"
 os.makedirs(PL, exist_ok=True)
 art2.OUT = PL
-anim.install(A, A2, A5)
+anim.install(A, A2)
 TL = json.load(open(f"{TMP}/timeline.json"))
 SC = {int(k): v for k, v in TL["scenes"].items()}
 L = TL["lines"]
@@ -69,19 +68,22 @@ def hand(frame, cx, cy, length, ang_deg, col=(200, 40, 50), w=6):
 
 
 def prepare(i):
-    shift = 0 if i in (2, 3, 4) else 150
+    shift = 150 if i in (4, 5) else 0
     caps = anim.capturing(getattr(A, f"scene{i}"))
     plate = f"{PL}/s{i}.png"
     layers, vib = [], 0
-    if i == 1:   # carolina, matías, santi
-        layers = [HeadActor(caps[0], env(1, "C"), 1, shift), HeadActor(caps[1], env(1, "M"), 2, shift),
-                  HeadActor(caps[2], None, 3, shift)]
-    elif i == 2:  # matías, abuela
-        layers = [HeadActor(caps[0], env(2, "M"), 4, shift), HeadActor(caps[1], env(2, "A"), 5, shift)]
-    elif i == 3:  # matías, abuela
-        layers = [HeadActor(caps[0], None, 6, shift), HeadActor(caps[1], env(3, "A"), 7, shift)]
+    if i == 1:
+        layers = [HeadActor(caps[0], env(1, "M"), 1, shift), HeadActor(caps[1], None, 2, shift)]
+    elif i == 2:
+        layers = [HeadActor(caps[0], None, 3, shift), HeadActor(caps[1], None, 4, shift)]
+    elif i == 3:
+        layers = [HeadActor(caps[0], None, 5, shift), HeadActor(caps[1], env(3, "C"), 6, shift)]
     elif i == 4:
-        layers = [HeadActor(caps[k], None, 10 + k, shift) for k in range(len(caps))]
+        layers = [HeadActor(caps[0], env(4, "C"), 7, shift), HeadActor(caps[1], None, 8, shift), HeadActor(caps[2], None, 9, shift)]
+    elif i == 5:
+        layers = [HeadActor(caps[k], None, 12 + k, shift) for k in range(len(caps))]
+    elif i == 6:
+        layers = [HeadActor(caps[k], None, 20 + k, shift) for k in range(len(caps))]
     return plate, layers, vib
 
 
@@ -92,10 +94,10 @@ def my_scene(idx, dur, zoom, fx, fy, items, ball=False):
     if idx not in _cache:
         _cache[idx] = prepare(idx)
     plate, layers, vib = _cache[idx]
-    return render_video(idx, dur, zoom, fx, fy, items, frames(plate, dur, layers, vib), TMP, fade_in=(idx != 1))
+    return render_video(idx, dur, zoom, fx, fy, items, frames(plate, dur, layers, vib), TMP, fade_in=False, fade_out=(idx == 6))
 
 
 if __name__ == "__main__":
     import build_cap6
     build_cap6.scene = my_scene
-    build_cap6.build([int(x) for x in sys.argv[1:]] or [1, 2, 3, 4])
+    build_cap6.build([int(x) for x in sys.argv[1:]] or [1, 2, 3, 4, 5, 6])

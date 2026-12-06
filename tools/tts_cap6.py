@@ -1,4 +1,4 @@
-"""Voces y línea de tiempo del capítulo 6 (ganó A del cap 5: le cuenta la verdad a Carolina)."""
+"""Voces y línea de tiempo del capítulo 6 (ganó A: le cuenta la verdad a Carolina). Cortes rápidos."""
 import json
 import os
 import subprocess
@@ -36,21 +36,19 @@ VOICES = {
 CHILD = {"M": (1.75, 1.22), "S": (1.5, 1.14)}
 
 LINES = [
-    ("s1_a", 1, "Mi abuela está enferma. Necesita que alguien la cuide todos los días.", "Mi abuela está enferma. Necesita que alguien la cuide todos los días.", "M"),
-    ("s1_b", 1, "Carolina cerró la carpeta. Sin firmar.", "Carolina cerró la carpeta. Sin firmar.", "N"),
-    ("s1_c", 1, "Gracias por decirme la verdad, Matías. Déjame hablar con el club.", "Gracias por decirme la verdad, Matías. Déjame hablar con el club.", "C"),
-    ("s2_a", 2, "¿Le contó, mijo? Yo no quería ser un estorbo.", "¿Le contó, mijo? Yo no quería ser un estorbo.", "A"),
-    ("s2_b", 2, "Usted nunca es un estorbo, abuela.", "Usted nunca es un estorbo, abuela.", "M"),
-    ("s2_c", 2, "Ella le acomodó la camiseta. Y no dijo nada más.", "Ella le acomodó la camiseta. Y no dijo nada más.", "N"),
-    ("s3_a", 3, "Esa noche llamó Carolina: el club les presta un apartamentico, con enfermera. Pero es por tres años, en Bogotá.", "Esa noche llamó Carolina: el club les presta un apartamentico, con enfermera. Pero es por tres años, en Bogotá.", "N"),
-    ("s3_b", 3, "La abuela miró la notica un largo rato.", "La abuela miró la notica un largo rato.", "N"),
-    ("s3_c", 3, "Mijo... yo extraño mi casa.", "Mijo... yo extraño mi casa.", "A"),
-    ("s4_a", 4, "El cupo está en Bogotá. El corazón de la abuela, en Medellín.", "El cupo está en Bogotá. El corazón de la abuela, en Medellín.", "N"),
-    ("s4_q", 4, "¿BOGOTÁ O MEDELLÍN?", "¿Bogotá o Medellín?", "N"),
-    ("s4_A", 4, "Se quedan en Bogotá con la ayuda del club", "Opción A: se quedan en Bogotá, con la ayuda del club.", "N"),
-    ("s4_B", 4, "Vuelven a Medellín y el cupo es para Santi", "Opción B: vuelven a Medellín, y el cupo es para Santi.", "N"),
-    ("s4_v", 4, "Comenta A o B", "Tú decides. Comenta A o B.", "N"),
+    ("s1_a", 1, "Seño... mi abuela está muy enferma.", "Seño... mi abuela está muy enferma.", "M"),
+    ("s3_a", 3, "Gracias por decírmelo. Pero el reglamento es claro: quien falta a un entrenamiento, pierde el cupo.", "Gracias por decírmelo. Pero el reglamento es claro: quien falta a un entrenamiento, pierde el cupo.", "C"),
+    ("s4_a", 4, "Tengo una oferta: una semana de permiso para llevar a tu abuela al especialista.", "Tengo una oferta: una semana de permiso para llevar a tu abuela al especialista.", "C"),
+    ("s5_a", 5, "Pero esa semana, el titular sería Santi.", "Pero esa semana, el titular sería Santi.", "N"),
+    ("s6_a", 6, "Una semana para cuidarla. O para ganarse el puesto.", "Una semana para cuidarla. O para ganarse el puesto.", "N"),
+    ("s6_q", 6, "¿ACEPTA EL PERMISO?", "¿Acepta el permiso?", "N"),
+    ("s6_A", 6, "Sí: cuida a su abuela", "Opción A: lo acepta y cuida a su abuela.", "N"),
+    ("s6_B", 6, "No: entrena por su cupo", "Opción B: lo rechaza y entrena por su cupo.", "N"),
+    ("s6_v", 6, "Comenta A o B", "Tú decides. Comenta A o B.", "N"),
 ]
+START = {1: 0.15, 3: 0.3, 4: 0.3, 5: 0.3, 6: 0.5}
+TAIL = {1: 0.3, 2: 0.0, 3: 0.4, 4: 0.4, 5: 0.5, 6: 1.0}
+MINDUR = {2: 1.6}
 
 
 def trim(x, thr=0.012):
@@ -108,14 +106,14 @@ scene_t = {}
 for key, sc, screen, spoken, voice in LINES:
     d = synth(key, spoken, voice)
     first = sc not in scene_t
-    start = ({1: 0.45}.get(sc, 0.5)) if first else scene_t[sc] + GAP
+    start = START.get(sc, 0.5) if first else scene_t[sc] + GAP
     scene_t[sc] = start + d
     timeline["lines"][key] = dict(scene=sc, screen=screen, spoken=spoken, voice=voice, t0=round(start, 2), t1=round(start + d, 2))
     print(f"{key:6s} {voice} {d:5.2f}s  {start:5.2f}-{start + d:5.2f}  {spoken[:50]}")
 
 t0 = 0.0
-for sc in range(1, 5):
-    dur = round(scene_t[sc] + 1.0, 2)
+for sc in range(1, 7):
+    dur = round(max(MINDUR.get(sc, 0), scene_t.get(sc, 0) + TAIL[sc]), 2)
     timeline["scenes"][str(sc)] = dict(start=round(t0, 2), dur=dur)
     t0 += dur
 timeline["total"] = round(t0, 2)
