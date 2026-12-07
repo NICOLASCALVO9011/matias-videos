@@ -84,3 +84,16 @@ Hilos abiertos tras el cap 7:
 - Lo que la abuela dejó atrás (casa, barrio, fritos): avanzado, vuelve a cocinar empanadas en el cuartico. Abierto.
 - Santi: ya no solo dolido; su papá lo saca del fútbol si no queda. Pide ayuda a Matías. Abierto.
 - Si gana A: Matías entrena a su rival y puede perder el puesto (pendiente: ¿Carolina lo ve?). Si gana B: Santi queda solo con la presión de su papá (pendiente: la amistad rota).
+
+
+## Cap 7, versión final (v2; ganó A del cap 6: acepta el permiso y cuida a su abuela) — 7 dic 2026
+(La versión del piloto automático, cap7/cap7_anim.mp4, queda descartada: gancho de resumen, tres escenas de diálogo y una petición de Santi de poco costo.)
+Archivo: cap7/cap7_v2.mp4, 32 s (scripts tools/*_cap7b.py). Gancho en el fotograma 0: "SANTI QUIERE PAGAR LA OPERACIÓN DE SU ABUELA" y en el segundo 1,3 "¿A CAMBIO DE QUÉ?".
+El especialista dice que la abuela debe operarse esta semana; cuesta 8 millones y ella: "No se afane por mí." Esa noche Santi llega al cuartico: "Mi papá paga la operación. Pero tú renuncias al cupo. Ese puesto es mío."
+Una sola decisión: A) acepta el trato (la abuela se opera, él deja el cupo)  B) lo rechaza (conserva el cupo, sin plata para la operación).
+Hilos abiertos tras el cap 7:
+- Diagnóstico de la abuela: ya sabemos que necesita operación y cuesta 8 millones. Abierto hasta que se pague o se consiga otra vía.
+- Santi: usa el dinero de su papá para quedarse con el puesto. Abierto (si gana A, ¿lo sabe Carolina?; si gana B, ¿retira la oferta?).
+- Rama B descartada del cap 6 (rechazar el permiso y entrenar): Matías pasó la semana cuidando a su abuela, Santi se afianzó como titular.
+- El cupo condicionado a los entrenamientos (cap 6): Matías falta una semana. Abierto.
+- Si gana A: Matías sin cupo pero con la abuela operada, ¿Don Hernán o Carolina ofrecen otra salida? Si gana B: Matías con cupo pero sin plata, ¿quién la paga?
