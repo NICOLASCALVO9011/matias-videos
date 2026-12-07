@@ -76,6 +76,7 @@ Archivo: cap7/cap7_anim.mp4 (35 s; scripts tools/*_cap7.py). Formato de planos c
 Matías ve que las pastillas de la abuela siguen sin abrir. Ella: "Son caras, mijo. Mejor las guardo. Usted vaya a entrenar. Yo estoy bien." Carolina: mañana se acaba el permiso y Santi ha jugado muy bien. Santi: "El puesto ya casi es mío. No pienso regalártelo."
 Una sola decisión: A) va a entrenar y le cree a su abuela  B) se queda con ella y arriesga el cupo.
 Votación del cap 6: el reel del 6 dic no tuvo votos en comentarios (0 comentarios); Nicolás confirmó ganó A (7 dic).
+Programado lun 7-dic (IG 12:15, YT 12:25, TikTok 12:35), thumbnailOffset 300 ms. Video alojado en la rama cap7 del repo (URL raw de esa rama).
 Hilos abiertos tras el cap 7:
 - Abuela se siente un estorbo y esconde su estado (pastillas caras, sin abrir). Avanzado; abierto hasta que alguien lo diga en voz alta.
 - Lo que la abuela dejó atrás (casa, barrio). Abierto.
