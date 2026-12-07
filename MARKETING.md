@@ -20,6 +20,7 @@ Metas: 50 % de retención a los 12 s, ≥ 20 s de promedio, ≥ 1 compartido por
 | 3 (base) | 3 dic | recap + escena | 61 s | 573 | 14 | ~30 % | 0 | 0 |
 | 4 | 4 dic | pregunta ¿su sueño o su abuela? | 43,8 s | | | | | |
 | 5 | 5 dic | (probar: peligro / frase de la abuela) | | | | | | |
+| 6 | 6 dic | (reel de ayer; captura 7 dic) | | 868 (707 espectadores) | 10 | falta | 0 | 0 |
 
 Pendiente de probar durante la semana: reel fijado "Matías en 25 segundos", destacada "Capítulos", horario 7 p. m. el fin de semana.
 Decisión al día 7 (10 dic): conservar lo que suba el tiempo promedio y los compartidos.
