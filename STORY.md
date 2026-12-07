@@ -69,3 +69,18 @@ Carolina agradece la verdad, pero el reglamento dice que quien falta a un entren
 Una sola decisión: A) acepta el permiso y cuida a su abuela B) lo rechaza y entrena por su cupo.
 Formato nuevo (retención): planos cortos de 2–6 s con zoom a la cara, gancho de texto en el fotograma 0, pregunta de curiosidad en el segundo 2, sin título grande ni recap. 33 s.
 Hilos abiertos: diagnóstico y cuidado de la abuela; Santi como titular o rival; el cupo condicionado a los entrenamientos.
+
+## Cap 7 (ganó A del cap 6: acepta el permiso y cuida a su abuela) — 7 dic 2026
+Archivo: cap7/cap7_anim.mp4, 44 s (scripts tools/*_cap7.py). Formato del experimento de MARKETING.md: gancho en el fotograma 0 ("DEJÓ SU PUESTO POR SU ABUELA" + "Matías, 9 años, sueña con ser futbolista"), "Ayer ganó la A" en una línea corta, seis planos cortos, sin recap aparte.
+Matías acompaña a la abuela al especialista. Ella: "Mijo... usted dejó su puesto por mí." Él: "No, abuela. Se lo estoy guardando." En la cancha Santi es el titular; Carolina: "Sigue así, Santi, y el puesto es tuyo." Esa noche Santi toca la puerta del cuartico; la abuela, otra vez frente a la olla: "¡Siga, mijo, que hay empanadas!" Santi confiesa: "Mi papá dice que si no quedo, me saca del fútbol. Tú gambeteas como nadie... ¿me enseñas?"
+Una sola decisión: A) le enseña a Santi, aunque pierda el puesto  B) guarda sus trucos y pelea su cupo.
+Votación del cap 6: no se pudo contar (faltan YOUTUBE_API_KEY e INSTAGRAM_TOKEN en el entorno; TikTok no es legible). El piloto automático eligió A: es la opción de más costo (Matías cede la cancha a Santi) y hace avanzar dos hilos a la vez (la culpa de la abuela y la herida de Santi).
+Programado lun 7-dic (IG 12:15, YT 12:25, TikTok 12:35).
+
+Hilos abiertos tras el cap 7:
+- Rama B descartada del cap 6 (rechazar el permiso y entrenar): Matías lleva una semana sin entrenar y Santi se afianza como titular; el cupo condicionado sigue en riesgo. Abierto.
+- La abuela se siente un estorbo (cap 5B): avanzado ("usted dejó su puesto por mí" / "se lo estoy guardando"); falta que ella lo suelte del todo. Abierto.
+- Diagnóstico del especialista: la cita ocurrió, el resultado aún no se dice. Abierto.
+- Lo que la abuela dejó atrás (casa, barrio, fritos): avanzado, vuelve a cocinar empanadas en el cuartico. Abierto.
+- Santi: ya no solo dolido; su papá lo saca del fútbol si no queda. Pide ayuda a Matías. Abierto.
+- Si gana A: Matías entrena a su rival y puede perder el puesto (pendiente: ¿Carolina lo ve?). Si gana B: Santi queda solo con la presión de su papá (pendiente: la amistad rota).
