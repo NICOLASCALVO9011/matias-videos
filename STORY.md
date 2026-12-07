@@ -69,3 +69,16 @@ Carolina agradece la verdad, pero el reglamento dice que quien falta a un entren
 Una sola decisión: A) acepta el permiso y cuida a su abuela B) lo rechaza y entrena por su cupo.
 Formato nuevo (retención): planos cortos de 2–6 s con zoom a la cara, gancho de texto en el fotograma 0, pregunta de curiosidad en el segundo 2, sin título grande ni recap. 33 s.
 Hilos abiertos: diagnóstico y cuidado de la abuela; Santi como titular o rival; el cupo condicionado a los entrenamientos.
+
+
+## Cap 7 (ganó A del cap 6: Matías acepta el permiso y cuida a su abuela) — 7 dic 2026
+Archivo: cap7/cap7_anim.mp4 (35 s; scripts tools/*_cap7.py). Formato de planos cortos, gancho en el fotograma 0 ("LA ABUELA ESCONDE ALGO"), sin recap.
+Matías ve que las pastillas de la abuela siguen sin abrir. Ella: "Son caras, mijo. Mejor las guardo. Usted vaya a entrenar. Yo estoy bien." Carolina: mañana se acaba el permiso y Santi ha jugado muy bien. Santi: "El puesto ya casi es mío. No pienso regalártelo."
+Una sola decisión: A) va a entrenar y le cree a su abuela  B) se queda con ella y arriesga el cupo.
+Votación del cap 6: el reel del 6 dic no tuvo votos en comentarios (0 comentarios); Nicolás confirmó ganó A (7 dic).
+Hilos abiertos tras el cap 7:
+- Abuela se siente un estorbo y esconde su estado (pastillas caras, sin abrir). Avanzado; abierto hasta que alguien lo diga en voz alta.
+- Lo que la abuela dejó atrás (casa, barrio). Abierto.
+- Cupo condicionado al entrenamiento; Santi titular y rival. Avanzado.
+- Diagnóstico del especialista: aún no revelado. Abierto.
+- Si gana A: ¿qué pasa con la abuela sola con las pastillas? Si gana B: Santi se queda con el puesto.
