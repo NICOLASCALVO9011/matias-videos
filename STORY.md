@@ -97,3 +97,19 @@ Hilos abiertos tras el cap 7:
 - Rama B descartada del cap 6 (rechazar el permiso y entrenar): Matías pasó la semana cuidando a su abuela, Santi se afianzó como titular.
 - El cupo condicionado a los entrenamientos (cap 6): Matías falta una semana. Abierto.
 - Si gana A: Matías sin cupo pero con la abuela operada, ¿Don Hernán o Carolina ofrecen otra salida? Si gana B: Matías con cupo pero sin plata, ¿quién la paga?
+
+## Cap 8 (ganó A del cap 7: Matías acepta el trato de Santi) — 8 dic 2026
+Archivo: cap8/cap8_anim.mp4, 50 s (scripts tools/*_cap8.py). Gancho en el fotograma 0: "ACEPTÓ EL TRATO DE SANTI" + "Matías, 9 años, sueña con ser futbolista"; en el segundo 1,3 "¿QUÉ LE VA A COSTAR?"; voz "Ayer tú decidiste. Ganó la opción A."
+Matías le da la mano a Santi: "Trato. Mañana operan a mi abuela." Santi: "No le digas a nadie." En la clínica la abuela pregunta "¿y su cupo?"; Matías miente ("Después hay más pruebas") y ella, con la notica en la mano: "Juegue con alegría. Aunque sea en la calle." En la cancha Matías le dice a Carolina "renuncio al cupo"; ella: "¿Por qué? Era tuyo." Santi se queda callado. La operación sale bien: "Aquí estoy, mijo. Echada pa'lante." Tres días después, Carolina: "Santi vino y me contó todo." Santi: "No quiero un puesto comprado." Carolina: "El cupo es tuyo otra vez. Pero Santi queda por fuera."
+Una sola decisión: A) recupera su cupo (Santi queda por fuera)  B) le deja el puesto a Santi y vuelve a Medellín con su abuela.
+Votación del cap 7: no se pudo contar (faltan YOUTUBE_API_KEY e INSTAGRAM_TOKEN en el entorno; TikTok no es legible). El piloto automático eligió A: es la de mayor costo (renunciar al sueño) y resuelve el hilo central (la operación de la abuela) mientras abre otro (la culpa de Santi).
+Programado mar 8-dic (IG 12:15, YT 12:25, TikTok 12:35), thumbnailOffset 2500 ms.
+
+Hilos abiertos tras el cap 8:
+- Operación de la abuela: CERRADO (salió bien, la pagó el papá de Santi).
+- Rama B descartada del cap 7 (rechazar el trato): Matías no conservó el cupo por sus medios; queda la deuda con el papá de Santi y la pregunta de si él se entera de la confesión. Abierto.
+- La mentira a la abuela ("hay más pruebas"): ella aún no sabe que él renunció. Abierto.
+- Santi confesó; su lugar en el equipo depende de la decisión. Abierto.
+- Lo que la abuela dejó atrás (casa, barrio, fritos): pesa si gana B (vuelven a Medellín). Abierto.
+- La notica "Juegue con alegría": reaparece ("aunque sea en la calle").
+- Si gana A: Santi fuera y el papá que pagó la operación, ¿cobra? Si gana B: Matías sin club en Medellín, ¿Don Hernán y una nueva prueba?
