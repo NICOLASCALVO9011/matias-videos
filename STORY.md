@@ -103,7 +103,7 @@ Archivo: cap8/cap8_anim.mp4, 50 s (scripts tools/*_cap8.py). Gancho en el fotogr
 Matías le da la mano a Santi: "Trato. Mañana operan a mi abuela." Santi: "No le digas a nadie." En la clínica la abuela pregunta "¿y su cupo?"; Matías miente ("Después hay más pruebas") y ella, con la notica en la mano: "Juegue con alegría. Aunque sea en la calle." En la cancha Matías le dice a Carolina "renuncio al cupo"; ella: "¿Por qué? Era tuyo." Santi se queda callado. La operación sale bien: "Aquí estoy, mijo. Echada pa'lante." Tres días después, Carolina: "Santi vino y me contó todo." Santi: "No quiero un puesto comprado." Carolina: "El cupo es tuyo otra vez. Pero Santi queda por fuera."
 Una sola decisión: A) recupera su cupo (Santi queda por fuera)  B) le deja el puesto a Santi y vuelve a Medellín con su abuela.
 Votación del cap 7: no se pudo contar (faltan YOUTUBE_API_KEY e INSTAGRAM_TOKEN en el entorno; TikTok no es legible). El piloto automático eligió A: es la de mayor costo (renunciar al sueño) y resuelve el hilo central (la operación de la abuela) mientras abre otro (la culpa de Santi).
-Programado mar 8-dic (IG 12:15, YT 12:25, TikTok 12:35), thumbnailOffset 2500 ms.
+Programado mar 8-dic: YT 12:25 y TikTok 12:35 (thumbnailOffset 2500 ms). Instagram 12:15 quedó sin programar: el permiso automático bloqueó la creación del post.
 
 Hilos abiertos tras el cap 8:
 - Operación de la abuela: CERRADO (salió bien, la pagó el papá de Santi).
