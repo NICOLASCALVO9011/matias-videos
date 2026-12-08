@@ -18,14 +18,14 @@ A7.art2.OUT = OUT8
 
 
 def decision():
-    """A) acepta el adelanto del club (firma 3 años)  B) lo rechaza y pide ayuda al barrio (rifa)."""
+    """A) acepta la ayuda del club  B) lo rechaza y pide ayuda al barrio (rifa)."""
     c = C()
     pitch_bg(c, 560)
     c.rect(0, 940, W, 1920, (88, 150, 76))
     c.grad(940, 1920, (126, 76, 62), (70, 42, 58))
     c.blur(5)
     c.glow(560, 1460, 760, (255, 200, 120), 0.45)
-    # A: Matías y Carolina con el contrato
+    # A: Matías y Carolina con la ayuda del club
     c.rr(130, 620, 480, 940, 70, YEL)
     c.rr(300, 630, 480, 940, 70, (YEL_SH[0], YEL_SH[1], YEL_SH[2], 150))
     head(c, 300, 500, 1.05, SKIN, HAIR, "messy", "worry", look=1)
@@ -33,7 +33,7 @@ def decision():
     c.rr(780, 630, 950, 940, 70, (20, 32, 78, 150))
     head(c, 780, 500, 1.0, SKIN_C, (30, 22, 24), "long", "smile")
     c.rr(430, 760, 640, 930, 8, (240, 232, 200))
-    c.text(535, 800, "3 AÑOS", 34, (120, 40, 40))
+    c.text(535, 800, "AYUDA", 38, (120, 40, 40))
     # B: Matías con la rifa del barrio
     c.rr(130, 1560, 480, 1900, 70, YEL)
     c.rr(300, 1570, 480, 1900, 70, (YEL_SH[0], YEL_SH[1], YEL_SH[2], 150))

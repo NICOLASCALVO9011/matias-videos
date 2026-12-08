@@ -68,13 +68,13 @@ def build(which):
     S[4] = partial(scene, 4, D[4], (2.0, 1.85), (foc(0.30, 2.0),) * 2, (foc(0.66, 2.0),) * 2, [
         price, cap("s4_m", DLG, start=0.0, end=D[4])])
     # ---- 5: Carolina ofrece el adelanto
-    t, w, h = C("c8_club", "Real Andino FC · 3 años", dict(fg=(255, 255, 255), bg=(28, 44, 100, 230)), size=40)
+    t, w, h = C("c8_club", "Real Andino FC · Fondo de ayuda", dict(fg=(255, 255, 255), bg=(28, 44, 100, 230)), size=40)
     club = (t, w, h, 540, 330, 0.0, D[5])
     S[5] = partial(scene, 5, D[5], (1.7, 1.85), (foc(0.72, 1.7),) * 2, (foc(0.55, 1.7),) * 2, [
         club, cap("s5_c", DLG, start=0.0, end=D[5])])
     # ---- 6: decisión única
     cap5 = cap("s6_a", VO, size=44, cy=225, maxw=1000, start=0.0)
-    t, w, h = C("s6_q", "¿ACEPTA EL ADELANTO?", dict(fg=(30, 24, 10), bg=(250, 204, 21, 250)), size=60, maxw=1000)
+    t, w, h = C("s6_q", "¿ACEPTA LA AYUDA DEL CLUB?", dict(fg=(30, 24, 10), bg=(250, 204, 21, 250)), size=60, maxw=1000)
     q = (t, w, h, 540, 978, L["s6_q"]["t0"] - 0.1, D[6])
     t, w, h = C("s6_A", L["s6_A"]["screen"], VO, size=42, maxw=1000)
     A = (t, w, h, 610, 250, L["s6_A"]["t0"] - 0.1, D[6])
