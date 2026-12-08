@@ -113,3 +113,11 @@ Hilos abiertos tras el cap 8:
 - Lo que la abuela dejó atrás (casa, barrio, fritos): pesa si gana B (vuelven a Medellín). Abierto.
 - La notica "Juegue con alegría": reaparece ("aunque sea en la calle").
 - Si gana A: Santi fuera y el papá que pagó la operación, ¿cobra? Si gana B: Matías sin club en Medellín, ¿Don Hernán y una nueva prueba?
+
+
+## Cap 8, versión B (ganó B del cap 7 según Nicolás: Matías rechaza el trato de Santi) — 8 dic 2026
+(Corrige al piloto automático: la versión cap8/cap8_anim.mp4 usó la rama A, pero Nicolás respondió que ganó la B. Esa versión queda descartada; la rama A solo se retoma si se decide lo contrario.)
+Archivo: cap8/cap8_b.mp4, 37 s (scripts tools/*_cap8b.py). Gancho en el fotograma 0: "DIJO NO A 8 MILLONES. Y SU ABUELA SIGUE ENFERMA"; en el segundo 1,3 "¿QUIÉN LA SALVARÁ AHORA?"; "Ayer ganó la B" en una línea.
+Matías a Santi: "No, Santi. Mi puesto no se vende." Santi: "Piénsalo bien. Tu abuela no tiene tiempo." En la clínica la abuela: "Mijo... ¿por qué dijo que no?" Matías: "Porque usted me enseñó a ganarme las cosas, abuela. La plata la consigo yo." Carolina se entera de la operación: el club adelanta los 8 millones, pero Matías firma por tres años.
+Una sola decisión: A) acepta el adelanto y firma tres años (la abuela se opera, lejos de su casa)  B) lo rechaza y pide ayuda al barrio con una rifa (quizá no alcance a tiempo).
+Hilos abiertos tras este cap 8: operación de la abuela (8 millones, esta semana) abierta; Santi con su oferta rechazada y la presión de su papá; la abuela extraña su casa (cap 6); cupo condicionado al club. Rama A perdedora: la abuela sin operarse a tiempo; rama B perdedora: Matías atado al club tres años.
