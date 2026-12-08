@@ -20,9 +20,9 @@ Metas: 50 % de retención a los 12 s, ≥ 20 s de promedio, ≥ 1 compartido por
 | 3 (base) | 3 dic | recap + escena | 61 s | 573 | 14 | ~30 % | 0 | 0 |
 | 4 | 4 dic | pregunta ¿su sueño o su abuela? | 43,8 s | | | | | |
 | 5 | 5 dic | (probar: peligro / frase de la abuela) | | | | | | |
-| 7 | 7 dic | SANTI QUIERE PAGAR LA OPERACIÓN DE SU ABUELA / ¿A CAMBIO DE QUÉ? | 32 s | ~190 (casi 24 h; tu reel típico ~350) | falta | falta | 0 % (valor típico) | falta |
+| 7 | 7 dic | SANTI QUIERE PAGAR LA OPERACIÓN DE SU ABUELA / ¿A CAMBIO DE QUÉ? | 32 s | ~190 (casi 24 h; tu reel típico ~350) | falta | ~31 % | 0 % (valor típico) | falta |
 
-Nota cap. 7 (captura Resumen, 8 dic 9:23): omisiones 44,2 % (más alto que lo típico); compartido 0,0 % (típico); Me gusta 1,9 % (más bajo); guardado 0,6 % (más alto). Faltan tiempo promedio, curva de retención y la captura de Interacción.
+Nota cap. 7 (captura Resumen, 8 dic 9:23): omisiones 44,2 % (más alto que lo típico); compartido 0,0 % (típico); Me gusta 1,9 % (más bajo); guardado 0,6 % (más alto). Curva de retención: ~75 % al s 1, ~50 % al s 4, ~42 % al s 6, ~31 % al s 12 (meseta hasta ~s 20), ~10 % al final (32 s). Orígenes: pestaña Reels 87 %, Historias 4,9 %, Feed 3,8 %, Explorar 2,7 %, Perfil 0,5 %. La portada mostraba una escena de diálogo ("La abuela debe operarse esta semana.") y no el texto-gancho. Faltan tiempo promedio y la captura de Interacción.
 
 Pendiente de probar durante la semana: reel fijado "Matías en 25 segundos", destacada "Capítulos", horario 7 p. m. el fin de semana.
 Decisión al día 7 (10 dic): conservar lo que suba el tiempo promedio y los compartidos.
