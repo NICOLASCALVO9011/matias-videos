@@ -48,7 +48,8 @@ pad("strings", s1, d1 + d2, [45, 52, 57, 60], vel=60)
 pad("cello", s1, d1 + d2, [33], vel=68)
 for k in range(3):
     add("drums", s1 + 0.1 + k * 0.75, 0.25, 41, 68)
-add("drums", s1 + 1.3, 0.4, 45, 96)                           # al aparecer "¿A cambio de qué?"
+add("drums", s1 + 0.9, 0.4, 45, 110)
+add("drums", s1 + 2.0, 0.3, 45, 100)                           # al aparecer "¿A cambio de qué?"
 for k, n in enumerate([76, 72, 69, 72]):
     add("piano", s2 + 0.3 + k * 0.8, 1.4, n, 50 + 2 * k)       # la abuela: piano triste
 # ---------------------------------------------------------------- Escena 3: llegan a la puerta (toques)

@@ -46,17 +46,17 @@ def build(which):
     # ---- 1: gancho desde el fotograma 0 + pregunta en el segundo 1,3 + "ayer ganó la B" en una línea
     t, w, h = C("c8_brand", "Matías · Tú decides", dict(fg=(255, 255, 255), bg=(0, 0, 0, 140)), size=30)
     brand = (t, w, h, 540, 105, 0.0, D[1])
-    t, w, h = C("c8_hook", "DIJO NO A 8 MILLONES. Y SU ABUELA SIGUE ENFERMA", HOOK, size=58, maxw=900)
+    t, w, h = C("c8_hook", "DIJO NO A 8 MILLONES", HOOK, size=76, maxw=900)
     hook = (t, w, h, 540, 300, 0.0, D[1])
-    t, w, h = C("c8_q1", "¿QUIÉN LA SALVARÁ AHORA?", RED, size=62, maxw=900)
-    q1 = (t, w, h, 540, 560, 1.3, D[1])
+    t, w, h = C("c8_q1", "¿Y SU ABUELA?", RED, size=76, maxw=900)
+    q1 = (t, w, h, 540, 560, 0.9, D[1])
     t, w, h = C("c8_ayer", "Ayer ganó la B", dict(fg=(20, 20, 20), bg=(255, 255, 255, 235)), size=34)
     ayer = (t, w, h, 540, 440, 0.2, D[1])
-    S[1] = partial(scene, 1, D[1], (1.7, 1.85), (foc(0.25, 1.7),) * 2, (foc(0.55, 1.7),) * 2, [
-        brand, hook, ayer, q1, cap("s1_m", DLG, start=0.0, end=D[1])])
+    S[1] = partial(scene, 1, D[1], (2.3, 3.0), (foc(0.25, 2.3),) * 2, (foc(0.50, 2.3),) * 2, [
+        brand, hook, ayer, q1, cap("s1_m", DLG, start=L["s1_m"]["t0"] - 0.1, end=D[1])])
     # ---- 2: Santi; el gancho sigue visible
-    t, w, h = C("c8_hook2", "DIJO NO A 8 MILLONES. Y SU ABUELA SIGUE ENFERMA", HOOK, size=58, maxw=900)
-    S[2] = partial(scene, 2, D[2], (1.7, 1.85), (foc(0.75, 1.7),) * 2, (foc(0.55, 1.7),) * 2, [
+    t, w, h = C("c8_hook2", "DIJO NO A 8 MILLONES", HOOK, size=76, maxw=900)
+    S[2] = partial(scene, 2, D[2], (2.2, 2.8), (foc(0.75, 2.2),) * 2, (foc(0.50, 2.2),) * 2, [
         (t, w, h, 540, 300, 0.0, D[2]),
         cap("s2_s", DLG, start=0.0, end=D[2])])
     # ---- 3: la abuela

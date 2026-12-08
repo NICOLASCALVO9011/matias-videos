@@ -36,10 +36,11 @@ VOICES = {
 CHILD = {"M": (1.75, 1.22), "S": (1.5, 1.14)}
 
 LINES = [
+    ("s1_h", 1, "DIJO NO A 8 MILLONES", "¡Dijo no a ocho millones!", "N"),
     ("s1_m", 1, "No, Santi. Mi puesto no se vende.", "No, Santi. Mi puesto no se vende.", "M"),
-    ("s2_s", 2, "Piénsalo bien. Tu abuela no tiene tiempo.", "Piénsalo bien. Tu abuela no tiene tiempo.", "S"),
+    ("s2_s", 2, "Tu abuela no tiene tiempo.", "Tu abuela no tiene tiempo.", "S"),
     ("s3_a", 3, "Mijo... ¿por qué dijo que no?", "Mijo... ¿por qué dijo que no?", "A"),
-    ("s4_m", 4, "Porque usted me enseñó a ganarme las cosas, abuela. La plata la consigo yo.", "Porque usted me enseñó a ganarme las cosas, abuela. La plata la consigo yo.", "M"),
+    ("s4_m", 4, "Usted me enseñó a ganarme las cosas, abuela. La plata la consigo yo.", "Usted me enseñó a ganarme las cosas, abuela. La plata la consigo yo.", "M"),
     ("s5_c", 5, "Matías, el club tiene un fondo de ayuda para familias. Cubre los ocho millones. Pero se quedan en Bogotá.", "Matías, el club tiene un fondo de ayuda para familias. Cubre los ocho millones. Pero se quedan en Bogotá.", "C"),
     ("s6_a", 6, "Ocho millones. O quedarse lejos de casa.", "Ocho millones. O quedarse lejos de casa.", "N"),
     ("s6_q", 6, "¿ACEPTA LA AYUDA DEL CLUB?", "¿Acepta la ayuda del club?", "N"),
@@ -48,8 +49,8 @@ LINES = [
     ("s6_v", 6, "Comenta A o B", "Tú decides. Comenta A o B.", "N"),
 ]
 START = {1: 0.1, 2: 0.2, 3: 0.25, 4: 0.2, 5: 0.2, 6: 0.5}
-TAIL = {1: 0.7, 2: 0.45, 3: 0.3, 4: 0.3, 5: 0.5, 6: 1.0}
-MINDUR = {1: 3.6}
+TAIL = {1: 0.3, 2: 0.25, 3: 0.3, 4: 0.3, 5: 0.5, 6: 0.8}
+MINDUR = {}
 
 
 def trim(x, thr=0.012):
