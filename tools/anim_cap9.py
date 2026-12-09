@@ -122,11 +122,11 @@ def prepare(i):
     shift = 0
     caps = anim.capturing(getattr(A, f"scene{i}"))
     if i == 1:
-        layers = [HeadActor(caps[0], None, 1, shift), HeadActor(caps[1], None, 2, shift)]
+        layers = [HeadActor(caps[0], env(1, "M"), 1, shift), HeadActor(caps[1], None, 2, shift)]
     elif i == 2:
-        layers = [HeadActor(caps[0], None, 3, shift), HeadActor(caps[1], env(2, "C"), 4, shift)]
+        layers = [HeadActor(caps[0], env(2, "M"), 3, shift), HeadActor(caps[1], env(2, "C"), 4, shift)]
     elif i in (5, 6):
-        layers = [HeadActor(caps[0], env(i, "R"), 5, shift), HeadActor(caps[1], None, 6, shift)]
+        layers = [HeadActor(caps[0], env(i, "R"), 5, shift), HeadActor(caps[1], env(i, "C"), 6, shift)]
     elif i == 7:
         layers = [HeadActor(caps[k], None, 20 + k, shift) for k in range(len(caps))]
     return plate, layers, vib

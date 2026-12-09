@@ -52,10 +52,10 @@ def build(which):
     t, w, h = C("c9_q1", "¿QUIÉN LO ESTÁ MIRANDO?", RED, size=60, maxw=900)
     q1 = (t, w, h, 540, 520, 1.3, D[1])
     S[1] = partial(scene, 1, D[1], (2.0, 1.85), (foc(0.28, 2.0),) * 2, (0.58, 0.58), [
-        brand, hook, q1, cap("s1_n", VO, start=0.0, end=D[1])])
+        brand, hook, q1, cap("s1_n", VO, start=0.0), cap("s1b_m", DLG, end=D[1])])
     # ---- 2: Carolina promete avisar
-    S[2] = partial(scene, 2, D[2], (2.0, 1.85), (foc(0.72, 2.0),) * 2, (0.58, 0.58), [
-        cap("s2_c", DLG, start=0.0, end=D[2])])
+    S[2] = partial(scene, 2, D[2], (2.0, 1.85), (foc(0.72, 2.0), foc(0.28, 1.85)), (0.58, 0.58), [
+        cap("s2_c", DLG, start=0.0), cap("s2b_m", DLG, end=D[2])])
 
     def score(name, text, t0, t1):
         t, w, h = C(name, text, dict(fg=(255, 255, 255), bg=(20, 20, 30, 235)), size=64)
@@ -77,10 +77,10 @@ def build(which):
     # ---- 5: el ojeador
     S[5] = partial(scene, 5, D[5], (1.9, 1.75), (foc(0.28, 1.9),) * 2, (0.58, 0.58), [
         pill("c9_scout", "Ojeador de Argentina", 0.0, D[5], cy=330, cx=540),
-        cap("s5_r", DLG, start=0.0, end=D[5])])
+        cap("s5_r", DLG, start=0.0), cap("s5b_r", DLG, end=D[5])])
     # ---- 6: la oferta
-    S[6] = partial(scene, 6, D[6], (1.75, 2.0), (foc(0.28, 1.75),) * 2, (0.58, 0.58), [
-        cap("s6_r", DLG, start=0.0, end=D[6])])
+    S[6] = partial(scene, 6, D[6], (1.75, 2.0), (foc(0.28, 1.75), foc(0.72, 2.0)), (0.58, 0.58), [
+        cap("s6_r", DLG, start=0.0), cap("s6b_c", DLG, end=D[6])])
     # ---- 7: decisión corta: texto en pantalla, voz solo en la pregunta
     t, w, h = C("c9_q", "¿ESCUCHA A ARGENTINA?", dict(fg=(30, 24, 10), bg=(250, 204, 21, 250)), size=58, maxw=1000)
     q = (t, w, h, 540, 978, 0.15, D[7])

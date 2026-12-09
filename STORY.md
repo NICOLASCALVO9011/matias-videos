@@ -126,7 +126,7 @@ Cap 8 B v3 (más intensidad al inicio; la v2 cap8_b2.mp4 queda reemplazada): cap
 
 
 ## Cap 9 (ganó A del cap 8: acepta la ayuda del fondo del club y se quedan en Bogotá) — 9 dic 2026
-Archivo: cap9/cap9.mp4, 26 s (scripts tools/*_cap9.py). Primer capítulo con el cierre corto: la decisión ocupa 5,6 s (antes ~16 s), solo se narra la pregunta y las opciones van escritas en pantalla.
+Archivo: cap9/cap9.mp4, 37 s (alargado a pedido: más drama antes del partido y en la escena del ojeador) (scripts tools/*_cap9.py). Primer capítulo con el cierre corto: la decisión ocupa 5,6 s (antes ~16 s), solo se narra la pregunta y las opciones van escritas en pantalla.
 Gancho en el fotograma 0: "SU ABUELA SE OPERA. ÉL TIENE PARTIDO"; en el segundo 1,3 "¿QUIÉN LO ESTÁ MIRANDO?".
 Hoy operan a la abuela y hoy hay partido. Carolina: "Juega tranquilo. Yo te aviso cuando salga de la operación." Matías marca dos goles para Real Andino (2-0). El ojeador argentino (Mauro, de un club ficticio de Buenos Aires; no se nombra el club): "Che, ¿quién es ese pibe? Dos goles, ¡y ni se despeinó!" ... "Quiero llevármelo a Buenos Aires."
 Una sola decisión: A) escucha la oferta de Argentina  B) se queda con el club (que pagó la operación).

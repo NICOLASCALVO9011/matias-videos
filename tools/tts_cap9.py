@@ -38,15 +38,19 @@ CHILD = {"M": (1.75, 1.22), "S": (1.5, 1.14)}
 
 LINES = [
     ("s1_n", 1, "Hoy operan a la abuela. Y hoy hay partido.", "Hoy operan a la abuela. Y hoy hay partido.", "N"),
+    ("s1b_m", 1, "¿Y si me necesita?", "¿Y si me necesita?", "M"),
     ("s2_c", 2, "Juega tranquilo. Yo te aviso cuando salga de la operación.", "Juega tranquilo. Yo te aviso cuando salga de la operación.", "C"),
+    ("s2b_m", 2, "Entonces juego por ella.", "Entonces juego por ella.", "M"),
     ("s3_n", 3, "¡Gol de Matías!", "¡Gol de Matías!", "N"),
     ("s4_n", 4, "¡Otra vez Matías! ¡Dos a cero!", "¡Otra vez Matías! ¡Dos a cero!", "N"),
     ("s5_r", 5, "Che, ¿quién es ese pibe? Dos goles, ¡y ni se despeinó!", "Che, ¿quién es ese pibe? Dos goles, ¡y ni se despeinó!", "R"),
+    ("s5b_r", 5, "Soy Mauro, ojeador de Buenos Aires.", "Soy Mauro, ojeador de Buenos Aires.", "R"),
     ("s6_r", 6, "Quiero llevármelo a Buenos Aires.", "Quiero llevármelo a Buenos Aires.", "R"),
+    ("s6b_c", 6, "Pero el club pagó la operación de su abuela.", "Pero el club pagó la operación de su abuela.", "C"),
     ("s7_q", 7, "¿ESCUCHA A ARGENTINA?", "¿Escucha a Argentina?", "N"),
 ]
 START = {1: 0.1, 2: 0.15, 3: 0.9, 4: 0.9, 5: 0.2, 6: 0.2, 7: 0.3}
-TAIL = {1: 0.5, 2: 0.4, 3: 0.6, 4: 0.7, 5: 0.4, 6: 0.5, 7: 4.0}
+TAIL = {1: 0.6, 2: 0.6, 3: 1.0, 4: 1.0, 5: 0.5, 6: 1.0, 7: 4.0}
 MINDUR = {}
 
 
