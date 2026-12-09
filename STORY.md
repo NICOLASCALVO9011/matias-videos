@@ -123,3 +123,16 @@ Una sola decisión: A) acepta la ayuda del club y se quedan en Bogotá (la abuel
 Hilos abiertos tras este cap 8: operación de la abuela (8 millones, esta semana) abierta; Santi con su oferta rechazada y la presión de su papá; la abuela extraña su casa (cap 6); cupo condicionado al club. Rama A perdedora: la abuela sin operarse a tiempo; rama B perdedora: la deuda de gratitud con el club y la abuela lejos de casa.
 
 Cap 8 B v3 (más intensidad al inicio; la v2 cap8_b2.mp4 queda reemplazada): cap8/cap8_b3.mp4, 37,6 s. Gancho más corto y grande ("DIJO NO A 8 MILLONES" + "¿Y SU ABUELA?" en el s 0,9), voz de narrador en el s 0,1 ("¡Dijo no a ocho millones!"), zoom fuerte a la cara en los primeros 7 s, golpes de tambor en s 0, 0,9 y 2, diálogos recortados (Santi: "Tu abuela no tiene tiempo."). Motivo: en el cap. 7 solo el 31 % seguía al s 12 y la omisión era del 44 %.
+
+
+## Cap 9 (ganó A del cap 8: acepta la ayuda del fondo del club y se quedan en Bogotá) — 9 dic 2026
+Archivo: cap9/cap9.mp4, 26 s (scripts tools/*_cap9.py). Primer capítulo con el cierre corto: la decisión ocupa 5,6 s (antes ~16 s), solo se narra la pregunta y las opciones van escritas en pantalla.
+Gancho en el fotograma 0: "SU ABUELA SE OPERA. ÉL TIENE PARTIDO"; en el segundo 1,3 "¿QUIÉN LO ESTÁ MIRANDO?".
+Hoy operan a la abuela y hoy hay partido. Carolina: "Juega tranquilo. Yo te aviso cuando salga de la operación." Matías marca dos goles para Real Andino (2-0). El ojeador argentino (Mauro, de un club ficticio de Buenos Aires; no se nombra el club): "Che, ¿quién es ese pibe? Dos goles, ¡y ni se despeinó!" ... "Quiero llevármelo a Buenos Aires."
+Una sola decisión: A) escucha la oferta de Argentina  B) se queda con el club (que pagó la operación).
+Hilos abiertos tras el cap 9:
+- Operación de la abuela: en curso; Carolina promete avisar. Abierto (el resultado se dice en el cap 10).
+- Deuda de gratitud con el club (fondo que pagó los 8 millones): choca con la oferta argentina. Abierto.
+- Rama B descartada del cap 8 (pedir ayuda al barrio con una rifa): el barrio no llegó a ayudar; Don Hernán / Doña Rosa pueden aparecer con lo que juntaron. Abierto.
+- Santi: rechazado su trato (cap 7B); no aparece en este cap. Abierto.
+- La abuela extraña su casa; la notica "Juegue con alegría". Abierto.
