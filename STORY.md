@@ -144,6 +144,7 @@ Una sola decisión: A) se va solo a Buenos Aires  B) se queda en Bogotá con su 
 Votación del cap 9: no se pudo contar (faltan YOUTUBE_API_KEY e INSTAGRAM_TOKEN en el entorno; TikTok no es legible). El piloto automático eligió A: es la de más costo (la oferta choca con la deuda de gratitud con el club y con la abuela recién operada) y hace avanzar el hilo del "estorbo".
 Nota técnica: cdn.jsdelivr.net estaba bloqueado en el entorno; Poppins-Bold se reemplazó por Liberation Sans Bold en la misma ruta (textos algo más angostos).
 Programado jue 10-dic (IG 12:15, YT 12:25, TikTok 12:35).
+Confirmado por Nicolás (10 dic, 8:37 Bogotá): ganó la A del cap 9, igual que la elección del piloto automático; el cap 10 se mantiene tal cual.
 
 Hilos abiertos tras el cap 10:
 - Operación de la abuela: CERRADO (salió bien, la pagó el fondo del club).
