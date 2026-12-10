@@ -8,6 +8,7 @@ Punto de partida (reel cap. 3, 1:01, Instagram): 573 vistas, 14 s de tiempo prom
 3. Voz o sonido desde el segundo ~1; nada de silencio inicial.
 4. Cambio de plano o movimiento cada 2–3 s; una idea por escena.
 5. Cierre: A/B + "Comenta A o B" + "Compártelo · mañana, cap. N".
+5b. (Desde el cap. 11, decidido el 10 dic) Invitación a comentar A o B hacia la mitad del video (~s 15–20), en una línea corta de texto sobre la escena, además del cierre. Motivo: en el cap. 9 todos los me gusta llegaron antes del s 8 y nadie reaccionó en la segunda mitad. Medir si suben los comentarios.
 6. Texto del post: primera línea = gancho; incluir "Compártelo con quien lo haría distinto" y "Sigue la serie".
 7. La referencia a "ayer ganó X" va en una línea corta de texto, no en intro aparte (recap_intro.py queda en pausa durante el experimento).
 
