@@ -21,8 +21,11 @@ Metas: 50 % de retención a los 12 s, ≥ 20 s de promedio, ≥ 1 compartido por
 | 4 | 4 dic | pregunta ¿su sueño o su abuela? | 43,8 s | | | | | |
 | 5 | 5 dic | (probar: peligro / frase de la abuela) | | | | | | |
 | 7 | 7 dic | SANTI QUIERE PAGAR LA OPERACIÓN DE SU ABUELA / ¿A CAMBIO DE QUÉ? | 32 s | ~190 (casi 24 h; tu reel típico ~350) | falta | ~31 % | 0 % (valor típico) | falta |
+| 9 | 9 dic | SU ABUELA SE OPERA. ÉL TIENE PARTIDO / ¿QUIÉN LO ESTÁ MIRANDO? | 37 s | 184 (casi 24 h; tu reel típico ~190–270) | 13 | ~35 % | 0 (2 reposts) | 0 |
 
 Nota cap. 7 (captura Resumen, 8 dic 9:23): omisiones 44,2 % (más alto que lo típico); compartido 0,0 % (típico); Me gusta 1,9 % (más bajo); guardado 0,6 % (más alto). Curva de retención: ~75 % al s 1, ~50 % al s 4, ~42 % al s 6, ~31 % al s 12 (meseta hasta ~s 20), ~10 % al final (32 s). Orígenes: pestaña Reels 87 %, Historias 4,9 %, Feed 3,8 %, Explorar 2,7 %, Perfil 0,5 %. La portada mostraba una escena de diálogo ("La abuela debe operarse esta semana.") y no el texto-gancho. Faltan tiempo promedio y la captura de Interacción.
+
+Nota cap. 9 (capturas Resumen, 10 dic 8:37): 184 visualizaciones, 145 espectadores, tiempo promedio 13 s (peor que cap. 3: 14 s), 0 seguidores nuevos. Omisiones 36,3 % (mejor que lo típico; cap. 7 fue 44,2 %); Me gusta 3,4 % (más alto), reposts 1,4 % (más alto; 2 reposts, 5 me gusta), compartido 0,0 %, guardado 0,0 %, comentarios 0 (0,0 %). Curva de retención: ~50 % al s 4, ~35 % al s 11 (meseta suave), ~27 % al s 24, ~20 % al final (36 s). Orígenes: Reels 91,8 %, Explorar 4,4 %, Feed 3,8 %. Falta la captura de Interacción. Lectura: la omisión bajó 8 puntos frente al cap. 7 y la meseta se mantiene, pero el promedio sigue en ~13 s y no hay compartidos ni seguidores: la meta de ≥ 20 s no se cumplió en ningún capítulo del experimento.
 
 Pendiente de probar durante la semana: reel fijado "Matías en 25 segundos", destacada "Capítulos", horario 7 p. m. el fin de semana.
 Decisión al día 7 (10 dic): conservar lo que suba el tiempo promedio y los compartidos.
