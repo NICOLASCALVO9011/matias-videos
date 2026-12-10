@@ -136,3 +136,22 @@ Hilos abiertos tras el cap 9:
 - Rama B descartada del cap 8 (pedir ayuda al barrio con una rifa): el barrio no llegó a ayudar; Don Hernán / Doña Rosa pueden aparecer con lo que juntaron. Abierto.
 - Santi: rechazado su trato (cap 7B); no aparece en este cap. Abierto.
 - La abuela extraña su casa; la notica "Juegue con alegría". Abierto.
+
+## Cap 10 (ganó A del cap 9: Matías escucha la oferta de Argentina) — 10 dic 2026
+Archivo: cap10/cap10_anim.mp4, 47,8 s (scripts tools/*_cap10.py). Gancho en el fotograma 0: "LO QUIEREN EN ARGENTINA"; en el segundo 1,3 "¿Y SU ABUELA?"; voz "Ayer tú decidiste: ganó la A. Matías escuchó a Argentina." Cierre corto (pregunta narrada, opciones escritas).
+Mauro: "Buenos Aires, pibe. Beca, casa y colegio." Matías: "¿Y mi abuela puede venir?" Mauro: "No, pibe. Solo vos. Viajás el domingo." En la clínica la operación salió bien (abuela: "Salí bien, mijo. Echada pa'lante."). Matías: "Abuela... me quieren en Argentina." Ella: "Entonces vaya, mijo. Yo no quiero ser su estorbo." Él: "Usted nunca ha sido un estorbo, abuela." Ella, con la notica: "Juegue con alegría, mijo. Donde sea." Carolina: "Si te vas, el apartamento y la enfermera se acaban. Tu abuela tendría que volver sola a Medellín."
+Una sola decisión: A) se va solo a Buenos Aires  B) se queda en Bogotá con su abuela (y el club).
+Votación del cap 9: no se pudo contar (faltan YOUTUBE_API_KEY e INSTAGRAM_TOKEN en el entorno; TikTok no es legible). El piloto automático eligió A: es la de más costo (la oferta choca con la deuda de gratitud con el club y con la abuela recién operada) y hace avanzar el hilo del "estorbo".
+Nota técnica: cdn.jsdelivr.net estaba bloqueado en el entorno; Poppins-Bold se reemplazó por Liberation Sans Bold en la misma ruta (textos algo más angostos).
+Programado jue 10-dic (IG 12:15, YT 12:25, TikTok 12:35).
+
+Hilos abiertos tras el cap 10:
+- Operación de la abuela: CERRADO (salió bien, la pagó el fondo del club).
+- Deuda de gratitud con el club: avanzado; si Matías se va, se acaban el apartamento y la enfermera. Abierto.
+- La abuela se siente un estorbo (cap 5B): avanzado ("Yo no quiero ser su estorbo" / "Usted nunca ha sido un estorbo"). Abierto hasta que ella lo suelte del todo.
+- La notica "Juegue con alegría": reaparece ("Donde sea").
+- La abuela extraña su casa: si gana A, vuelve sola a Medellín. Abierto.
+- Rama B descartada del cap 9 (quedarse con el club sin escuchar): Carolina ya sabe que Matías escuchó a otro club; la confianza quedó tocada. Abierto.
+- Rama B descartada del cap 8 (rifa del barrio): Don Hernán / el barrio no aparecen aún. Abierto.
+- Santi: no aparece desde el cap 8. Abierto.
+- Si gana A: Matías solo en Buenos Aires y la abuela sola en Medellín (la herida del cap 1 vuelve). Si gana B: pierde la oportunidad de Argentina; ¿Mauro insiste?
