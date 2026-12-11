@@ -162,7 +162,7 @@ Archivo: cap11/cap11_anim.mp4, 51,8 s (scripts tools/*_cap11.py). Gancho en el f
 La abuela le empaca arepas con quesito pa'l avión. Matías: "¿Y quién la va a cuidar?" Ella: "Don Hernán y el barrio, mijo. Hicieron una rifa." Él: "La llamo todos los días. Se lo prometo." Ella: "Y yo le contesto. Todos los días." Carolina, último día en Real Andino: "La puerta del club no se cierra, Matías. Pero tu cupo no te lo puedo guardar." En Buenos Aires, primera noche, Mauro: "Regla de la casa: nada de celular en la concentración. Me lo das hasta el domingo." Matías: "Pero le prometí a mi abuela llamarla hoy." Mauro: "El que no cumple las reglas, se vuelve a casa." En pantalla: "8:00 p. m. · su abuela espera la llamada".
 Una sola decisión: A) le entrega el celular (cumple la regla de Mauro, rompe la promesa)  B) lo esconde y llama a su abuela (cumple la promesa, arriesga que lo devuelvan).
 Votación del cap 10: no se pudo contar (faltan YOUTUBE_API_KEY e INSTAGRAM_TOKEN en el entorno; TikTok no es legible). El piloto automático eligió A: es la de más costo (Matías y la abuela quedan separados, vuelve la herida del cap 1) y cierra el arco de la oferta argentina con un viaje real.
-Programado vie 11-dic (IG 12:15, YT 12:25, TikTok 12:35).
+Vie 11-dic: el permiso automático volvió a bloquear la programación; quedó como 3 borradores en Buffer (IG, YT, TikTok, thumbnailOffset 2000 ms) para que Nicolás los programe a mano (IG 12:15, YT 12:25, TikTok 12:35).
 
 Hilos abiertos tras el cap 11:
 - Rama B descartada del cap 10 (quedarse en Bogotá): Matías perdió su cupo en Real Andino; Carolina deja "la puerta abierta". Abierto.
