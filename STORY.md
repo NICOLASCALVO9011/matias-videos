@@ -173,3 +173,20 @@ Hilos abiertos tras el cap 11:
 - Deuda de gratitud con el club (fondo de los 8 millones): Matías se fue igual. Abierto.
 - Santi: no aparece desde el cap 8. Abierto.
 - Si gana A: la abuela espera una llamada que no llega (¿se preocupa, se enferma?). Si gana B: lo pillan y Mauro amenaza con devolverlo.
+
+
+(Corrección el mismo 11 dic: la versión de arriba, cap11/cap11_solo_descartado.mp4, queda DESCARTADA porque Matías, de 9 años, viajaba solo. Vale la siguiente.)
+
+## Cap 11 (ganó A del cap 10; confirmado por Nicolás, 11 dic 9:48 Bogotá) — 11 dic 2026
+Archivo: cap11/cap11_anim.mp4, 52 s (scripts tools/*_cap11.py). Gancho en el fotograma 0: "NO PUEDE IR SOLO: ES MENOR"; en el s 1,3 "¿QUIÉN LO ACOMPAÑA?"; voz "Ayer tú decidiste: ganó la A. Matías dijo sí a Argentina."
+Corrección de reglas (pedido de Nicolás): Matías es menor de edad y no viaja solo. La rama A ("se va solo", cap 10) se reinterpreta: Matías acepta ir a Argentina, pero Mauro aclara que necesita a su mamá, su papá o su tutor legal (su tutora es la abuela). Esto retoma y corrige el "Solo vos" del cap 10.
+Mauro: "Sos menor de edad. No podés viajar solo. Tiene que ir tu mamá, tu papá o tu tutor legal." Matías: "Mi tutora es mi abuela." En la clínica la abuela (recién operada, le quitan los puntos): "El médico dijo reposo. No puedo montarme en un avión." Matías: "Entonces no voy, abuela." Ella, con la notica: "Ni se le ocurra, mijo. Juegue con alegría." Carolina: "Hay otra salida. Don Hernán puede viajar contigo, con permiso firmado. Pero tu abuela se quedaría sola."
+Una sola decisión: A) viaja con su abuela, aunque no esté recuperada  B) viaja con Don Hernán y la abuela queda sola.
+Hilos abiertos tras el cap 11:
+- Tutela / padres de Matías: no se mencionan padres en la serie; el tutor legal es la abuela. Todo viaje al exterior de Matías exige su compañía o un permiso firmado por ella. Abierto.
+- La abuela se siente un estorbo (cap 5B): avanzado ("Ni se le ocurra", cuida que él no renuncie). Abierto.
+- La abuela recién operada: necesita reposo. Abierto.
+- Deuda con el club y fin del apartamento y la enfermera si se van. Abierto.
+- Rama B descartada del cap 10 (quedarse en Bogotá): la oportunidad de Argentina queda como alternativa; Mauro aguarda.
+- Si gana A: la abuela arriesga su recuperación y deja otra vez su casa; si gana B: la abuela sola en Medellín (la herida del cap 1) y Don Hernán reaparece como figura de apoyo.
+- Santi: sin aparecer desde el cap 8. Abierto.

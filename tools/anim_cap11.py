@@ -7,7 +7,6 @@ sys.path.insert(0, "/home/claude/matias_tools")
 import anim
 import art2
 import art_cap2 as A2
-import art_cap10 as A10
 import art_cap11 as A
 from anim import HeadActor, voice_env, frames, render_video
 
@@ -15,7 +14,7 @@ TMP = "/home/claude/matias_video11/tmp"
 PL = "/home/claude/matias_video11/plates"
 os.makedirs(PL, exist_ok=True)
 art2.OUT = PL
-anim.install(A, A2, A.A6, A.A7, A.A9, A10)
+anim.install(A, A2, A.A6, A.A7, A.A9)
 TL = json.load(open(f"{TMP}/timeline.json"))
 SC = {int(k): v for k, v in TL["scenes"].items()}
 
@@ -29,14 +28,13 @@ def prepare(i):
     shift, vib = 0, 0
     art2.OUT = PL
     A.A6.art2.OUT = PL
-    A10.art2.OUT = PL
     caps = anim.capturing(getattr(A, f"scene{i}"))
     if i in (1, 2):
-        layers = [HeadActor(caps[0], env(i, "M"), 3, shift), HeadActor(caps[1], env(i, "A"), 4, shift)]
-    elif i == 3:
-        layers = [HeadActor(caps[0], None, 5, shift), HeadActor(caps[1], env(3, "C"), 6, shift)]
-    elif i in (4, 5):
         layers = [HeadActor(caps[0], env(i, "M"), 1, shift), HeadActor(caps[1], env(i, "R"), 2, shift)]
+    elif i in (3, 4):
+        layers = [HeadActor(caps[0], env(i, "M"), 3, shift), HeadActor(caps[1], env(i, "A"), 4, shift)]
+    elif i == 5:
+        layers = [HeadActor(caps[0], None, 5, shift), HeadActor(caps[1], env(5, "C"), 6, shift)]
     else:
         layers = [HeadActor(caps[k], None, 20 + k, shift) for k in range(len(caps))]
     return plate, layers, vib

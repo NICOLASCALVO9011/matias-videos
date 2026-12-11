@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 """Voces y línea de tiempo del capítulo 11 (la despedida de la abuela, Carolina, la regla del celular en Buenos Aires). Cortes rápidos."""
+=======
+"""Voces y línea de tiempo del capítulo 11 (la oferta de Argentina, la abuela operada, Carolina). Cortes rápidos."""
+>>>>>>> 89a41a3 (Cap 11: Matías menor de edad necesita adulto responsable para viajar a Argentina; métricas del cap. 10)
 import json
 import os
 import subprocess
@@ -37,6 +41,7 @@ VOICES = {
 CHILD = {"M": (1.75, 1.22), "S": (1.5, 1.14)}
 
 LINES = [
+<<<<<<< HEAD
     ("s1_n", 1, "Ayer tú decidiste: ganó la A. Matías se va solo a Buenos Aires.", "Ayer tú decidiste: ganó la A. Matías se va solo a Buenos Aires.", "N"),
     ("s1b_a", 1, "Le empaqué arepas con quesito pa'l avión.", "Le empaqué arepas con quesito pa'l avión.", "A"),
     ("s2_m", 2, "Abuela... ¿y quién la va a cuidar?", "Abuela... ¿y quién la va a cuidar?", "M"),
@@ -52,6 +57,24 @@ LINES = [
 ]
 START = {1: 0.1, 2: 0.2, 3: 0.3, 4: 0.3, 5: 0.3, 6: 0.3}
 TAIL = {1: 1.0, 2: 1.6, 3: 1.6, 4: 1.2, 5: 1.8, 6: 5.0}
+=======
+    ("s1_n", 1, "Ayer tú decidiste: ganó la A. Matías dijo sí a Argentina.", "Ayer tú decidiste: ganó la A. Matías dijo sí a Argentina.", "N"),
+    ("s1b_r", 1, "Perfecto, pibe. Pero falta un detalle.", "Perfecto, pibe. Pero falta un detalle.", "R"),
+    ("s2_r", 2, "Sos menor de edad. No podés viajar solo.", "Sos menor de edad. No podés viajar solo.", "R"),
+    ("s2b_r", 2, "Tiene que ir tu mamá, tu papá o tu tutor legal.", "Tiene que ir tu mamá, tu papá o tu tutor legal.", "R"),
+    ("s2c_m", 2, "Mi tutora es mi abuela.", "Mi tutora es mi abuela.", "M"),
+    ("s3_m", 3, "Abuela, para viajar a Argentina usted tiene que ir conmigo.", "Abuela, para viajar a Argentina usted tiene que ir conmigo.", "M"),
+    ("s3b_a", 3, "¿Yo, mijo? Si apenas me están quitando los puntos.", "¿Yo, mijo? Si apenas me están quitando los puntos.", "A"),
+    ("s4_a", 4, "El médico dijo reposo. No puedo montarme en un avión.", "El médico dijo reposo. No puedo montarme en un avión.", "A"),
+    ("s4b_m", 4, "Entonces no voy, abuela.", "Entonces no voy, abuela.", "M"),
+    ("s4c_a", 4, "Ni se le ocurra, mijo. Juegue con alegría.", "Ni se le ocurra, mijo. Juegue con alegría.", "A"),
+    ("s5_c", 5, "Hay otra salida. Don Hernán puede viajar contigo, con permiso firmado.", "Hay otra salida. Don Hernán puede viajar contigo, con permiso firmado.", "C"),
+    ("s5b_c", 5, "Pero tu abuela se quedaría sola.", "Pero tu abuela se quedaría sola.", "C"),
+    ("s6_q", 6, "¿QUIÉN VIAJA CON ÉL?", "¿Quién viaja con él?", "N"),
+]
+START = {1: 0.1, 2: 0.2, 3: 0.3, 4: 0.3, 5: 0.3, 6: 0.3}
+TAIL = {1: 0.7, 2: 1.2, 3: 1.0, 4: 1.6, 5: 1.6, 6: 5.0}
+>>>>>>> 89a41a3 (Cap 11: Matías menor de edad necesita adulto responsable para viajar a Argentina; métricas del cap. 10)
 MINDUR = {}
 
 

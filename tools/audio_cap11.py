@@ -39,23 +39,45 @@ def pad(inst, t0, ln, notes, vel=40):
         add(inst, t0, ln, n, vel)
 
 
+<<<<<<< HEAD
 # ---------------------------------------------------------------- Escenas 1-2: tom en el fotograma 0 y luego ternura (piano y cuerdas, Fa mayor)
+=======
+# ---------------------------------------------------------------- Escenas 1-2: tom en el fotograma 0, cuerdas tensas, latido (oferta)
+>>>>>>> 89a41a3 (Cap 11: Matías menor de edad necesita adulto responsable para viajar a Argentina; métricas del cap. 10)
 s1, d1 = SC[1]["start"], SC[1]["dur"]
 s2, d2 = SC[2]["start"], SC[2]["dur"]
 add("drums", s1 + 0.0, 0.5, 45, 118)
 add("drums", s1 + 0.0, 0.3, 49, 100)
+<<<<<<< HEAD
 add("drums", s1 + 1.3, 0.4, 45, 96)                           # al aparecer "¿Quién cuida a su abuela?"
 beat = 60 / 76
 prog = [(41, [53, 57, 60]), (36, [52, 55, 60]), (38, [53, 57, 62]), (34, [50, 53, 58])]
 t = s1
 bb = 0
 while t < s1 + d1 + d2:
+=======
+add("drums", s1 + 1.3, 0.4, 45, 96)                           # al aparecer "¿Y su abuela?"
+pad("strings", s1, d1 + d2, [50, 57, 62, 65], vel=52)
+pad("cello", s1, d1 + d2, [38], vel=62)
+for k in range(int((d1 + d2) / 0.8)):
+    add("drums", s1 + 0.1 + k * 0.8, 0.25, 41, 58 + min(20, k * 2))
+add("drums", s2 + L["s2b_r"]["t0"], 0.6, 45, 104)             # "Solo vos"
+# ---------------------------------------------------------------- Escenas 3-4: clínica, ternura (piano y cuerdas, Fa mayor)
+s3, d3 = SC[3]["start"], SC[3]["dur"]
+s4, d4 = SC[4]["start"], SC[4]["dur"]
+beat = 60 / 76
+prog = [(41, [53, 57, 60]), (36, [52, 55, 60]), (38, [53, 57, 62]), (34, [50, 53, 58])]
+t = s3
+bb = 0
+while t < s3 + d3 + d4:
+>>>>>>> 89a41a3 (Cap 11: Matías menor de edad necesita adulto responsable para viajar a Argentina; métricas del cap. 10)
     root, tones = prog[bb % 4]
     bar_fingerpick("piano", t, beat, root + 12, [x + 12 for x in tones], vel=46)
     pad("strings", t, 4 * beat, tones, vel=38)
     add("cello", t, 4 * beat, root, 50)
     t += 4 * beat
     bb += 1
+<<<<<<< HEAD
 for k, n in enumerate([72, 74, 77]):                           # "Y yo le contesto"
     add("harp", s2 + L["s2d_a"]["t0"] + k * 0.2, 1.4, n, 60)
 # ---------------------------------------------------------------- Escena 3: Carolina, despedida (cuerdas en menor)
@@ -76,6 +98,17 @@ add("drums", s4 + L["s4b_r"]["t0"], 0.6, 45, 104)             # "Nada de celular
 for k in range(int(d5 / 0.5)):
     add("drums", s5 + k * 0.5, 0.05, 77 if k % 2 == 0 else 76, 36 + min(26, k * 3))
 add("drums", s5 + L["s5b_r"]["t0"], 0.6, 45, 110)             # "se vuelve a casa"
+=======
+for k, n in enumerate([72, 74, 77]):                           # "Juegue con alegría"
+    add("harp", s4 + L["s4c_a"]["t0"] + k * 0.2, 1.4, n, 60)
+# ---------------------------------------------------------------- Escena 5: Carolina, el costo (suspenso que sube)
+s5, d5 = SC[5]["start"], SC[5]["dur"]
+pad("strings", s5, d5, [45, 52, 57, 60], vel=50)
+pad("cello", s5, d5, [33], vel=64)
+for k in range(int(d5 / 0.5)):
+    add("drums", s5 + k * 0.5, 0.05, 77 if k % 2 == 0 else 76, 36 + min(26, k * 3))
+add("drums", s5 + L["s5b_c"]["t0"], 0.6, 45, 108)             # "sola a Medellín"
+>>>>>>> 89a41a3 (Cap 11: Matías menor de edad necesita adulto responsable para viajar a Argentina; métricas del cap. 10)
 # ---------------------------------------------------------------- Escena 6: decisión corta
 s, d = SC[6]["start"], SC[6]["dur"]
 beat = 60 / 72
@@ -112,7 +145,11 @@ bb_, aa_ = butter(2, [300 / (SR / 2), 2800 / (SR / 2)], btype="band")
 crowd = lfilter(bb_, aa_, noise)
 crowd /= np.abs(crowd).max()
 env_c = np.zeros(N)
+<<<<<<< HEAD
 env_c[int(SC[4]["start"] * SR): int((SC[5]["start"] + SC[5]["dur"]) * SR)] = 0.03                # ciudad de noche
+=======
+env_c[: int((SC[2]["start"] + SC[2]["dur"]) * SR)] = 0.035                               # tribuna lejana
+>>>>>>> 89a41a3 (Cap 11: Matías menor de edad necesita adulto responsable para viajar a Argentina; métricas del cap. 10)
 fx += crowd * env_c
 # música normalizada por RMS
 rms = np.sqrt((x ** 2).mean())
