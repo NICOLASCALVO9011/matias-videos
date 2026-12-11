@@ -37,9 +37,9 @@ VOICES = {
 CHILD = {"M": (1.75, 1.22), "S": (1.5, 1.14)}
 
 LINES = [
-    ("p1_m", 1, "¡No puedo viajar solo: soy menor y necesito la firma de mis dos padres!", "¡No puedo viajar solo: soy menor y necesito la firma de mis dos padres!", "M"),
-    ("p2_m", 1, "¿A quién busco primero? ¿A mi papá, A, o a mi mamá, B?", "¿A quién busco primero? ¿A mi papá, A, o a mi mamá, B?", "M"),
-    ("p3_m", 1, "Sígueme y comenta A o B. ¡Hoy sale el capítulo once!", "Sígueme y comenta A o B. ¡Hoy sale el capítulo once!", "M"),
+    ("p1_m", 1, "¡Ayer ganó la A! Ustedes decidieron y yo les hice caso.", "¡Ayer ganó la A! Ustedes decidieron y yo les hice caso.", "M"),
+    ("p2_m", 1, "Hoy sale el capítulo once. ¡No te lo pierdas!", "Hoy sale el capítulo once. ¡No te lo pierdas!", "M"),
+    ("p3_m", 1, "Sígueme y comenta A o B para decidir qué pasa después.", "Sígueme y comenta A o B para decidir qué pasa después.", "M"),
 ]
 START = {1: 0.1}
 TAIL = {1: 2.2}

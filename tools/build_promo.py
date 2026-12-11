@@ -33,7 +33,7 @@ def build(which):
     RED = dict(fg=(255, 255, 255), bg=(200, 30, 40, 255))
     t, w, h = C("pr_brand", "Matías · Tú decides", dict(fg=(255, 255, 255), bg=(0, 0, 0, 140)), size=30)
     brand = (t, w, h, 540, 105, 0.0, D[1])
-    t, w, h = C("pr_hook", "NO PUEDE IR SOLO: ES MENOR", HOOK, size=64, maxw=900)
+    t, w, h = C("pr_hook", "AYER GANÓ LA OPCIÓN A", HOOK, size=64, maxw=900)
     hook = (t, w, h, 540, 280, 0.0, D[1])
     t, w, h = C("pr_f", "SÍGUEME", RED, size=84, maxw=900)
     f = (t, w, h, 540, 470, 0.0, D[1])
