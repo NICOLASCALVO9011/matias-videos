@@ -20,4 +20,4 @@ Todo es inventado: sin equipos, jugadores ni marcas reales.
 ## Familia de Matías (introducida en el cap 11)
 - **Papá de Matías**: ausente; hace dos años que no llama. Aún sin nombre ni cara en pantalla (solo silueta de espaldas). Por definir.
 - **Mamá de Matías**: "esa es otra historia" (la abuela no la nombra). Por definir.
-- Matías es menor de edad (9 años): para viajar al exterior necesita la firma de su papá o su mamá, o un tutor legal.
+- Matías es menor de edad (9 años): para viajar al exterior necesita el permiso firmado por AMBOS padres (regla de Colombia); si uno falta, hace falta un trámite legal o una decisión judicial.

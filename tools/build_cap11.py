@@ -47,7 +47,7 @@ def build(which):
     brand = (t, w, h, 540, 105, 0.0, D[1])
     t, w, h = C("c11_hook", "NO PUEDE IR SOLO: ES MENOR", HOOK, size=64, maxw=900)
     hook = (t, w, h, 540, 300, 0.0, D[1])
-    t, w, h = C("c11_q1", "¿QUIÉN FIRMA POR ÉL?", RED, size=64, maxw=900)
+    t, w, h = C("c11_q1", "¿Y SUS DOS PADRES?", RED, size=64, maxw=900)
     q1 = (t, w, h, 540, 470, 1.3, D[1])
     t1 = L["s1_n"]["t1"] + 0.3
     S[1] = partial(scene, 1, D[1], (1.0, 1.25), (0.5, 0.5), (0.55, 0.6), [
@@ -67,7 +67,7 @@ def build(which):
     S[5] = partial(scene, 5, D[5], (1.75, 2.0), (foc(0.72, 1.75), foc(0.28, 2.0)), (0.58, 0.58), [
         cap("s5_c", DLG, start=0.0), cap("s5b_c", DLG, end=D[5])])
     # ---- 6: decisión corta: texto en pantalla, voz solo en la pregunta
-    t, w, h = C("c11_q", "¿A QUIÉN LLAMA?", dict(fg=(30, 24, 10), bg=(250, 204, 21, 250)), size=58, maxw=1000)
+    t, w, h = C("c11_q", "¿A QUIÉN BUSCA PRIMERO?", dict(fg=(30, 24, 10), bg=(250, 204, 21, 250)), size=58, maxw=1000)
     q = (t, w, h, 540, 978, 0.15, D[6])
     t, w, h = C("c11_A", "A su papá: dos años sin llamar", VO, size=44, maxw=1000)
     A = (t, w, h, 600, 250, 0.5, D[6])

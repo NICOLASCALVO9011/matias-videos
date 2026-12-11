@@ -202,3 +202,10 @@ Hilos abiertos tras el cap 11:
 - La abuela se siente un estorbo / guarda secretos de familia. Abierto.
 - Deuda con el club; apartamento y enfermera si se van. Abierto.
 - Rama perdedora: la que no llame deja su ausencia sin explicar (si llama al papá, la mamá sigue siendo un misterio; y al revés).
+
+
+## Cap 11, versión final v3 (corrección legal) — 11 dic 2026
+Archivo: cap11/cap11_anim.mp4, 47,7 s. Corrección de Nicolás: en Colombia un menor solo sale del país con la firma (permiso notarial) de AMBOS padres; no basta uno. Reemplaza la v2 ("papá o mamá").
+Mauro: "Don Hernán puede ir con vos. Pero necesito la firma de tu papá y de tu mamá. Los dos. Sin las dos firmas, no hay viaje." Abuela: "Su papá... hace dos años que no llama" / "Y su mamá... esa es otra historia." Carolina: "Matías, el vuelo sale el domingo. Un menor no sale del país sin la firma de sus dos padres."
+Una sola decisión: ¿A quién busca primero? A) a su papá (dos años sin llamar)  B) a su mamá (nadie habla de ella). Ambos tendrán que firmar al final; la decisión define por quién empieza y qué verdad sale primero.
+Hilos: ver cap 11 v2; el cambio es que hacen falta los dos padres y hay un plazo (domingo).

@@ -39,16 +39,16 @@ CHILD = {"M": (1.75, 1.22), "S": (1.5, 1.14)}
 LINES = [
     ("s1_n", 1, 'Ayer tú decidiste: ganó la A. Matías dijo sí a Argentina.', 'Ayer tú decidiste: ganó la A. Matías dijo sí a Argentina.', "N"),
     ("s1b_r", 1, 'Perfecto, pibe. Pero viajás con un adulto.', 'Perfecto, pibe. Pero viajás con un adulto.', "R"),
-    ("s2_r", 2, 'Don Hernán puede ir con vos. Pero necesito la firma de tu papá o tu mamá.', 'Don Hernán puede ir con vos. Pero necesito la firma de tu papá o tu mamá.', "R"),
-    ("s2b_r", 2, 'Sin esa firma, no hay viaje.', 'Sin esa firma, no hay viaje.', "R"),
-    ("s3_m", 3, 'Abuela... Mauro pide la firma de mi papá o mi mamá.', 'Abuela... Mauro pide la firma de mi papá o mi mamá.', "M"),
+    ("s2_r", 2, 'Don Hernán puede ir con vos. Pero necesito la firma de tu papá y de tu mamá.', 'Don Hernán puede ir con vos. Pero necesito la firma de tu papá y de tu mamá.', "R"),
+    ("s2b_r", 2, 'Los dos. Sin las dos firmas, no hay viaje.', 'Los dos. Sin las dos firmas, no hay viaje.', "R"),
+    ("s3_m", 3, 'Abuela... Mauro pide la firma de mis dos papás.', 'Abuela... Mauro pide la firma de mis dos papás.', "M"),
     ("s3b_a", 3, 'Su papá... hace dos años que no llama, mijo.', 'Su papá... hace dos años que no llama, mijo.', "A"),
     ("s4_a", 4, 'Y su mamá... esa es otra historia.', 'Y su mamá... esa es otra historia.', "A"),
     ("s4b_m", 4, 'Abuela, ¿dónde están?', 'Abuela, ¿dónde están?', "M"),
     ("s4c_a", 4, 'Juegue con alegría, mijo. Yo busco los números.', 'Juegue con alegría, mijo. Yo busco los números.', "A"),
     ("s5_c", 5, 'Matías, el vuelo sale el domingo.', 'Matías, el vuelo sale el domingo.', "C"),
-    ("s5b_c", 5, 'Sin la firma de tus padres, el club no puede dejarte ir.', 'Sin la firma de tus padres, el club no puede dejarte ir.', "C"),
-    ("s6_q", 6, '¿A QUIÉN LLAMA?', '¿A quién llama?', "N"),
+    ("s5b_c", 5, 'Un menor no sale del país sin la firma de sus dos padres.', 'Un menor no sale del país sin la firma de sus dos padres.', "C"),
+    ("s6_q", 6, '¿A QUIÉN BUSCA PRIMERO?', '¿A quién busca primero?', "N"),
 ]
 START = {1: 0.1, 2: 0.2, 3: 0.3, 4: 0.3, 5: 0.3, 6: 0.3}
 TAIL = {1: 0.7, 2: 1.2, 3: 1.0, 4: 1.6, 5: 1.6, 6: 5.0}
