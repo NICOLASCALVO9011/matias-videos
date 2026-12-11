@@ -37,12 +37,12 @@ VOICES = {
 CHILD = {"M": (1.75, 1.22), "S": (1.5, 1.14)}
 
 LINES = [
-    ("p1_m", 1, "¡Hola! Soy Matías, tengo nueve años y sueño con ser futbolista.", "¡Hola! Soy Matías, tengo nueve años y sueño con ser futbolista.", "M"),
-    ("p2_m", 1, "Pero esta historia no la decido yo. ¡La decides tú!", "Pero esta historia no la decido yo. ¡La decides tú!", "M"),
-    ("p3_m", 1, "Sígueme y comenta A o B en cada capítulo. ¡La opción que gane es la de mañana!", "Sígueme y comenta A o B en cada capítulo. ¡La opción que gane es la de mañana!", "M"),
+    ("p1_m", 1, "¡Me voy solo a Argentina, y mi abuela espera mi llamada!", "¡Me voy solo a Argentina, y mi abuela espera mi llamada!", "M"),
+    ("p2_m", 1, "¿Entrego el celular o lo escondo? ¡Tú decides!", "¿Entrego el celular o lo escondo? ¡Tú decides!", "M"),
+    ("p3_m", 1, "Sígueme y comenta A o B. ¡Mañana sabrás qué pasó!", "Sígueme y comenta A o B. ¡Mañana sabrás qué pasó!", "M"),
 ]
 START = {1: 0.1}
-TAIL = {1: 1.2}
+TAIL = {1: 2.4}
 MINDUR = {}
 
 
