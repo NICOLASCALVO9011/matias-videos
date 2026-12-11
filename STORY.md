@@ -156,3 +156,20 @@ Hilos abiertos tras el cap 10:
 - Rama B descartada del cap 8 (rifa del barrio): Don Hernán / el barrio no aparecen aún. Abierto.
 - Santi: no aparece desde el cap 8. Abierto.
 - Si gana A: Matías solo en Buenos Aires y la abuela sola en Medellín (la herida del cap 1 vuelve). Si gana B: pierde la oportunidad de Argentina; ¿Mauro insiste?
+
+## Cap 11 (ganó A del cap 10: Matías se va solo a Buenos Aires) — 11 dic 2026
+Archivo: cap11/cap11_anim.mp4, 51,8 s (scripts tools/*_cap11.py). Gancho en el fotograma 0: "SE VA SOLO A ARGENTINA"; en el segundo 1,3 "¿QUIÉN CUIDA A SU ABUELA?"; voz "Ayer tú decidiste: ganó la A. Matías se va solo a Buenos Aires." Cierre corto (pregunta narrada, opciones escritas).
+La abuela le empaca arepas con quesito pa'l avión. Matías: "¿Y quién la va a cuidar?" Ella: "Don Hernán y el barrio, mijo. Hicieron una rifa." Él: "La llamo todos los días. Se lo prometo." Ella: "Y yo le contesto. Todos los días." Carolina, último día en Real Andino: "La puerta del club no se cierra, Matías. Pero tu cupo no te lo puedo guardar." En Buenos Aires, primera noche, Mauro: "Regla de la casa: nada de celular en la concentración. Me lo das hasta el domingo." Matías: "Pero le prometí a mi abuela llamarla hoy." Mauro: "El que no cumple las reglas, se vuelve a casa." En pantalla: "8:00 p. m. · su abuela espera la llamada".
+Una sola decisión: A) le entrega el celular (cumple la regla de Mauro, rompe la promesa)  B) lo esconde y llama a su abuela (cumple la promesa, arriesga que lo devuelvan).
+Votación del cap 10: no se pudo contar (faltan YOUTUBE_API_KEY e INSTAGRAM_TOKEN en el entorno; TikTok no es legible). El piloto automático eligió A: es la de más costo (Matías y la abuela quedan separados, vuelve la herida del cap 1) y cierra el arco de la oferta argentina con un viaje real.
+Programado vie 11-dic (IG 12:15, YT 12:25, TikTok 12:35).
+
+Hilos abiertos tras el cap 11:
+- Rama B descartada del cap 10 (quedarse en Bogotá): Matías perdió su cupo en Real Andino; Carolina deja "la puerta abierta". Abierto.
+- La abuela vuelve sola a Medellín: la cuidan Don Hernán y el barrio. Abierto (¿cómo está?, ¿le alcanza?).
+- Rama B descartada del cap 8 (rifa del barrio): AVANZADO, el barrio sí hizo la rifa, ahora para cuidar a la abuela. Falta verlo en pantalla.
+- La promesa de llamar todos los días: choca con la regla del celular. Abierto (es la decisión del cap 11).
+- La abuela se siente un estorbo: no se menciona hoy; sigue abierto.
+- Deuda de gratitud con el club (fondo de los 8 millones): Matías se fue igual. Abierto.
+- Santi: no aparece desde el cap 8. Abierto.
+- Si gana A: la abuela espera una llamada que no llega (¿se preocupa, se enferma?). Si gana B: lo pillan y Mauro amenaza con devolverlo.
