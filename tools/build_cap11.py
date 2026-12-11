@@ -45,40 +45,9 @@ def build(which):
     # ---- 1: gancho desde el fotograma 0 + pregunta de curiosidad en el s 1,3
     t, w, h = C("c11_brand", "Matías · Tú decides", dict(fg=(255, 255, 255), bg=(0, 0, 0, 140)), size=30)
     brand = (t, w, h, 540, 105, 0.0, D[1])
-<<<<<<< HEAD
-    t, w, h = C("c11_hook", "SE VA SOLO A ARGENTINA", HOOK, size=64, maxw=900)
-    hook = (t, w, h, 540, 300, 0.0, D[1])
-    t, w, h = C("c11_q1", "¿QUIÉN CUIDA A SU ABUELA?", RED, size=60, maxw=900)
-    q1 = (t, w, h, 540, 470, 1.3, D[1])
-    t1 = L["s1_n"]["t1"] + 0.3
-    S[1] = partial(scene, 1, D[1], (1.0, 1.25), (0.5, 0.5), (0.85, 0.85), [
-        brand, hook, q1, cap("s1_n", VO, start=0.0, end=t1), cap("s1b_a", DLG, end=D[1])])
-    # ---- 2: la promesa
-    S[2] = partial(scene, 2, D[2], (1.2, 1.35), (0.5, 0.5), (0.85, 0.85), [
-        cap("s2_m", DLG, start=0.0), cap("s2b_a", DLG), cap("s2c_m", DLG), cap("s2d_a", DLG, end=D[2])])
-    # ---- 3: Carolina se despide
-    S[3] = partial(scene, 3, D[3], (1.75, 2.0), (foc(0.72, 1.75), foc(0.28, 2.0)), (0.58, 0.58), [
-        pill("c11_club", "Real Andino FC · último día", 0.0, D[3], cy=330),
-        cap("s3_c", DLG, start=0.0, end=D[3])])
-    # ---- 4: Buenos Aires, la regla
-    S[4] = partial(scene, 4, D[4], (1.0, 1.3), (0.5, 0.5), (0.55, 0.6), [
-        pill("c11_ba", "Buenos Aires · primera noche", 0.0, D[4], cy=330),
-        cap("s4_r", DLG, start=0.0), cap("s4b_r", DLG, end=D[4])])
-    # ---- 5: la promesa choca con la regla
-    t, w, h = C("c11_clock", "8:00 p. m. · su abuela espera la llamada", RED, size=40, maxw=1000)
-    clock = (t, w, h, 540, 330, L["s5b_r"]["t1"] + 0.1, D[5])
-    S[5] = partial(scene, 5, D[5], (2.0, 1.85), (foc(0.28, 2.0), foc(0.72, 1.85)), (0.58, 0.58), [
-        clock, cap("s5_m", DLG, start=0.0), cap("s5b_r", DLG, end=D[5])])
-    # ---- 6: decisión corta: texto en pantalla, voz solo en la pregunta
-    t, w, h = C("c11_q", "¿LE ENTREGA EL CELULAR?", dict(fg=(30, 24, 10), bg=(250, 204, 21, 250)), size=58, maxw=1000)
-    q = (t, w, h, 540, 978, 0.15, D[6])
-    t, w, h = C("c11_A", "Sí: cumple la regla de Mauro", VO, size=44, maxw=1000)
-    A = (t, w, h, 600, 250, 0.5, D[6])
-    t, w, h = C("c11_B", "No: lo esconde y llama a su abuela", VO, size=42, maxw=1000)
-=======
     t, w, h = C("c11_hook", "NO PUEDE IR SOLO: ES MENOR", HOOK, size=64, maxw=900)
     hook = (t, w, h, 540, 300, 0.0, D[1])
-    t, w, h = C("c11_q1", "¿QUIÉN LO ACOMPAÑA?", RED, size=64, maxw=900)
+    t, w, h = C("c11_q1", "¿QUIÉN FIRMA POR ÉL?", RED, size=64, maxw=900)
     q1 = (t, w, h, 540, 470, 1.3, D[1])
     t1 = L["s1_n"]["t1"] + 0.3
     S[1] = partial(scene, 1, D[1], (1.0, 1.25), (0.5, 0.5), (0.55, 0.6), [
@@ -86,10 +55,10 @@ def build(which):
     # ---- 2: solo él
     S[2] = partial(scene, 2, D[2], (2.0, 1.85), (foc(0.28, 2.0), foc(0.72, 1.85)), (0.58, 0.58), [
         pill("c11_scout", "Mauro · ojeador de Argentina", 0.0, D[2], cy=330),
-        cap("s2_r", DLG, start=0.0), cap("s2b_r", DLG), cap("s2c_m", DLG, end=D[2])])
+        cap("s2_r", DLG, start=0.0), cap("s2b_r", DLG, end=D[2])])
     # ---- 3: la abuela salió bien
     S[3] = partial(scene, 3, D[3], (1.1, 1.35), (0.5, 0.5), (0.85, 0.85), [
-        pill("c11_op", "Recién operada: reposo", 0.0, D[3], cy=640),
+        pill("c11_op", "Hace dos años sin noticias", 0.0, D[3], cy=640),
         cap("s3_m", DLG, start=0.0), cap("s3b_a", DLG, end=D[3])])
     # ---- 4: el estorbo y la notica
     S[4] = partial(scene, 4, D[4], (1.2, 1.3), (0.5, 0.5), (0.85, 0.85), [
@@ -98,12 +67,11 @@ def build(which):
     S[5] = partial(scene, 5, D[5], (1.75, 2.0), (foc(0.72, 1.75), foc(0.28, 2.0)), (0.58, 0.58), [
         cap("s5_c", DLG, start=0.0), cap("s5b_c", DLG, end=D[5])])
     # ---- 6: decisión corta: texto en pantalla, voz solo en la pregunta
-    t, w, h = C("c11_q", "¿QUIÉN VIAJA CON ÉL?", dict(fg=(30, 24, 10), bg=(250, 204, 21, 250)), size=58, maxw=1000)
+    t, w, h = C("c11_q", "¿A QUIÉN LLAMA?", dict(fg=(30, 24, 10), bg=(250, 204, 21, 250)), size=58, maxw=1000)
     q = (t, w, h, 540, 978, 0.15, D[6])
-    t, w, h = C("c11_A", "Su abuela, aunque no esté recuperada", VO, size=44, maxw=1000)
+    t, w, h = C("c11_A", "A su papá: dos años sin llamar", VO, size=44, maxw=1000)
     A = (t, w, h, 600, 250, 0.5, D[6])
-    t, w, h = C("c11_B", "Don Hernán; la abuela queda sola", VO, size=44, maxw=1000)
->>>>>>> 89a41a3 (Cap 11: Matías menor de edad necesita adulto responsable para viajar a Argentina; métricas del cap. 10)
+    t, w, h = C("c11_B", "A su mamá: nadie habla de ella", VO, size=44, maxw=1000)
     B = (t, w, h, 600, 1092, 0.8, D[6])
     t, w, h = C("c11_v", "Comenta A o B · mañana, cap. 12", PILL, size=40, maxw=1000)
     v = (t, w, h, 540, 1188, 1.6, D[6])

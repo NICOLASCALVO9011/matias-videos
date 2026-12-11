@@ -16,3 +16,8 @@ Todo es inventado: sin equipos, jugadores ni marcas reales.
 - Abuela: mareo y soledad en Medellín.
 - Santi: dolido por el tiro solitario.
 - Carolina: vigila si Matías sabe jugar en equipo.
+
+## Familia de Matías (introducida en el cap 11)
+- **Papá de Matías**: ausente; hace dos años que no llama. Aún sin nombre ni cara en pantalla (solo silueta de espaldas). Por definir.
+- **Mamá de Matías**: "esa es otra historia" (la abuela no la nombra). Por definir.
+- Matías es menor de edad (9 años): para viajar al exterior necesita la firma de su papá o su mamá, o un tutor legal.

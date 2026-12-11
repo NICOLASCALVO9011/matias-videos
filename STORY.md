@@ -177,7 +177,7 @@ Hilos abiertos tras el cap 11:
 
 (Corrección el mismo 11 dic: la versión de arriba, cap11/cap11_solo_descartado.mp4, queda DESCARTADA porque Matías, de 9 años, viajaba solo. Vale la siguiente.)
 
-## Cap 11 (ganó A del cap 10; confirmado por Nicolás, 11 dic 9:48 Bogotá) — 11 dic 2026
+## Cap 11 v1 (DESCARTADA por Nicolás: la abuela como tutora que viaja) — 11 dic 2026
 Archivo: cap11/cap11_anim.mp4, 52 s (scripts tools/*_cap11.py). Gancho en el fotograma 0: "NO PUEDE IR SOLO: ES MENOR"; en el s 1,3 "¿QUIÉN LO ACOMPAÑA?"; voz "Ayer tú decidiste: ganó la A. Matías dijo sí a Argentina."
 Corrección de reglas (pedido de Nicolás): Matías es menor de edad y no viaja solo. La rama A ("se va solo", cap 10) se reinterpreta: Matías acepta ir a Argentina, pero Mauro aclara que necesita a su mamá, su papá o su tutor legal (su tutora es la abuela). Esto retoma y corrige el "Solo vos" del cap 10.
 Mauro: "Sos menor de edad. No podés viajar solo. Tiene que ir tu mamá, tu papá o tu tutor legal." Matías: "Mi tutora es mi abuela." En la clínica la abuela (recién operada, le quitan los puntos): "El médico dijo reposo. No puedo montarme en un avión." Matías: "Entonces no voy, abuela." Ella, con la notica: "Ni se le ocurra, mijo. Juegue con alegría." Carolina: "Hay otra salida. Don Hernán puede viajar contigo, con permiso firmado. Pero tu abuela se quedaría sola."
@@ -190,3 +190,15 @@ Hilos abiertos tras el cap 11:
 - Rama B descartada del cap 10 (quedarse en Bogotá): la oportunidad de Argentina queda como alternativa; Mauro aguarda.
 - Si gana A: la abuela arriesga su recuperación y deja otra vez su casa; si gana B: la abuela sola en Medellín (la herida del cap 1) y Don Hernán reaparece como figura de apoyo.
 - Santi: sin aparecer desde el cap 8. Abierto.
+
+
+## Cap 11, versión final (v2; ganó A del cap 10) — 11 dic 2026
+Archivo: cap11/cap11_anim.mp4, 46,5 s (scripts tools/*_cap11.py). Decisión de Nicolás: Matías viaja con Don Hernán, y hay que ir metiendo a los padres de Matías en la serie (hasta ahora no existían).
+Gancho: "NO PUEDE IR SOLO: ES MENOR" y en el s 1,3 "¿QUIÉN FIRMA POR ÉL?". Mauro: "Don Hernán puede ir con vos. Pero necesito la firma de tu papá o tu mamá. Sin esa firma, no hay viaje." En la clínica, la abuela: "Su papá... hace dos años que no llama, mijo." / "Y su mamá... esa es otra historia." / "Juegue con alegría, mijo. Yo busco los números." Carolina: "El vuelo sale el domingo. Sin la firma de tus padres, el club no puede dejarte ir."
+Una sola decisión: A) llama a su papá (dos años sin llamar)  B) llama a su mamá (nadie habla de ella).
+Hilos abiertos tras el cap 11:
+- Padres de Matías (NUEVO): el papá lleva dos años sin llamar; la mamá es "otra historia" que la abuela no cuenta. Hay que revelarlos de a poco (nombre, razón de la ausencia, voz). Se necesita la firma de uno de los dos antes del domingo.
+- Don Hernán viaja con Matías (acompañante, sin tutela legal). Abierto.
+- La abuela se siente un estorbo / guarda secretos de familia. Abierto.
+- Deuda con el club; apartamento y enfermera si se van. Abierto.
+- Rama perdedora: la que no llame deja su ausencia sin explicar (si llama al papá, la mamá sigue siendo un misterio; y al revés).
