@@ -227,3 +227,4 @@ Hilos abiertos tras el cap 12:
 - La abuela: no aparece hoy; sigue recién operada y con la notica. Abierto.
 - Deuda con el club, Carolina ("la puerta no se cierra"), Santi: sin avanzar. Abiertos.
 - Si gana A: la verdad sale antes del vuelo y Matías viaja herido; si gana B: viaja tranquilo pero con la duda, y la verdad queda pendiente para su regreso.
+Programado sáb 12-dic en Buffer (IG 12:15, YT 12:25, TikTok 12:35, hora de Bogotá). Quedan 2 borradores viejos del cap 11 descartado (TikTok y YouTube, 'SE VA SOLO A ARGENTINA') sin tocar.
