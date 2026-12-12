@@ -209,3 +209,21 @@ Archivo: cap11/cap11_anim.mp4, 47,7 s. Corrección de Nicolás: en Colombia un m
 Mauro: "Don Hernán puede ir con vos. Pero necesito la firma de tu papá y de tu mamá. Los dos. Sin las dos firmas, no hay viaje." Abuela: "Su papá... hace dos años que no llama" / "Y su mamá... esa es otra historia." Carolina: "Matías, el vuelo sale el domingo. Un menor no sale del país sin la firma de sus dos padres."
 Una sola decisión: ¿A quién busca primero? A) a su papá (dos años sin llamar)  B) a su mamá (nadie habla de ella). Ambos tendrán que firmar al final; la decisión define por quién empieza y qué verdad sale primero.
 Hilos: ver cap 11 v2; el cambio es que hacen falta los dos padres y hay un plazo (domingo).
+
+
+## Cap 12 (ganó A del cap 11: busca primero a su papá) — 12 dic 2026
+Archivo: cap12/cap12_anim.mp4 (copia cap12/cap12_v1.mp4 para Buffer), 46,6 s (scripts tools/*_cap12.py). Pedido de Nicolás: capítulo emotivo de reencuentro con sus padres y Don Hernán firma para viajar con él. Gancho en el fotograma 0: "LLAMÓ A SU PAPÁ TRAS 2 AÑOS"; en el s 1,3 "¿CONTESTARÁ?"; invitación "Al final: comenta A o B" hacia el s 19 (regla 5b).
+Matías llama a su papá: "Papá... soy Matías." Jorge (papá): "¿Mijo? ¿es usted?" En la terminal: "Dos años sin llamarlo, mijo. No encontraba cómo. Perdóneme." Matías: "Yo guardé sus guayos, papá." / "Venga acá, mijo." En la clínica llega Luz Marina (mamá): "Mi niño... ¡cómo ha crecido!" / "Perdóneme por irme. Todo lo que quiera, se lo explico después." Notaría, permiso de viaje: firman papá, mamá y Don Hernán (acompañante): mamá "Firmo, mijo. Pero viaje tranquilo." Don Hernán: "Y yo firmo que me lo cuido como si fuera mío." Los dos padres juntos, sin mirarse: Luz Marina "Matías debe saber la verdad, Jorge." Jorge: "Hoy no, Luz Marina. Hoy no."
+Una sola decisión: ¿QUIERE SABER LA VERDAD YA? A) pide la verdad ya, aunque duela antes del vuelo  B) viaja tranquilo: la verdad, al volver.
+Votación del cap 11: Nicolás respondió "ganó la A" (12 dic).
+Nota técnica: entorno nuevo; voces Kokoro con sherpa-onnx 1.12.40 (la 2.0.4 omite palabras en español), soundfont TimGM6mb en lugar de GeneralUser-GS (GitHub de ese repo no accesible). Los nombres Jorge y Luz Marina son nuevos.
+
+Hilos abiertos tras el cap 12:
+- Papá de Matías (Jorge): reaparece, pide perdón; falta saber por qué se fue. Abierto.
+- Mamá (Luz Marina): reaparece; "se lo explico después". Falta la razón de la separación. Abierto (decisión del cap 12).
+- Permiso de viaje: CERRADO (firmaron papá, mamá y Don Hernán). El vuelo sale el domingo.
+- Los padres no se miran: algo pasó entre los dos. Abierto.
+- Los guayos del papá que Matías guardó: objeto simbólico nuevo. Abierto.
+- La abuela: no aparece hoy; sigue recién operada y con la notica. Abierto.
+- Deuda con el club, Carolina ("la puerta no se cierra"), Santi: sin avanzar. Abiertos.
+- Si gana A: la verdad sale antes del vuelo y Matías viaja herido; si gana B: viaja tranquilo pero con la duda, y la verdad queda pendiente para su regreso.

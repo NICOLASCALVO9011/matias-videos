@@ -1,0 +1,55 @@
+"""Capítulo 12 animado. Uso: python3 anim_cap12.py [escenas]"""
+import json
+import os
+import sys
+
+sys.path.insert(0, "/home/claude/matias_tools")
+import anim
+import art2
+import art_cap2 as A2
+import art_cap12 as A
+from anim import HeadActor, voice_env, frames, render_video
+
+TMP = "/home/claude/matias_video12/tmp"
+PL = "/home/claude/matias_video12/plates"
+os.makedirs(PL, exist_ok=True)
+art2.OUT = PL
+anim.install(A, A2, A.A6, A.A7)
+TL = json.load(open(f"{TMP}/timeline.json"))
+SC = {int(k): v for k, v in TL["scenes"].items()}
+
+
+def env(i, v):
+    return voice_env(TL, i, v, SC[i]["dur"], TMP)
+
+
+def prepare(i):
+    plate = f"{PL}/s{i}.png"
+    shift, vib = 0, 0
+    art2.OUT = PL
+    A.A7.art2.OUT = PL
+    caps = anim.capturing(getattr(A, f"scene{i}"))
+    pair = {1: ("M", None), 2: ("M", "P"), 3: ("M", "L"), 4: ("L", "H"), 5: ("P", "L")}
+    if i in pair:
+        v0, v1 = pair[i]
+        layers = [HeadActor(caps[0], env(i, v0) if v0 else None, 2 * i, shift),
+                  HeadActor(caps[1], env(i, v1) if v1 else None, 2 * i + 1, shift)]
+    else:
+        layers = [HeadActor(caps[k], None, 20 + k, shift) for k in range(len(caps))]
+    return plate, layers, vib
+
+
+_cache = {}
+
+
+def my_scene(idx, dur, zoom, fx, fy, items, ball=False):
+    if idx not in _cache:
+        _cache[idx] = prepare(idx)
+    plate, layers, vib = _cache[idx]
+    return render_video(idx, dur, zoom, fx, fy, items, frames(plate, dur, layers, vib), TMP, fade_in=False, fade_out=(idx == 6))
+
+
+if __name__ == "__main__":
+    import build_cap12
+    build_cap12.scene = my_scene
+    build_cap12.build([int(x) for x in sys.argv[1:]] or [1, 2, 3, 4, 5, 6])

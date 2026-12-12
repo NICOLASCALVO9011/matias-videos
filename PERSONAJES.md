@@ -18,6 +18,6 @@ Todo es inventado: sin equipos, jugadores ni marcas reales.
 - Carolina: vigila si Matías sabe jugar en equipo.
 
 ## Familia de Matías (introducida en el cap 11)
-- **Papá de Matías**: ausente; hace dos años que no llama. Aún sin nombre ni cara en pantalla (solo silueta de espaldas). Por definir.
-- **Mamá de Matías**: "esa es otra historia" (la abuela no la nombra). Por definir.
+- **Jorge Palacios (papá de Matías)**: hace dos años que no llamaba. Aparece en el cap 12 (chaqueta verde oliva, pelo oscuro). Pide perdón; la razón de su ausencia sigue sin contarse.
+- **Luz Marina (mamá de Matías)**: "esa es otra historia". Aparece en el cap 12 (blusa terracota, pelo largo castaño). Dice "se lo explico después"; la razón de su partida sigue sin contarse.
 - Matías es menor de edad (9 años): para viajar al exterior necesita el permiso firmado por AMBOS padres (regla de Colombia); si uno falta, hace falta un trámite legal o una decisión judicial.
