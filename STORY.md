@@ -228,3 +228,22 @@ Hilos abiertos tras el cap 12:
 - Deuda con el club, Carolina ("la puerta no se cierra"), Santi: sin avanzar. Abiertos.
 - Si gana A: la verdad sale antes del vuelo y Matías viaja herido; si gana B: viaja tranquilo pero con la duda, y la verdad queda pendiente para su regreso.
 Programado sáb 12-dic en Buffer (IG 12:15, YT 12:25, TikTok 12:35, hora de Bogotá). Quedan 2 borradores viejos del cap 11 descartado (TikTok y YouTube, 'SE VA SOLO A ARGENTINA') sin tocar.
+
+
+## Cap 13 (ganó A del cap 12: Matías pide la verdad ya) — 13 dic 2026
+Archivo: cap13/cap13_anim.mp4, 58,2 s (scripts tools/*_cap13.py). Gancho en el fotograma 0: "PIDIÓ LA VERDAD ANTES DE VOLAR"; en el s 1,3 "¿QUIÉN LE MINTIÓ?"; voz "Ayer tú decidiste: ganó la A. Matías pide la verdad." Invitación "Al final: comenta A o B" en la escena 3. Cierre corto (pregunta narrada, opciones escritas).
+Matías: "Quiero saber la verdad. Hoy. Antes del vuelo." Jorge: "Está bien, mijo. Siéntese." Luz Marina: "Me fui a trabajar a España, mijo. Para que no le faltara nada." / Matías: "¿Y por qué nunca me llamó?" / "Le escribí una carta cada mes. Dos años." Matías: "Yo nunca recibí ninguna carta." Jorge: "Las guardé yo, mijo. Estaba bravo con ella. Por eso no lo llamaba. Me daba vergüenza." En la clínica la abuela le entrega una caja con 24 cartas sin abrir: "Su papá me las dejó." / "¿Usted sabía, abuela?" / "Sí. Y me callé. Perdóneme, mijo." Aeropuerto, Don Hernán: "Mijo, el vuelo sale en tres horas." Matías: "Y yo con veinticuatro cartas sin abrir."
+Una sola decisión: ¿LAS CARTAS O EL AVIÓN? A) lee las cartas con su mamá y pierde el vuelo  B) vuela a Argentina con las cartas sin abrir.
+Votación del cap 12: no se pudo contar (faltan YOUTUBE_API_KEY e INSTAGRAM_TOKEN en el entorno; TikTok no es legible). El piloto automático eligió A: es la de más costo (la verdad duele antes del vuelo) y hace avanzar dos hilos a la vez (por qué se fue la mamá y por qué los padres no se miran).
+
+Hilos abiertos tras el cap 13:
+- Mamá (Luz Marina): CERRADO el porqué de su ausencia (se fue a trabajar a España para mandar plata y escribió cada mes). Abierto: qué dicen las cartas.
+- Papá (Jorge): AVANZADO, escondió las cartas por rabia con ella y por vergüenza no llamaba. Abierto: el perdón de Matías.
+- Los padres no se miran: AVANZADO (rabia de Jorge por la partida de Luz Marina). Abierto.
+- La abuela guardó el secreto ("Y me callé. Perdóneme"): nuevo peso en ella, se suma a "sentirse un estorbo". Abierto.
+- Las 24 cartas sin abrir: objeto simbólico nuevo (caja de zapatos amarrada con cinta roja). Abierto.
+- Los guayos del papá: no aparecen hoy. Abierto.
+- Rama B descartada del cap 12 (viajar tranquilo y saber al volver): Matías ya no puede viajar tranquilo; la verdad le pesa en el aeropuerto.
+- Vuelo a Buenos Aires con Don Hernán (permiso firmado): sale en 3 horas. Abierto (decisión del cap 13).
+- Deuda con el club, Carolina, Santi: sin avanzar. Abiertos.
+- Si gana A: pierde el vuelo; ¿Mauro le guarda el cupo? Si gana B: viaja con las cartas en la maleta; ¿cuándo las abre y lejos de quién?
