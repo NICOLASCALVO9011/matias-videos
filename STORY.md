@@ -247,3 +247,4 @@ Hilos abiertos tras el cap 13:
 - Vuelo a Buenos Aires con Don Hernán (permiso firmado): sale en 3 horas. Abierto (decisión del cap 13).
 - Deuda con el club, Carolina, Santi: sin avanzar. Abiertos.
 - Si gana A: pierde el vuelo; ¿Mauro le guarda el cupo? Si gana B: viaja con las cartas en la maleta; ¿cuándo las abre y lejos de quién?
+Programado dom 13-dic en Buffer (IG 12:15, YT 12:25, TikTok 12:35, hora de Bogotá), thumbnailOffset 2000 ms en IG y TikTok.
