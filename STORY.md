@@ -248,3 +248,8 @@ Hilos abiertos tras el cap 13:
 - Deuda con el club, Carolina, Santi: sin avanzar. Abiertos.
 - Si gana A: pierde el vuelo; ¿Mauro le guarda el cupo? Si gana B: viaja con las cartas en la maleta; ¿cuándo las abre y lejos de quién?
 Programado dom 13-dic en Buffer (IG 12:15, YT 12:25, TikTok 12:35, hora de Bogotá), thumbnailOffset 2000 ms en IG y TikTok.
+
+
+## Promo 13-dic (ángulo a: votación abierta del cap 13)
+Archivo: promo/promo_2026-12-13.mp4 (13,6 s) + promo/promo_2026-12-13.png. Gancho amarillo "¿LAS CARTAS O EL AVIÓN?", botones SÍGUEME (rojo) y COMENTA A o B (amarillo) al decir la frase. Programado dom 13-dic 11:00 Bogotá en IG (reel), YouTube (short) y TikTok. Próximo ángulo sugerido: (b) qué ganó y que Matías decidió.
+Nota técnica: en el entorno nuevo hay que instalar sherpa-onnx==1.12.40, pyworld, y tinysoundfont con --no-deps (pyaudio no compila); music_sf.py usa /usr/share/sounds/sf2/TimGM6mb.sf2; el modelo Kokoro se baja de los releases de sherpa-onnx a /home/claude/tts_models.
