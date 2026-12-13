@@ -21,3 +21,5 @@ Todo es inventado: sin equipos, jugadores ni marcas reales.
 - **Jorge Palacios (papá de Matías)**: hace dos años que no llamaba. Aparece en el cap 12 (chaqueta verde oliva, pelo oscuro). Pide perdón; la razón de su ausencia sigue sin contarse.
 - **Luz Marina (mamá de Matías)**: "esa es otra historia". Aparece en el cap 12 (blusa terracota, pelo largo castaño). Dice "se lo explico después"; la razón de su partida sigue sin contarse.
 - Matías es menor de edad (9 años): para viajar al exterior necesita el permiso firmado por AMBOS padres (regla de Colombia); si uno falta, hace falta un trámite legal o una decisión judicial.
+
+- Cap 13 (versión B): Jorge remienda los guayos que Matías había guardado y se los da ("Ahora son de quien los juega"); Luz Marina le acomoda la camiseta y promete "se lo cuento todo" al volver. Dentro de un guayo aparece un papel con una frase en letra de la mamá: "Jorge, si Matías se entera de lo que hicimos, no nos lo perdona."

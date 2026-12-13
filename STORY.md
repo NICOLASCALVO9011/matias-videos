@@ -253,3 +253,20 @@ Programado dom 13-dic en Buffer (IG 12:15, YT 12:25, TikTok 12:35, hora de Bogot
 ## Promo 13-dic (ángulo a: votación abierta del cap 13)
 Archivo: promo/promo_2026-12-13.mp4 (13,6 s) + promo/promo_2026-12-13.png. Gancho amarillo "¿LAS CARTAS O EL AVIÓN?", botones SÍGUEME (rojo) y COMENTA A o B (amarillo) al decir la frase. Programado dom 13-dic 11:00 Bogotá en IG (reel), YouTube (short) y TikTok. Próximo ángulo sugerido: (b) qué ganó y que Matías decidió.
 Nota técnica: en el entorno nuevo hay que instalar sherpa-onnx==1.12.40, pyworld, y tinysoundfont con --no-deps (pyaudio no compila); music_sf.py usa /usr/share/sounds/sf2/TimGM6mb.sf2; el modelo Kokoro se baja de los releases de sherpa-onnx a /home/claude/tts_models.
+
+
+## Cap 13, VERSIÓN B (ganó B del cap 12: viaja tranquilo, la verdad al volver) — 13 dic 2026
+Reemplaza al cap 13 anterior ("las cartas de la mamá", A), que el piloto automático había producido y programado a las 8:29 sin poder contar la votación. A las 9:39 Nicolás respondió "Ganó la B" a la notificación de las 7:35; manda su respuesta. El cap 13 A (cap13/cap13_anim.mp4) queda DESCARTADO: sus hilos (mamá en España, 24 cartas, papá escondió las cartas) no son canon.
+Archivo: cap13b/cap13b_anim.mp4 (copia cap13b/cap13b_v1.mp4 para Buffer), 43,2 s (scripts tools/*_cap13b.py). Gancho en el fotograma 0: "VIAJA SIN SABER LA VERDAD"; en el s 1,3 "¿QUÉ ESCONDEN SUS PAPÁS?"; invitación "Al final: comenta A o B" hacia el s 21 (regla 5b). Cierre corto.
+Aeropuerto, domingo de madrugada. Jorge le da a Matías los guayos que remendó anoche: "Lléveselos, mijo." / "Pero son suyos, papá." / "Eran. Ahora son de quien los juega." Luz Marina le acomoda la camiseta: "Venga, que va torcido." / "Cuando vuelva, se lo cuento todo. Se lo prometo." / "¿Todo, mamá?" (sin respuesta). Videollamada con la abuela: "¿Ya se subió, mijo?" / "Juegue con alegría. Aquí le guardo la silla." En el avión, de noche, Matías encuentra un papel doblado dentro de un guayo; se lo dice a Don Hernán (que calla) y lee en voz alta: "Jorge, si Matías se entera de lo que hicimos, no nos lo perdona."
+Una sola decisión: ¿LEE EL PAPEL AHORA? A) lo lee ya, aunque duela  B) lo guarda y juega: lo lee al volver.
+Hilos abiertos tras el cap 13 B:
+- Papel dentro del guayo (NUEVO): "lo que hicimos" (los dos padres). Abierto; decisión del cap 13.
+- Secreto de los padres: avanzado ("se lo cuento todo" al volver). Abierto.
+- Guayos del papá: remendados y entregados; objeto simbólico en uso.
+- Don Hernán sabe algo (calla ante el papel). Abierto.
+- Abuela: reaparece por videollamada ("Aquí le guardo la silla"); sigue sola en Medellín con el barrio. Abierto.
+- Deuda con el club, Carolina, Mauro y la prueba, Santi: sin avanzar. Abiertos.
+- Rama descartada del cap 12 (verdad ya): la tentación sigue viva en el papel. Si gana A: lee el papel en el avión y llega herido; si gana B: juega con el papel sin leer.
+- Cap 14, bosquejo: A) lee el papel: la letra es de la mamá y la frase sigue en la otra cara; llama a Luz Marina de madrugada. B) llega a la concentración de Mauro y juega la prueba con el papel en el bolso; Mauro nota que algo le pasa. Hilo pendiente de la rama que pierde: el papel completo y la promesa de "contarlo todo al volver".
+Notas: los posts del cap 13 A y de la promo 13-dic (que anunciaba "¿LAS CARTAS O EL AVIÓN?") se reemplazaron en Buffer. Entorno: igual que la nota de la promo 13-dic (sherpa-onnx 1.12.40, tinysoundfont --no-deps, TimGM6mb).
