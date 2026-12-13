@@ -270,3 +270,5 @@ Hilos abiertos tras el cap 13 B:
 - Rama descartada del cap 12 (verdad ya): la tentación sigue viva en el papel. Si gana A: lee el papel en el avión y llega herido; si gana B: juega con el papel sin leer.
 - Cap 14, bosquejo: A) lee el papel: la letra es de la mamá y la frase sigue en la otra cara; llama a Luz Marina de madrugada. B) llega a la concentración de Mauro y juega la prueba con el papel en el bolso; Mauro nota que algo le pasa. Hilo pendiente de la rama que pierde: el papel completo y la promesa de "contarlo todo al volver".
 Notas: los posts del cap 13 A y de la promo 13-dic (que anunciaba "¿LAS CARTAS O EL AVIÓN?") se reemplazaron en Buffer. Entorno: igual que la nota de la promo 13-dic (sherpa-onnx 1.12.40, tinysoundfont --no-deps, TimGM6mb).
+
+Programado dom 13-dic en Buffer (IG 12:15, YT 12:25, TikTok 12:35, hora de Bogotá, thumbnailOffset 2000 ms en IG y TikTok): se editaron los 3 posts del cap 13 A con el video y texto de la versión B. Los 3 posts de la promo 13-dic (11:00, "¿LAS CARTAS O EL AVIÓN?") quedaron como BORRADORES porque anunciaban la versión A; hay que rehacer la promo para la B si se quiere.
