@@ -289,3 +289,4 @@ Hilos abiertos tras el cap 14:
 - Deuda con el club, Carolina, Mauro y la prueba (mañana), Santi: sin avanzar. Abiertos.
 - Si gana A: la verdad completa por teléfono antes de la prueba; si gana B: espera al aterrizaje y juega con la duda; la rama que pierde deja pendiente el cuándo y el cómo de la verdad.
 Nota técnica: soundfont TimGM6mb (music_sf.py apunta a /usr/share/sounds/sf2/TimGM6mb.sf2 en este entorno).
+Programado lun 14-dic en Buffer (IG 12:15, YT 12:25, TikTok 12:35, hora de Bogotá, thumbnailOffset 2000 ms en IG y TikTok). Quedan borradores viejos (promo 13-dic y cap 11 descartado) sin tocar.
