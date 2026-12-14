@@ -272,3 +272,20 @@ Hilos abiertos tras el cap 13 B:
 Notas: los posts del cap 13 A y de la promo 13-dic (que anunciaba "¿LAS CARTAS O EL AVIÓN?") se reemplazaron en Buffer. Entorno: igual que la nota de la promo 13-dic (sherpa-onnx 1.12.40, tinysoundfont --no-deps, TimGM6mb).
 
 Programado dom 13-dic en Buffer (IG 12:15, YT 12:25, TikTok 12:35, hora de Bogotá, thumbnailOffset 2000 ms en IG y TikTok): se editaron los 3 posts del cap 13 A con el video y texto de la versión B. Los 3 posts de la promo 13-dic (11:00, "¿LAS CARTAS O EL AVIÓN?") quedaron como BORRADORES porque anunciaban la versión A; hay que rehacer la promo para la B si se quiere.
+
+
+## Cap 14 (ganó A del cap 13 B: Matías lee el papel en el avión) — 14 dic 2026
+Archivo: cap14/cap14_anim.mp4 (copia cap14/cap14_v1.mp4 para Buffer), 42,6 s (scripts tools/*_cap14.py). Gancho en el fotograma 0: "LEYÓ EL PAPEL EN EL AVIÓN"; en el s 1,3 "¿QUÉ HICIERON SUS PAPÁS?"; "Ayer tú decidiste: ganó la A" en la voz inicial; invitación "Al final: comenta A o B" hacia el s 20. Cierre corto.
+Votación del cap 13 B: Nicolás respondió "Ganó la A" (14 dic).
+En el avión Matías reconoce la letra de su mamá; el otro lado del papel: "...y la abuela ya firmó. Que Matías no sepa que fue por la plata." Matías: "¿Firmó qué, Don Hernán?" Don Hernán: "Eso se lo debe contar ella, mijo." Llamada a Luz Marina a las 4:12 a. m.: "¿Mijo? ¿Pasó algo?" / "Leí el papel, mamá." / "Espéreme... no cuelgue." Al fondo Jorge: "¿Con quién habla, Luz Marina?" Don Hernán: "Duerma, mijo. Mañana hay prueba." / "No puedo, Don Hernán. Ya no puedo."
+Una sola decisión: ¿LE PIDE QUE LE CUENTE TODO AHORA? A) le exige toda la verdad por teléfono  B) "Cuénteme cuando aterrice".
+Hilos abiertos tras el cap 14:
+- Papel del guayo: AVANZADO, la letra es de la mamá; "la abuela ya firmó... por la plata". Abierto (qué firmó la abuela y por qué).
+- Secreto de los padres: Luz Marina y Jorge siguen juntos en la llamada; "no cuelgue". Abierto.
+- Abuela: implicada en lo que firmó. Abierto.
+- Don Hernán sabe y calla. Abierto.
+- Guayos del papá: en las manos de Matías. Abierto.
+- Rama descartada del cap 13 B (guardar el papel): la tentación de no saber ya no existe; Matías llega a Buenos Aires con la verdad a medias. Abierto.
+- Deuda con el club, Carolina, Mauro y la prueba (mañana), Santi: sin avanzar. Abiertos.
+- Si gana A: la verdad completa por teléfono antes de la prueba; si gana B: espera al aterrizaje y juega con la duda; la rama que pierde deja pendiente el cuándo y el cómo de la verdad.
+Nota técnica: soundfont TimGM6mb (music_sf.py apunta a /usr/share/sounds/sf2/TimGM6mb.sf2 en este entorno).
