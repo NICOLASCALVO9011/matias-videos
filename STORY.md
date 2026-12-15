@@ -303,3 +303,10 @@ Hilos: casa de la abuela en garantía (NUEVO, vence el lunes); secreto de los pa
 - 2 publicaciones al día: 12:15 (capítulo "grande", voto de 24 h) y ~19:00 (continuación rápida de 20–30 s que resuelve el voto de la mañana y abre una nueva decisión).
 - Medir al día 7: vistas, comentarios/votos y tiempo promedio contra la semana anterior; decidir si seguir.
 - Promos de invitación cada 2 días: siguen.
+
+
+## Cap 16 (continuación corta; ganó A del cap 15: Matías llama a su abuela) — borrador para 15 dic ~19:00
+Archivo: cap16/cap16_anim.mp4, 29,7 s (tools/*_cap16.py). Gancho "LE LLAMÓ A SU ABUELA"; "¿PERDERÁN LA CASA?". Votación del cap 15: ganó A (Nicolás, 14 dic).
+Matías: "Abuela, ya sé lo de la casa." Abuela: "Eso no era para que usted lo cargara." / "Firmé por su papá. Es mi hijo, mijo." / "Entonces la perdemos. Pero usted juegue." Matías: "No, abuela. La casa no se pierde."
+Decisión: ¿CÓMO PAGA LA DEUDA? A) acepta el adelanto de Argentina  B) le pide ayuda al club.
+Hilos: secreto de la casa CERRADO; deuda (vence el lunes) abierta, se resuelve en el cap 17 o 18 como máximo (no alargar). Pendientes sin avanzar: Carolina/club, Mauro/prueba, Santi.
