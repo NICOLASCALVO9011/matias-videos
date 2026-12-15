@@ -2,7 +2,7 @@
 import numpy as np
 import tinysoundfont as tsf
 
-SF2 = "/home/claude/mrbumpy409/generaluser-gs/GeneralUser-GS.sf2"
+SF2 = "/usr/share/sounds/sf2/TimGM6mb.sf2"
 SR = 44100
 # canal -> (banco, programa GM)
 PROG = {"piano": (0, 0), "marimba": (0, 12), "guitar": (0, 24), "steel": (0, 25), "strings": (0, 48),

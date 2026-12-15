@@ -313,3 +313,8 @@ Hilos: secreto de la casa CERRADO; deuda (vence el lunes) abierta, se resuelve e
 
 
 REGLA (14 dic, Nicolás): TODOS los capítulos, aun los cortos, se producen con HyperFrames (escenas limpias del pipeline + tools/hyperframes_capN/gen.py). Nota técnica: los destellos blancos deben ser elementos .clip propios (un fromTo/set sobre un #flash global deja un velo claro hasta el primer destello). Cap 15 re-renderizado con ese arreglo el 14 dic.
+
+
+## Promo 15-dic (ángulo b: ganó la A del cap 14 y Matías decidió)
+Archivo: promo/promo_2026-12-15.mp4 (12,5 s) + promo/promo_2026-12-15.png. Gancho amarillo "GANÓ LA A: EXIGÍ LA VERDAD", botones SÍGUEME y COMENTA A o B. Programado mar 15-dic 11:00 Bogotá en IG (reel), YouTube (short) y TikTok. Próximo ángulo sugerido: (c) compartir con un amigo que ame el fútbol.
+Nota técnica: music_sf.py ahora apunta a TimGM6mb.sf2 en el repo. Modelo Kokoro: tar de sherpa-onnx tts-models a /home/claude/tts_models.
