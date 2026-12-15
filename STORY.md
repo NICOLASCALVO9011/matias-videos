@@ -290,3 +290,16 @@ Hilos abiertos tras el cap 14:
 - Si gana A: la verdad completa por teléfono antes de la prueba; si gana B: espera al aterrizaje y juega con la duda; la rama que pierde deja pendiente el cuándo y el cómo de la verdad.
 Nota técnica: soundfont TimGM6mb (music_sf.py apunta a /usr/share/sounds/sf2/TimGM6mb.sf2 en este entorno).
 Programado lun 14-dic en Buffer (IG 12:15, YT 12:25, TikTok 12:35, hora de Bogotá, thumbnailOffset 2000 ms en IG y TikTok). Quedan borradores viejos (promo 13-dic y cap 11 descartado) sin tocar.
+
+
+## Cap 15 (ganó A del cap 14: Matías exige la verdad por teléfono) — 14 dic 2026 (BORRADOR, no programado)
+Archivo: cap15/cap15_hf.mp4, 47,5 s, hecho con HyperFrames (tools/hyperframes_cap15/gen.py sobre escenas limpias del pipeline normal: tools/*_cap15.py). Gancho: "EXIGIÓ LA VERDAD A SU MAMÁ"; en el s 1,3 "¿QUÉ FIRMÓ LA ABUELA?".
+Matías llama a Luz Marina. Ella: la abuela firmó la casa como garantía de una deuda de la familia (el taller de Jorge). La deuda vence el lunes. Jorge, en la llamada: "Perdóneme, mijo. Me dio vergüenza." Don Hernán sabía y le juró silencio a la abuela; Matías: "Yo no le juré nada."
+Decisión: ¿LLAMA A SU ABUELA AHORA? A) la llama ya  B) antes, la prueba.
+Hilos: casa de la abuela en garantía (NUEVO, vence el lunes); secreto de los padres CERRADO en lo esencial; Don Hernán calló: tensión con Matías; deuda con el club, Carolina, Mauro/prueba, Santi: sin avanzar.
+
+## NUEVA ESTRATEGIA (14 dic 2026, decidida con Nicolás): ritmo rápido y 2 capítulos al día, experimento de 7 días
+- Historia más rápida: cada capítulo cierra un hilo y abre uno nuevo, un giro grande por capítulo; no estirar un mismo secreto más de 2 capítulos.
+- 2 publicaciones al día: 12:15 (capítulo "grande", voto de 24 h) y ~19:00 (continuación rápida de 20–30 s que resuelve el voto de la mañana y abre una nueva decisión).
+- Medir al día 7: vistas, comentarios/votos y tiempo promedio contra la semana anterior; decidir si seguir.
+- Promos de invitación cada 2 días: siguen.
