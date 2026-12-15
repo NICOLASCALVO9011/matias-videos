@@ -306,7 +306,10 @@ Hilos: casa de la abuela en garantía (NUEVO, vence el lunes); secreto de los pa
 
 
 ## Cap 16 (continuación corta; ganó A del cap 15: Matías llama a su abuela) — borrador para 15 dic ~19:00
-Archivo: cap16/cap16_anim.mp4, 29,7 s (tools/*_cap16.py). Gancho "LE LLAMÓ A SU ABUELA"; "¿PERDERÁN LA CASA?". Votación del cap 15: ganó A (Nicolás, 14 dic).
+Archivo: cap16/cap16_hf.mp4 (HyperFrames, versión a usar; cap16_anim.mp4 = versión del pipeline normal, descartada), 29,6 s (tools/*_cap16.py + tools/hyperframes_cap16/gen.py). Gancho "LE LLAMÓ A SU ABUELA"; "¿PERDERÁN LA CASA?". Votación del cap 15: ganó A (Nicolás, 14 dic).
 Matías: "Abuela, ya sé lo de la casa." Abuela: "Eso no era para que usted lo cargara." / "Firmé por su papá. Es mi hijo, mijo." / "Entonces la perdemos. Pero usted juegue." Matías: "No, abuela. La casa no se pierde."
 Decisión: ¿CÓMO PAGA LA DEUDA? A) acepta el adelanto de Argentina  B) le pide ayuda al club.
 Hilos: secreto de la casa CERRADO; deuda (vence el lunes) abierta, se resuelve en el cap 17 o 18 como máximo (no alargar). Pendientes sin avanzar: Carolina/club, Mauro/prueba, Santi.
+
+
+REGLA (14 dic, Nicolás): TODOS los capítulos, aun los cortos, se producen con HyperFrames (escenas limpias del pipeline + tools/hyperframes_capN/gen.py). Nota técnica: los destellos blancos deben ser elementos .clip propios (un fromTo/set sobre un #flash global deja un velo claro hasta el primer destello). Cap 15 re-renderizado con ese arreglo el 14 dic.

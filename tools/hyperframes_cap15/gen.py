@@ -125,6 +125,25 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0b1d12
 .card.a{background:#1f6fb8;}.card.b{background:#7a3a2e;}
 .cta{background:#fff;color:#141414;font-weight:900;font-size:27px;padding:12px 26px;border-radius:30px;box-shadow:0 9px 0 rgba(0,0,0,.35),0 18px 30px rgba(0,0,0,.3);}
 '''
+import re # IRFIX
+js=[re.sub(r'(tl\.fromTo\("#(?:flash|vwrap)",\{[^}]*\},\{)',r'\1immediateRender:false,',x) for x in js]
+def _fl(x):  # FLASHFIX
+    m=re.match(r'tl\.fromTo\("#flash",\{opacity:([\d.]+)\},\{immediateRender:false,(opacity:0,duration:[\d.]+(?:,ease:"[^"]+")?)\},([\d.]+)\);',x)
+    return f'tl.set("#flash",{{opacity:{m.group(1)}}},{m.group(3)});tl.to("#flash",{{{m.group(2)}}},{m.group(3)});' if m else x
+js=[_fl(x) for x in js]  # FLASHCLIPS
+_fls=[]
+_nj=[]
+for x in js:
+    ms=re.findall(r'tl\.set\("#flash",\{opacity:([\d.]+)\},([\d.]+)\);tl\.to\("#flash",\{opacity:0,duration:([\d.]+)(?:,ease:"[^"]+")?\},[\d.]+\);',x)
+    if ms:
+        _fls+=ms
+    else:
+        _nj.append(x)
+js=_nj
+for _i,(_o,_t,_d) in enumerate(_fls):
+    html.append(f'<div id="fl{_i}" class="clip" data-start="{_t}" data-duration="{float(_d)+0.05:.2f}" data-track-index="5" style="position:absolute;inset:0;background:#fff;opacity:{_o}"></div>')
+    js.append(f'tl.to("#fl{_i}",{{opacity:0,duration:{_d},ease:"power2.out"}},{_t});')
+js.append('tl.set("#vwrap",{x:0,y:0},0);')
 doc='''<!doctype html><html lang="es"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
 <style>'''+CSS+'''</style></head><body>
