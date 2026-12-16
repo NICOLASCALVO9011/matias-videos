@@ -318,3 +318,21 @@ REGLA (14 dic, Nicolás): TODOS los capítulos, aun los cortos, se producen con 
 ## Promo 15-dic (ángulo b: ganó la A del cap 14 y Matías decidió)
 Archivo: promo/promo_2026-12-15.mp4 (12,5 s) + promo/promo_2026-12-15.png. Gancho amarillo "GANÓ LA A: EXIGÍ LA VERDAD", botones SÍGUEME y COMENTA A o B. Programado mar 15-dic 11:00 Bogotá en IG (reel), YouTube (short) y TikTok. Próximo ángulo sugerido: (c) compartir con un amigo que ame el fútbol.
 Nota técnica: music_sf.py ahora apunta a TimGM6mb.sf2 en el repo. Modelo Kokoro: tar de sherpa-onnx tts-models a /home/claude/tts_models.
+
+
+## Cap 16, VERSIÓN REAL (ganó B del cap 15: antes, la prueba) — 16 dic 2026
+Corrección de canon: en Buffer solo se publicó el cap 15 (15 dic 12:15; el post de YouTube falló por "límite diario de publicaciones"). El cap 16 "llama a su abuela" (cap16/) NUNCA se publicó: se basó en una votación A no confirmada y queda DESCARTADO (su hilo "Matías habló con la abuela" NO es canon). Nicolás respondió "Gano la B" el 16 dic a las 9:3x a la notificación de las 7:35 → ganó la B del cap 15: "antes, la prueba".
+Archivo: cap16b/cap16b_hf.mp4 (copia cap16b/cap16b_v1.mp4 para Buffer), 43,5 s, HyperFrames (tools/*_cap16b.py + tools/hyperframes_cap16b/gen.py). Gancho en el fotograma 0: "JUEGA SU PRUEBA CON LA CASA EN JUEGO"; en el s 1,3 "¿LE ALCANZARÁ?"; invitación "Al final: comenta A o B" hacia el s 18. Voz inicial: "Ayer tú decidiste: ganó la B. Primero, la prueba."
+Mauro: "Diez minutos, pibe. Mostrame qué tenés." Matías: "Con los guayos de mi papá, don Mauro." Don Hernán, atándole los guayos (gesto seco): "Amárrese bien, mijo. Cordón flojo, tropiezo seguro." / Matías: "Don Hernán... usted sabía lo de la casa." / "Sí, mijo. Y le debo una explicación. Pero después del partido." Gol de derecha ("Dos regates, un disparo... ¡gol!"); Mauro: "¡Qué pegada, pibe! Esa derecha vale oro." Matías mira el celular: "Tres llamadas de mi abuela... y no le contesté." Mauro: "Don Hernán me contó lo de la casa. Firmá hoy y el club paga la deuda. Tres años acá."
+Una sola decisión: ¿FIRMA EL ADELANTO? A) firma: la casa se salva, tres años lejos de su abuela  B) no firma: llama a su abuela y busca otra salida.
+Hilos abiertos tras el cap 16:
+- Casa de la abuela en garantía (deuda de Jorge): AVANZADO, hay una oferta concreta de pago (adelanto del club argentino, 3 años). Vence el lunes. Abierto; debe resolverse en el cap 17 o 18.
+- Matías aún no habló con la abuela sobre la casa: AVANZADO, 3 llamadas perdidas ("x3") y ella lo espera. Abierto (la rama B de hoy abre la llamada).
+- Don Hernán calló y debe una explicación "después del partido". Abierto.
+- Mauro sabe de la deuda (se lo contó Don Hernán). Nuevo.
+- Guayos del papá: usados en la prueba (objeto simbólico). Abierto.
+- Padres: Jorge y Luz Marina, sin aparecer. Abierto.
+- Deuda de gratitud con el club (Carolina), Santi: sin avanzar. Abiertos.
+- Cap 17, bosquejo: A) firma el adelanto: la deuda queda pagada y la casa se salva, pero Matías debe quedarse 3 años en Buenos Aires; la abuela recibe la noticia por teléfono. B) no firma y llama a su abuela: ella le pide que firme y él se niega; Don Hernán y Carolina buscan otra salida antes del lunes. Hilo pendiente de la rama que pierde: A deja la voz de la abuela sin escuchar hasta después de firmar; B deja la deuda sin pagar y la oferta de Mauro con plazo.
+Notas técnicas: entorno nuevo; sherpa-onnx 1.12.40, pyworld, tinysoundfont --no-deps; modelo Kokoro a /home/claude/tts_models. HyperFrames: el CDN de gsap funciona; render ~3,5 min con -w 2. Buffer: el shell no alcanza uploads.buffer.com (403); se sube el archivo al repo y se usa upload_asset con la URL raw.githubusercontent.com. En person() de art_cap16 hay que instalar la captura de cabezas (anim.install(..., A.A16)).
+Programado mié 16-dic en Buffer (IG 12:15, YT 12:25, TikTok 12:35, hora de Bogotá; thumbnailOffset 2000 ms en IG y TikTok). El post de YouTube del cap 15 quedó en error (límite diario): si se quiere, reprogramarlo manualmente.
