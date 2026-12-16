@@ -336,3 +336,6 @@ Hilos abiertos tras el cap 16:
 - Cap 17, bosquejo: A) firma el adelanto: la deuda queda pagada y la casa se salva, pero Matías debe quedarse 3 años en Buenos Aires; la abuela recibe la noticia por teléfono. B) no firma y llama a su abuela: ella le pide que firme y él se niega; Don Hernán y Carolina buscan otra salida antes del lunes. Hilo pendiente de la rama que pierde: A deja la voz de la abuela sin escuchar hasta después de firmar; B deja la deuda sin pagar y la oferta de Mauro con plazo.
 Notas técnicas: entorno nuevo; sherpa-onnx 1.12.40, pyworld, tinysoundfont --no-deps; modelo Kokoro a /home/claude/tts_models. HyperFrames: el CDN de gsap funciona; render ~3,5 min con -w 2. Buffer: el shell no alcanza uploads.buffer.com (403); se sube el archivo al repo y se usa upload_asset con la URL raw.githubusercontent.com. En person() de art_cap16 hay que instalar la captura de cabezas (anim.install(..., A.A16)).
 Programado mié 16-dic en Buffer (IG 12:15, YT 12:25, TikTok 12:35, hora de Bogotá; thumbnailOffset 2000 ms en IG y TikTok). El post de YouTube del cap 15 quedó en error (límite diario): si se quiere, reprogramarlo manualmente.
+
+
+REGLA (16 dic, Nicolás): todos los capítulos salen a la MISMA hora en todos los canales (Instagram, YouTube y TikTok a las 12:15 hora de Bogotá). Reemplaza el escalonado 12:15 / 12:25 / 12:35. Cap 16 reprogramado así.
