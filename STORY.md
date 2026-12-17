@@ -339,3 +339,7 @@ Programado mié 16-dic en Buffer (IG 12:15, YT 12:25, TikTok 12:35, hora de Bogo
 
 
 REGLA (16 dic, Nicolás): todos los capítulos salen a la MISMA hora en todos los canales (Instagram, YouTube y TikTok a las 12:15 hora de Bogotá). Reemplaza el escalonado 12:15 / 12:25 / 12:35. Cap 16 reprogramado así.
+
+
+## Promo 17-dic (ángulo c: compartir la serie con un amigo que ame el fútbol)
+Archivo: promo/promo_2026-12-17.mp4 (12,9 s) + promo/promo_2026-12-17.png. Gancho amarillo "MÁNDASELO A UN FUTBOLERO", botones SÍGUEME y COMENTA A o B. Voz: "Oye, ¿tienes un amigo que viva para el fútbol? / Mándale mi historia y decidan juntos qué hago con la casa de mi abuela. / Sígueme y comenta A o B, que tu voto cuenta." Programado jue 17-dic 11:00 Bogotá en IG (reel), YouTube (short) y TikTok. Próximo ángulo sugerido: (d) seguir la cuenta para no perderse el capítulo de mañana.
