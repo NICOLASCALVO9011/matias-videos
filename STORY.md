@@ -343,3 +343,19 @@ REGLA (16 dic, Nicolás): todos los capítulos salen a la MISMA hora en todos lo
 
 ## Promo 17-dic (ángulo c: compartir la serie con un amigo que ame el fútbol)
 Archivo: promo/promo_2026-12-17.mp4 (12,9 s) + promo/promo_2026-12-17.png. Gancho amarillo "MÁNDASELO A UN FUTBOLERO", botones SÍGUEME y COMENTA A o B. Voz: "Oye, ¿tienes un amigo que viva para el fútbol? / Mándale mi historia y decidan juntos qué hago con la casa de mi abuela. / Sígueme y comenta A o B, que tu voto cuenta." Programado jue 17-dic 11:00 Bogotá en IG (reel), YouTube (short) y TikTok. Próximo ángulo sugerido: (d) seguir la cuenta para no perderse el capítulo de mañana.
+
+
+## Cap 17 (ganó A del cap 16: firma el adelanto) — 17 dic 2026
+Votación: Nicolás respondió "Ganó la A" el 17 dic (notificación de las 7:35). Archivo: cap17/cap17_hf.mp4 (copia cap17/cap17_v1.mp4 para Buffer), 44,8 s, HyperFrames (tools/*_cap17.py + tools/hyperframes_cap17/gen.py). Gancho en el fotograma 0: "FIRMÓ EL ADELANTO PARA SALVAR LA CASA"; en el s 1,3 "¿VALIÓ LA PENA?"; invitación "Al final: comenta A o B" hacia el s 18.
+Mauro: "Firmá acá, pibe. Tres años, y la deuda queda paga." Matías: "Firmo por la casa de mi abuela." Llamada a la abuela Eulalia: "Abuela, ya firmé. La casa se salva." / "Yo no le pedí eso, mijo. Yo le pedí que jugara con alegría." / "Usted firmó por mi papá. Yo firmé por usted." Don Hernán se explica: "Le prometí a su abuela que callaba, mijo. Perdóneme." / "Está perdonado, Don Hernán." / "Y no se me ponga sentimental. Cordón flojo, tropiezo seguro." Mauro: la deuda ya está paga; la academia arranca mañana a las 6.
+Decisión: ¿SE QUEDA O VUELVE A ABRAZARLA? A) se queda: arranca la academia a las 6  B) vuela a Medellín a abrazarla (arriesga el contrato).
+Hilos tras el cap 17:
+- Deuda/casa de la abuela: CERRADO en pantalla ("DEUDA PAGADA · LA CASA SE SALVA"). Costo: 3 años en Argentina.
+- Voz de la abuela sin escuchar: CERRADO (habló con ella tras firmar; ella no pidió el sacrificio).
+- Don Hernán calló: CERRADO (explicación y perdón explícitos).
+- Matías aún no la abraza: NUEVO (la rama que pierda deja pendiente el abrazo si gana A, o el contrato/confianza de Mauro si gana B).
+- Guayos del papá y notica "Juegue con alegría": reaparece la frase de la abuela. Abiertos.
+- Padres (Jorge y Luz Marina), Carolina/club, Santi: sin avanzar. Abiertos.
+- Cap 18, bosquejo: A) se queda: primer día de academia a las 6, juega con rabia y sin alegría; llamada con la abuela a oscuras; Santi aparece. B) viaja a Medellín: abraza a la abuela, Jorge y Luz Marina llegan; Mauro le da 72 h o pierde el cupo.
+Notas técnicas: entorno nuevo cada sesión: pip install sherpa-onnx==1.12.40 pyworld y tinysoundfont --no-deps; modelo Kokoro (GitHub releases tts-models) a /home/claude/tts_models; ln -s tools /home/claude/matias_tools; mkdir /home/claude/matias_video17/{tmp,frames,plates}; hyperframes: npx -y hyperframes init hf17 --example blank --resolution portrait --non-interactive --skip-skills --skip-transcribe, assets/cap17.mp4 (concat de escenas) y assets/audio.m4a, gen.py, render -w 2 (~2,5 min).
+Programado jue 17-dic en Buffer a las 12:15 hora de Bogotá en los tres canales (IG reel, YouTube short, TikTok; thumbnailOffset 2000 ms en IG y TikTok). Aviso: el post de YouTube de la promo de hoy falló por "límite diario"; si el del cap 17 falla igual, reprogramar manualmente.
