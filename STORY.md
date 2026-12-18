@@ -359,3 +359,17 @@ Hilos tras el cap 17:
 - Cap 18, bosquejo: A) se queda: primer día de academia a las 6, juega con rabia y sin alegría; llamada con la abuela a oscuras; Santi aparece. B) viaja a Medellín: abraza a la abuela, Jorge y Luz Marina llegan; Mauro le da 72 h o pierde el cupo.
 Notas técnicas: entorno nuevo cada sesión: pip install sherpa-onnx==1.12.40 pyworld y tinysoundfont --no-deps; modelo Kokoro (GitHub releases tts-models) a /home/claude/tts_models; ln -s tools /home/claude/matias_tools; mkdir /home/claude/matias_video17/{tmp,frames,plates}; hyperframes: npx -y hyperframes init hf17 --example blank --resolution portrait --non-interactive --skip-skills --skip-transcribe, assets/cap17.mp4 (concat de escenas) y assets/audio.m4a, gen.py, render -w 2 (~2,5 min).
 Programado jue 17-dic en Buffer a las 12:15 hora de Bogotá en los tres canales (IG reel, YouTube short, TikTok; thumbnailOffset 2000 ms en IG y TikTok). Aviso: el post de YouTube de la promo de hoy falló por "límite diario"; si el del cap 17 falla igual, reprogramar manualmente.
+
+
+## Cap 18 (ganó A del cap 17: se queda en la academia) — 18 dic 2026
+Votación: Nicolás respondió "Ganó la A" el 18 dic (notificación de las 7:35; llegó pasadas las 10:30, producido igual para las 12:15). Archivo: cap18/cap18_hf.mp4 (copia cap18/cap18_v1.mp4 para Buffer), 41,7 s, HyperFrames (tools/*_cap18.py + tools/hyperframes_cap18/gen.py). Gancho en el fotograma 0: "SE QUEDÓ. PRIMER DÍA EN LA ACADEMIA"; en el s 1,3 "¿Y LA ALEGRÍA?"; invitación "Al final: comenta A o B" hacia el s 18.
+Mauro: "Seis en punto, pibe. Acá no hay mañana." / "Aquí estoy, don Mauro." Entrenando: "Otra vez, pibe. Jugás con rabia." / "Es que le debo la casa a mi abuela." / "Eso no se paga a patadas. Jugá con alegría." (eco de la notica). Noche, llamada a la abuela: "¿Cómo le fue, mijo?" / "Bien, abuela. Muy bien." / "Se le oye apagada la voz, mijo. La silla sigue guardada." Santi aparece en la puerta del cuarto: "Qué casualidad, Matías. Soy tu compañero de cuarto." / "No vine a ser tu amigo. Me debes un pase."
+Decisión: ¿LE PIDE PERDÓN A SANTI? A) le pide perdón y le da el pase  B) lo reta, a ver quién juega más.
+Hilos tras el cap 18:
+- Matías aún no abraza a la abuela (rama perdida del cap 17): AVANZADO ("la silla sigue guardada"; él le miente que está bien). Abierto.
+- Alegría perdida / notica "Juegue con alegría": AVANZADO (Mauro repite la frase). Abierto.
+- Santi Ferro: NUEVO en Argentina, compañero de cuarto, dolido por el pase del cap 2. Abierto (decisión del cap 18).
+- Carolina/Real Andino: sin avanzar (posible por qué Santi está ahí). Abierto.
+- Padres (Jorge y Luz Marina), guayos del papá: sin avanzar. Abiertos.
+- Cap 19, bosquejo: A) pide perdón y le da el pase: Santi duda; primer partidillo juntos; la abuela oye risas por teléfono. B) lo reta: partidillo a muerte, Matías gana pero Mauro los castiga a los dos; Santi revela por qué vino. Hilo pendiente de la rama que pierde: A deja el orgullo/rabia sin resolver; B deja la deuda del pase y la amistad sin cerrar.
+Programado vie 18-dic en Buffer a las 12:15 hora de Bogotá en los tres canales.
