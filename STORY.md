@@ -373,3 +373,7 @@ Hilos tras el cap 18:
 - Padres (Jorge y Luz Marina), guayos del papá: sin avanzar. Abiertos.
 - Cap 19, bosquejo: A) pide perdón y le da el pase: Santi duda; primer partidillo juntos; la abuela oye risas por teléfono. B) lo reta: partidillo a muerte, Matías gana pero Mauro los castiga a los dos; Santi revela por qué vino. Hilo pendiente de la rama que pierde: A deja el orgullo/rabia sin resolver; B deja la deuda del pase y la amistad sin cerrar.
 Programado vie 18-dic en Buffer a las 12:15 hora de Bogotá en los tres canales.
+
+
+## Promo 19-dic (ángulo d: seguir la cuenta para no perderse el capítulo de mañana)
+Archivo: promo/promo_2026-12-19.mp4 (13,5 s) + promo/promo_2026-12-19.png. Gancho amarillo "NO TE PIERDAS EL CAPÍTULO DE MAÑANA", botones SÍGUEME y COMENTA A o B. Voz: "¡Santi me espera en el cuarto y no sé qué hacer! / Sígueme para no perderte el capítulo de mañana. / Y comenta A o B: ¿le pido perdón o lo reto?" Programado sáb 19-dic 11:00 Bogotá en IG, YouTube y TikTok. Próximo ángulo sugerido: (e) agradecer los comentarios y pedir más. Nota: TAIL de tts_promo.py a 4,8 s para llegar a 13,5 s.
