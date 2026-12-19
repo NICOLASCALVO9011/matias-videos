@@ -377,3 +377,18 @@ Programado vie 18-dic en Buffer a las 12:15 hora de Bogotá en los tres canales.
 
 ## Promo 19-dic (ángulo d: seguir la cuenta para no perderse el capítulo de mañana)
 Archivo: promo/promo_2026-12-19.mp4 (13,5 s) + promo/promo_2026-12-19.png. Gancho amarillo "NO TE PIERDAS EL CAPÍTULO DE MAÑANA", botones SÍGUEME y COMENTA A o B. Voz: "¡Santi me espera en el cuarto y no sé qué hacer! / Sígueme para no perderte el capítulo de mañana. / Y comenta A o B: ¿le pido perdón o lo reto?" Programado sáb 19-dic 11:00 Bogotá en IG, YouTube y TikTok. Próximo ángulo sugerido: (e) agradecer los comentarios y pedir más. Nota: TAIL de tts_promo.py a 4,8 s para llegar a 13,5 s.
+
+
+## Cap 19 (ganó B del cap 18: Matías reta a Santi) — 19 dic 2026
+Votación: Nicolás respondió "Ganó la B" el 19 dic (notificación de las 7:35). Archivo: cap19/cap19_hf.mp4 (copia cap19/cap19_v1.mp4 para Buffer), 46,3 s, HyperFrames (tools/*_cap19.py + tools/hyperframes_cap19/gen.py). Gancho en el fotograma 0: "LO RETÓ A TRES GOLES / EL QUE PIERDA, A LA BANCA"; en el s 1,3 "¿QUIÉN GANA?"; invitación "Al final: comenta A o B" hacia el s 22.
+Matías: "No te voy a pedir perdón. Te lo gano en la cancha." Santi: "A tres goles, pibe. El que pierde se queda en la banca." Partidillo bajo el atardecer: Santi: "Dos a uno, Matías. ¿Tanta rabia y no te alcanza?" / Matías: "Tres a dos. Este va por la casa de mi abuela." / Santi: "Siempre solo. Igualito que en Bogotá." Mauro (voz fuera de cuadro): "Pito. Los dos, cinco vueltas bajo la lluvia. El titular lo decido el viernes." Bajo la lluvia Santi: "Mi papá vendió el carro para pagarme el pasaje. Si me quedo en la banca, no tiene con qué ir a trabajar." / Matías: "Yo no sabía, Santi." / "Nadie pregunta." Noche: la notica de la abuela, "Juegue con alegría, mijo."
+Decisión: ¿LE CEDE EL PUESTO A SANTI? A) se lo cede: él a la banca  B) lo juega: se gana en la cancha.
+Hilos tras el cap 19:
+- Santi: CERRADO por qué vino (su papá vendió el carro por el pasaje; espejo de la deuda de Matías). NUEVO: puesto de titular del torneo, lo decide Mauro el viernes. Abierto.
+- Pase del cap 2 / amistad con Santi: AVANZADO (Matías ganó el reto pero no se disculpó). Abierto.
+- Alegría perdida / notica "Juegue con alegría": AVANZADO (Matías juega "por la casa", otra vez solo). Abierto.
+- Abuela: sin avanzar ("la silla guardada"); Matías sigue sin abrazarla. Abierto.
+- Carolina/Real Andino, padres (Jorge y Luz Marina), guayos del papá: sin avanzar. Abiertos.
+- Cap 20, bosquejo: A) le cede el puesto: Santi titular, Matías a la banca; la abuela lo oye callado por teléfono y le pregunta qué pasó. B) lo juega: la prueba del viernes; Santi no le habla y Mauro los pone a jugar juntos. Hilo pendiente de la rama que pierde: A deja la deuda con la abuela y el contrato sin honrar con alegría; B deja la deuda moral con Santi sin pagar.
+Programado sáb 19-dic en Buffer a las 12:15 hora de Bogotá en los tres canales (IG reel, YouTube short, TikTok; thumbnailOffset 2000 ms en IG y TikTok).
+Nota técnica: entorno nuevo; sherpa-onnx 1.12.40, pyworld, tinysoundfont --no-deps; Kokoro en /home/claude/tts_models; ln -s tools /home/claude/matias_tools; hyperframes@0.10.52 render -w 2 (~3 min). Los scripts art/anim del cap 19 reutilizan art_cap18 con santi_bust y lluvia propios.
