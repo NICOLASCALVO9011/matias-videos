@@ -392,3 +392,18 @@ Hilos tras el cap 19:
 - Cap 20, bosquejo: A) le cede el puesto: Santi titular, Matías a la banca; la abuela lo oye callado por teléfono y le pregunta qué pasó. B) lo juega: la prueba del viernes; Santi no le habla y Mauro los pone a jugar juntos. Hilo pendiente de la rama que pierde: A deja la deuda con la abuela y el contrato sin honrar con alegría; B deja la deuda moral con Santi sin pagar.
 Programado sáb 19-dic en Buffer a las 12:15 hora de Bogotá en los tres canales (IG reel, YouTube short, TikTok; thumbnailOffset 2000 ms en IG y TikTok).
 Nota técnica: entorno nuevo; sherpa-onnx 1.12.40, pyworld, tinysoundfont --no-deps; Kokoro en /home/claude/tts_models; ln -s tools /home/claude/matias_tools; hyperframes@0.10.52 render -w 2 (~3 min). Los scripts art/anim del cap 19 reutilizan art_cap18 con santi_bust y lluvia propios.
+
+
+## Cap 20 (ganó B del cap 19: lo juega; Nicolás pidió que ambos entren y Matías le pase a Santi) — 20 dic 2026
+Votación: Nicolás respondió "Ganó la B" el 20 dic (notificación de las 7:35) y pidió que ambos entren al partido, que Matías le haga el pase a Santi y vuelvan a ser buenos amigos. Archivo: cap20/cap20_hf.mp4 (copia cap20/cap20_v1.mp4 para Buffer), 51,6 s, HyperFrames (tools/*_cap20.py + tools/hyperframes_cap20/gen.py). Gancho en el fotograma 0: "LOS DOS SON TITULARES / ¿SE PERDONARÁN?"; en el s 1,3 "¿LE PASARÁ EL BALÓN?"; invitación "Al final: comenta A o B".
+Mauro: "Viernes, pibe. Ya decidí: los dos de titulares." / "¿Los dos, don Mauro?" / "Juntos. Si se pelean, se sientan." Partido: Santi: "¡Matías, acá! ¡Estoy solo!" / Matías (arco libre): "¡Santi, tuya!" / gol de Santi. Después: Santi: "¿Por qué me la pasaste? Tenías el arco." / Matías: "Por lo de Bogotá. Perdón, Santi. Debí pasártela." / Santi: "Y yo debí preguntarte por tu abuela. ¿Amigos?" / "Amigos." Mauro: "Eso es un equipo. La final es el martes. Quien falte, pierde el cupo." Noche, llamada: abuela: "Se le oye la alegría, mijo. La silla sigue guardada." / Matías: "Abuela... quiero abrazarla."
+Decisión: ¿SE QUEDA A LA FINAL O VUELA A ABRAZARLA? A) se queda a la final con Santi  B) vuela a abrazarla: pierde el cupo.
+Hilos tras el cap 20:
+- Santi / pase del cap 2 / amistad: CERRADO en pantalla (pase, perdón mutuo, "Amigos").
+- Puesto de titular: CERRADO (Mauro pone a los dos).
+- Alegría perdida / notica: CERRADO parcial (la abuela le oye la alegría).
+- Matías aún no abraza a la abuela: AVANZADO ("la silla sigue guardada", él lo dice en voz alta). Abierto, es la decisión de hoy.
+- Final del martes con cupo en juego: NUEVO.
+- Carolina/Real Andino, padres (Jorge y Luz Marina), guayos del papá: sin avanzar. Abiertos.
+- Cap 21, bosquejo: A) se queda: la final con Santi, la abuela la ve por la tele de Doña Rosa; el abrazo queda pendiente. B) vuela a Medellín: abraza a la abuela, Jorge y Luz Marina aparecen; Santi y Mauro quedan esperando; pierde el cupo. Hilo pendiente de la rama que pierde: A deja el abrazo y la silla guardada; B deja la final, a Santi sin su socio y el cupo.
+Programado dom 20-dic en Buffer a las 12:15 hora de Bogotá en los tres canales (IG reel, YouTube short, TikTok; thumbnailOffset 2000 ms en IG y TikTok).
