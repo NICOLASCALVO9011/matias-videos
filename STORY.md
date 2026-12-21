@@ -407,3 +407,10 @@ Hilos tras el cap 20:
 - Carolina/Real Andino, padres (Jorge y Luz Marina), guayos del papá: sin avanzar. Abiertos.
 - Cap 21, bosquejo: A) se queda: la final con Santi, la abuela la ve por la tele de Doña Rosa; el abrazo queda pendiente. B) vuela a Medellín: abraza a la abuela, Jorge y Luz Marina aparecen; Santi y Mauro quedan esperando; pierde el cupo. Hilo pendiente de la rama que pierde: A deja el abrazo y la silla guardada; B deja la final, a Santi sin su socio y el cupo.
 Programado dom 20-dic en Buffer a las 12:15 hora de Bogotá en los tres canales (IG reel, YouTube short, TikTok; thumbnailOffset 2000 ms en IG y TikTok).
+
+
+## Cap 21 (ganó A del cap 20: se queda a la final con Santi) — 21 dic 2026
+Votación: Nicolás respondió "A: se queda a la final con Santi" el 21 dic (18:20; el cap 21 se retrasó porque no hubo quien respondiera la pregunta de las 7:35 y el piloto automático estaba pausado). Archivo: cap21/cap21_hf.mp4 (copia cap21_v1.mp4), 38,1 s, HyperFrames (tools/*_cap21.py + tools/hyperframes_cap21/gen.py). Gancho: "LA FINAL / ¿CAMPEONES O NADA?"; en el s 1,3 "¿QUIÉN PATEA EL ÚLTIMO?".
+Mauro: "La final, pibes. Hoy se juega todo." / Matías: "Juntos, don Mauro." Uno a uno, último minuto: Santi: "¡Matías, patea vos!" / Matías: "Esta va por mi abuela." / gol, campeones. Mauro: "Campeones, pibe. Tenés diez días libres." / "¿Puedo ir a verla?" / "Andá. Y abrazala fuerte." Llamada: abuela: "Lo vimos en el televisor de Rosa, mijo. Venga cuando pueda." / "Abuela... voy a verla."
+Decisión: ¿LE AVISA O LE DA LA SORPRESA? A) le avisa: ella lo espera  B) sorpresa: llega sin avisar.
+Hilos: final del martes CERRADO (campeones, Matías y Santi juntos); cupo/club argentino: asegurado; abrazo a la abuela: se resuelve en el cap 22 (llega a Medellín). Jorge y Luz Marina, Carolina/Real Andino: sin avanzar; pueden aparecer en el cap 22 como cierre.
