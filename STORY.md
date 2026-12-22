@@ -414,3 +414,16 @@ Votación: Nicolás respondió "A: se queda a la final con Santi" el 21 dic (18:
 Mauro: "La final, pibes. Hoy se juega todo." / Matías: "Juntos, don Mauro." Uno a uno, último minuto: Santi: "¡Matías, patea vos!" / Matías: "Esta va por mi abuela." / gol, campeones. Mauro: "Campeones, pibe. Tenés diez días libres." / "¿Puedo ir a verla?" / "Andá. Y abrazala fuerte." Llamada: abuela: "Lo vimos en el televisor de Rosa, mijo. Venga cuando pueda." / "Abuela... voy a verla."
 Decisión: ¿LE AVISA O LE DA LA SORPRESA? A) le avisa: ella lo espera  B) sorpresa: llega sin avisar.
 Hilos: final del martes CERRADO (campeones, Matías y Santi juntos); cupo/club argentino: asegurado; abrazo a la abuela: se resuelve en el cap 22 (llega a Medellín). Jorge y Luz Marina, Carolina/Real Andino: sin avanzar; pueden aparecer en el cap 22 como cierre.
+
+
+## Cap 22 (ganó B del cap 21: sorpresa, llega sin avisar) — 22 dic 2026
+Votación: sin votos legibles (contar_votos: sin credenciales) y Nicolás no respondió; ELIGIÓ CLAUDE (piloto automático) la B por ser el capítulo más fuerte. Archivo: cap22/cap22_hf.mp4 (copia cap22_v1.mp4), 37,7 s, HyperFrames (tools/*_cap22.py + tools/hyperframes_cap22/gen.py). Gancho: "LLEGÓ SIN AVISAR / ¿QUIÉN ABRE LA PUERTA?"; en el s 1,3 "¿LO ESPERABAN?".
+Matías llega de noche a la casa de la abuela en Medellín: "Abuela, abra. Soy yo." / "¿Mijo...? ¿Es usted de verdad?" Abrazo: "La silla estaba guardada, mijo." / "Ya llegué, abuela." / "Con usted aquí, la casa está completa." Aparecen Jorge y Luz Marina: "Mijo... venimos a pagarle." / "Vendimos el taller. Con eso devolvemos el adelanto al club." / Matías: "¿Y mis tres años?" / Jorge: "Son suyos, mijo. Usted decide."
+Decisión: ¿ACEPTA QUE SUS PAPÁS PAGUEN? A) acepta: queda libre del contrato de 3 años  B) rechaza: "yo firmé, yo cumplo".
+Hilos tras el cap 22:
+- Abrazo a la abuela / silla guardada: CERRADO.
+- Padres (Jorge y Luz Marina): aparecen; venden el taller para devolver el adelanto. Resueltos en lo esencial; falta el perdón/la decisión de Matías.
+- Contrato de 3 años con el club argentino: NUEVO, depende de la decisión.
+- Carolina/Real Andino: sin avanzar (puede cerrar en el cap 23).
+- Cap 23 = CIERRE DE TEMPORADA. A) acepta: queda libre, vuelve a jugar en Medellín/Real Andino con Carolina; Santi y Mauro se despiden. B) rechaza: vuelve a Argentina con la bendición de la familia, que lo ve por la tele; promesa de volver. Hilo pendiente de la rama que pierde: A deja el orgullo de cumplir; B deja a la familia separada otra vez.
+Programado mar 22-dic en Buffer a las 12:15 hora de Bogotá en los tres canales.
