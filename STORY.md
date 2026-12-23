@@ -427,3 +427,17 @@ Hilos tras el cap 22:
 - Carolina/Real Andino: sin avanzar (puede cerrar en el cap 23).
 - Cap 23 = CIERRE DE TEMPORADA. A) acepta: queda libre, vuelve a jugar en Medellín/Real Andino con Carolina; Santi y Mauro se despiden. B) rechaza: vuelve a Argentina con la bendición de la familia, que lo ve por la tele; promesa de volver. Hilo pendiente de la rama que pierde: A deja el orgullo de cumplir; B deja a la familia separada otra vez.
 Programado mar 22-dic en Buffer a las 12:15 hora de Bogotá en los tres canales.
+
+
+## Cap 23 (ganó B del cap 22: rechaza que sus papás paguen, "yo firmé, yo cumplo") — 23 dic 2026
+Votación: Nicolás respondió "Ganó la B" el 23 dic (notificación de las 7:35). Archivo: cap23/cap23_hf.mp4 (copia cap23_v1.mp4), 38,6 s, HyperFrames (tools/*_cap23.py + tools/hyperframes_cap23/gen.py). Gancho: "RECHAZÓ EL DINERO / ¿SE VA IGUAL?"; en el s 1,3 "¿CUMPLIRÁ SU PALABRA?"; invitación a mitad: "Al final: comenta A o B".
+Matías: "No, papá. No, mamá. Yo firmé, yo cumplo." / Jorge: "Mijo... son tres años lejos." / Matías: "Ya me ayudaron. Vinieron." Abuela: "Juegue con alegría, mijo. La silla queda guardada." / Matías: "Voy a volver, abuela. Se lo prometo." Argentina: Mauro: "Volviste, pibe. ¿Y tu familia?" / Matías: "Me ven por la tele. Les prometí un gol." / Mauro: "Carolina llamó: el Real Andino te espera."
+Decisión: ¿CUMPLE 3 AÑOS O PIDE VOLVER ANTES? A) cumple los 3 años  B) pide volver antes (al Real Andino).
+Hilos tras el cap 23:
+- Contrato de 3 años con el club argentino: RESUELTO en lo esencial (Matías lo asume; los papás no pagan). Decisión de hoy: cuánto lo cumple.
+- Padres (Jorge y Luz Marina): perdón implícito ("Ya me ayudaron. Vinieron."); el papel del guayo ("lo que hicimos") sigue SIN contarse: gancho de la próxima temporada.
+- Carolina/Real Andino: AVANZADO (llamó; lo espera). Abierto.
+- Abuela: silla guardada, promesa de volver: ABIERTO.
+- Cap 24, bosquejo: A) cumple: debuta y mete el gol prometido, la familia lo ve por la tele; vuelve a Medellín hasta dentro de años. B) pide volver al año: Mauro y Santi lo sienten traición/despedida; Carolina y el Real Andino; el papel de los guayos sale a la luz. Hilo pendiente de la rama que pierde: A deja el regreso a casa; B deja la palabra dada.
+Producción: ver PIPELINE_HF.md. Nota de entorno: sherpa-onnx debe ser 1.12.x (la 2.0.x salta palabras en español); tinysoundfont se instala con --no-deps; uploads.buffer.com puede estar bloqueado: subir a Buffer por URL pública de GitHub raw.
+Publicado el 23-dic a las ~12:40 hora de Bogotá (la ventana de las 12:15 ya había pasado cuando llegó la respuesta).
