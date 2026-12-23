@@ -427,3 +427,13 @@ Hilos tras el cap 22:
 - Carolina/Real Andino: sin avanzar (puede cerrar en el cap 23).
 - Cap 23 = CIERRE DE TEMPORADA. A) acepta: queda libre, vuelve a jugar en Medellín/Real Andino con Carolina; Santi y Mauro se despiden. B) rechaza: vuelve a Argentina con la bendición de la familia, que lo ve por la tele; promesa de volver. Hilo pendiente de la rama que pierde: A deja el orgullo de cumplir; B deja a la familia separada otra vez.
 Programado mar 22-dic en Buffer a las 12:15 hora de Bogotá en los tres canales.
+
+
+## Cap 23 (CIERRE DE TEMPORADA; ganó A del cap 22: acepta que sus papás paguen) — 23 dic 2026
+Votación: sin votos legibles (contar_votos: sin credenciales) y Nicolás no respondió; ELIGIÓ CLAUDE (piloto automático) la A porque cierra más hilos (contrato, familia, Carolina). Archivo: cap23/cap23_hf.mp4 (copia cap23_v1.mp4), 40,1 s, HyperFrames (tools/*_cap23.py + tools/hyperframes_cap23/gen.py). Gancho: "ACEPTÓ: YA ES LIBRE / ¿Y AHORA QUÉ?"; en el s 1,3 "¿LIBRE DE VERDAD?".
+Casa: Matías: "Acepto, papá. Gracias a los dos." / Jorge: "Ya es libre, mijo. Nadie le debe nada a nadie." Videollamada: Santi: "¿De verdad te quedás, pibe?" / Matías: "Mi casa es mi casa, Santi. Y tú siempre serás mi socio." / Mauro (fuera de cuadro): "Eso es un equipo. Tenés la puerta abierta, pibe." Carolina: "Matías. El Real Andino ya no te pide vivir en Bogotá." / "¿Entonces?" / "Entrenas aquí, en Medellín. Y tu abuela te ve cada domingo."
+Decisión: ¿REAL ANDINO O LA ESCUELITA DEL BARRIO? A) firma con Real Andino  B) abre la escuelita del barrio con Don Hernán.
+Hilos tras el cap 23: contrato argentino CERRADO (libre); padres y deuda CERRADO; Santi/Mauro: despedida amistosa CERRADA; Carolina/Real Andino: oferta en Medellín, se resuelve con la decisión de hoy; abuela: CERRADA (domingos).
+- Cap 24, bosquejo (EPÍLOGO de la temporada 1): A) Real Andino: primer partido con la abuela en la tribuna y Don Hernán de entrenador invitado. B) escuelita del barrio: Matías enseña a los niños de la ladera con Don Hernán; Carolina los visita. Después de ese capítulo, cerrar la serie o abrir temporada 2 con otro hilo (decidir entonces).
+Programado mié 23-dic en Buffer a las 12:15 hora de Bogotá en los tres canales.
+Nota técnica: entorno nuevo; sherpa-onnx 1.12.40, pyworld, tinysoundfont --no-deps; Kokoro (tts-models, GitHub releases) en /home/claude/tts_models; hyperframes via npx skills add heygen-com/hyperframes; Carolina tiene voz "C" en gen.py (HL) y busto con SKIN_C/"long" (ver art_cap23 scene3).
