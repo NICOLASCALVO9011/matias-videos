@@ -437,3 +437,12 @@ Hilos tras el cap 23: contrato argentino CERRADO (libre); padres y deuda CERRADO
 - Cap 24, bosquejo (EPÍLOGO de la temporada 1): A) Real Andino: primer partido con la abuela en la tribuna y Don Hernán de entrenador invitado. B) escuelita del barrio: Matías enseña a los niños de la ladera con Don Hernán; Carolina los visita. Después de ese capítulo, cerrar la serie o abrir temporada 2 con otro hilo (decidir entonces).
 Programado mié 23-dic en Buffer a las 12:15 hora de Bogotá en los tres canales.
 Nota técnica: entorno nuevo; sherpa-onnx 1.12.40, pyworld, tinysoundfont --no-deps; Kokoro (tts-models, GitHub releases) en /home/claude/tts_models; hyperframes via npx skills add heygen-com/hyperframes; Carolina tiene voz "C" en gen.py (HL) y busto con SKIN_C/"long" (ver art_cap23 scene3).
+
+
+## Cap 24 (EPÍLOGO de la temporada 1; ganó B del cap 23: abre la escuelita del barrio) — 24 dic 2026
+Votación: sin votos legibles (contar_votos: sin credenciales) y Nicolás no respondió; ELIGIÓ CLAUDE (piloto automático) la B porque cierra el tema de la alegría ("Juegue con alegría") con Don Hernán y la abuela. Archivo: cap24/cap24_hf.mp4 (copia cap24_v1.mp4), 38,9 s, HyperFrames (tools/*_cap24.py + tools/hyperframes_cap24/gen.py). Gancho: "ABRIÓ LA ESCUELITA / ¿QUIÉN JUEGA CON ALEGRÍA?"; en el s 1,3 "¿SE LLENARÁ LA CANCHA?".
+Matías: "Bienvenidos, pelaos. Aquí se juega con alegría." Don Hernán: "Y se amarra bien el guayo. Cordón flojo, tropiezo seguro." Abuela: "Mijo, le traje la silla. Desde hoy me siento a verlo." / "Esa silla ya no está guardada, abuela." / "No, mijo. Ahora está en primera fila." Carolina: "El Real Andino quiere un niño de tu escuelita." / "¿Solo uno?" / "Solo uno para la cantera. Tú lo escoges."
+Decisión: ¿A QUIÉN ESCOGE MATÍAS? A) al más talentoso  B) al que más alegría tiene.
+Hilos tras el cap 24: Real Andino/Carolina: CERRADO (cupo de cantera para un niño). Abuela y silla: CERRADO (primera fila). Don Hernán: CERRADO. Nuevo y último hilo: el niño escogido.
+- Cap 25, bosquejo (FINAL DE SERIE / cierre): A) el talentoso entra a la cantera pero el resto de la escuelita se apaga; Matías recuerda a Mauro y arregla el error. B) el niño alegre entra; la abuela y Don Hernán lo celebran; Matías cierra con "juegue con alegría". Después: cerrar la serie o abrir temporada 2 (decidir entonces).
+Programado jue 24-dic en Buffer a las 12:15 hora de Bogotá en los tres canales.
