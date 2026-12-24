@@ -446,3 +446,7 @@ Decisión: ¿A QUIÉN ESCOGE MATÍAS? A) al más talentoso  B) al que más alegr
 Hilos tras el cap 24: Real Andino/Carolina: CERRADO (cupo de cantera para un niño). Abuela y silla: CERRADO (primera fila). Don Hernán: CERRADO. Nuevo y último hilo: el niño escogido.
 - Cap 25, bosquejo (FINAL DE SERIE / cierre): A) el talentoso entra a la cantera pero el resto de la escuelita se apaga; Matías recuerda a Mauro y arregla el error. B) el niño alegre entra; la abuela y Don Hernán lo celebran; Matías cierra con "juegue con alegría". Después: cerrar la serie o abrir temporada 2 (decidir entonces).
 Programado jue 24-dic en Buffer a las 12:15 hora de Bogotá en los tres canales.
+
+
+## Promo 24-dic (ángulo e: agradecer los comentarios y pedir más)
+Archivo: promo/promo_2026-12-24.mp4 (14,4 s) + promo/promo_2026-12-24.png. Gancho amarillo "GRACIAS POR SUS COMENTARIOS", botones SÍGUEME y COMENTA A o B. Voz: "¡Gracias por tantos comentarios, los leo todos! / Sígueme, que ya viene el final de mi historia. / Y comenta A o B: ¿escojo al más talentoso o al más alegre?" Programado jue 24-dic 10:30 Bogotá SOLO en IG (reel) y TikTok (regla del 21-dic: nunca YouTube). Próximo ángulo en la rotación: (a) votación abierta del último capítulo.
