@@ -467,3 +467,12 @@ Decisión: ¿DEFIENDE LA CANCHA O ACEPTA LA NUEVA? A) defiende la cancha (el bar
 Hilos tras el cap 26: sueño de Matías (cap 25): resuelto en B (profe). NUEVO hilo único: la cancha de la ladera será demolida el lunes. Resto de hilos de la temporada 1: cerrados.
 - Cap 27, bosquejo (CIERRE DE TEMPORADA 2, ritmo corto): A) el barrio entero (niños, Don Hernán, abuela, Samuel y la cantera) planta cara a las máquinas con un partido; la alcaldía cede y la cancha se salva. B) acepta la cancha nueva; la ladera queda lejos, pero Matías la lleva a los niños en bus y deja un mural en la vieja cancha. Después: cerrar la serie.
 Programado sáb 26-dic en Buffer a las 12:15 hora de Bogotá en los tres canales.
+
+
+## Cap 27 (CIERRE DE LA TEMPORADA 2; ganó A del cap 26: defiende la cancha) — 27 dic 2026
+Votación: sin votos legibles (contar_votos: sin credenciales) y Nicolás no respondió; ELIGIÓ CLAUDE (piloto automático) la A porque cierra el único hilo de la temporada 2 con todo el barrio unido. Archivo: cap27/cap27_hf.mp4 (copia cap27_v1.mp4), 40,1 s, HyperFrames (tools/*_cap27.py + tools/hyperframes_cap27/gen.py). Gancho: "DEFIENDE LA CANCHA / ¿LAS PARARÁN LAS MÁQUINAS?"; en el s 1,3 "¿GANARÁ EL BARRIO?".
+Matías: "Pelaos, la cancha no se toca. Hoy jugamos por ella." Niño: "¡Profe, ya se ven las máquinas!" Don Hernán: "Mijo, ahí vienen las máquinas." / Matías: "Que nos vean jugar. Un partido por la cancha." / "Todo el barrio está en las gradas." Carolina: "El partido salió por televisión. Todo el país vio la cancha." / "¿Y las máquinas?" / "Se devolvieron. La cancha se queda." Abuela: "Mijo, esta cancha ya es de todos. Póngale nombre."
+Decisión: ¿CÓMO SE LLAMARÁ LA CANCHA? A) Cancha Eulalia (la abuela)  B) Cancha de la Alegría.
+Hilos tras el cap 27: demolición de la cancha: CERRADO (se salva). Temporada 2: CERRADA. Único detalle pendiente: el nombre de la cancha (decisión de hoy).
+- Cap 28, bosquejo (EPÍLOGO FINAL, último capítulo): inauguración de la cancha con el nombre ganador; la abuela corta la cinta, Don Hernán, Carolina, Samuel y Santi (por videollamada) presentes; Matías cierra la serie con "juegue con alegría". Cerrar la serie tras ese capítulo (sin decisión larga, solo mensaje final).
+Nota técnica: entorno nuevo; pip sherpa-onnx==1.12.40 pyworld y tinysoundfont --no-deps; Kokoro de GitHub releases a /home/claude/tts_models; ln -s tools /home/claude/matias_tools; HyperFrames con npx skills add heygen-com/hyperframes en /home/claude/hf_try; render -w 2 ~2,5 min.
