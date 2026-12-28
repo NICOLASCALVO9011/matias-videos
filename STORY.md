@@ -476,3 +476,13 @@ Decisión: ¿CÓMO SE LLAMARÁ LA CANCHA? A) Cancha Eulalia (la abuela)  B) Canc
 Hilos tras el cap 27: demolición de la cancha: CERRADO (se salva). Temporada 2: CERRADA. Único detalle pendiente: el nombre de la cancha (decisión de hoy).
 - Cap 28, bosquejo (EPÍLOGO FINAL, último capítulo): inauguración de la cancha con el nombre ganador; la abuela corta la cinta, Don Hernán, Carolina, Samuel y Santi (por videollamada) presentes; Matías cierra la serie con "juegue con alegría". Cerrar la serie tras ese capítulo (sin decisión larga, solo mensaje final).
 Nota técnica: entorno nuevo; pip sherpa-onnx==1.12.40 pyworld y tinysoundfont --no-deps; Kokoro de GitHub releases a /home/claude/tts_models; ln -s tools /home/claude/matias_tools; HyperFrames con npx skills add heygen-com/hyperframes en /home/claude/hf_try; render -w 2 ~2,5 min.
+
+
+## Cap 28 (EPÍLOGO FINAL; ganó A del cap 27: Cancha Eulalia) — 28 dic 2026
+Votación: sin votos legibles (contar_votos: sin credenciales) y Nicolás no respondió; ELIGIÓ CLAUDE (piloto automático) la A (Cancha Eulalia) por ser el cierre más emotivo, con la abuela. Archivo: cap28/cap28_hf.mp4 (copia cap28_v1.mp4), 42,3 s, HyperFrames (tools/*_cap28.py + tools/hyperframes_cap28/gen.py). Gancho: "LA CANCHA YA TIENE NOMBRE / ¿ÚLTIMO CAPÍTULO?"; en el s 1,3 "¿LLORARÁ LA ABUELA?".
+Matías: "Pelaos, hoy inauguramos la Cancha Eulalia." / Don Hernán: "Que suene el pito. ¡A jugar!" / Santi (videollamada): "El año que viene, socio. Te lo prometo." / Abuela: "Mijo, una cancha con mi nombre. Qué orgullo." / Matías: "Juegue con alegría, abuela. Gracias por todo."
+Decisión final: ¿QUIERES UNA TEMPORADA 3? A) que siga la historia  B) así está perfecto (cerrar la serie).
+Hilos tras el cap 28: TODOS CERRADOS. Nombre de la cancha: cerrado. Único hilo abierto: temporada 3 (según el voto; semilla: Santi viene el año que viene a jugar a la ladera, torneo anual con el Real Andino).
+- Cap 29, bosquejo (solo si gana A): temporada 3, capítulo 1: llega Santi a la ladera; torneo de barrios. Si gana B: serie cerrada; publicar agradecimiento final.
+Nota técnica: entorno nuevo; pip sherpa-onnx==1.12.40 pyworld, tinysoundfont --no-deps; Kokoro a /home/claude/tts_models; ln -s tools /home/claude/matias_tools; hyperframes vía npx skills add heygen-com/hyperframes en /home/claude/hf_try (v0.10.80); render -w 2 ~2,7 min.
+Programado lun 28-dic en Buffer a las 12:15 hora de Bogotá en los tres canales.
