@@ -486,3 +486,12 @@ Hilos tras el cap 28: TODOS CERRADOS. Nombre de la cancha: cerrado. Único hilo 
 - Cap 29, bosquejo (solo si gana A): temporada 3, capítulo 1: llega Santi a la ladera; torneo de barrios. Si gana B: serie cerrada; publicar agradecimiento final.
 Nota técnica: entorno nuevo; pip sherpa-onnx==1.12.40 pyworld, tinysoundfont --no-deps; Kokoro a /home/claude/tts_models; ln -s tools /home/claude/matias_tools; hyperframes vía npx skills add heygen-com/hyperframes en /home/claude/hf_try (v0.10.80); render -w 2 ~2,7 min.
 Programado lun 28-dic en Buffer a las 12:15 hora de Bogotá en los tres canales.
+
+
+## Cap 29 (TEMPORADA 3, cap 1; ganó A del cap 28: que siga la historia) — 29 dic 2026
+Votación: sin votos legibles (contar_votos: sin credenciales) y Nicolás no respondió; ELIGIÓ CLAUDE (piloto automático) la A para abrir la temporada 3, corta (2 capítulos). Archivo: cap29/cap29_hf.mp4 (copia cap29_v1.mp4), 39,5 s, HyperFrames (tools/*_cap29.py + tools/hyperframes_cap29/gen.py). Gancho: "LLEGÓ SANTI A LA LADERA / ¿QUIÉN ES EL RIVAL?"; en el s 1,3 "¿QUIÉN GANA EL TORNEO?".
+Santi: "¡Llegué, socio! Cumplí mi promesa." / Matías: "¡Santi! Bienvenido a la Cancha Eulalia." Don Hernán: "Mijo, empieza el torneo de barrios." / "¿Y quién es el rival más duro?" / "El Real Andino. Y trae una estrella." Carolina: "La estrella del Real Andino es Samuel." / "¿Mi Samuel?" / "Sí. Y el sábado juega contra ustedes." Samuel: "Profe, no sé con quién jugar." / Matías: "Samuel, esta decisión es tuya."
+Decisión: ¿CON QUIÉN JUEGA SAMUEL? A) con el Real Andino  B) con la ladera.
+Hilos tras el cap 29: Santi llegó: CERRADO (promesa cumplida). NUEVO hilo único: el torneo de barrios y Samuel dividido entre Real Andino y ladera.
+- Cap 30, bosquejo (CIERRE DE TEMPORADA 3 y FIN DE SERIE): A) Samuel juega con el Real Andino: final contra la ladera, Matías y Santi lo felicitan; gana el mejor juego y todos abrazan a Samuel. B) Samuel juega con la ladera: junto a Santi ganan el torneo; Carolina acepta que la cantera juegue los sábados en la ladera. Cierre con "juegue con alegría" y agradecimiento final.
+Nota técnica: entorno nuevo; pip sherpa-onnx==1.12.40 pyworld, tinysoundfont --no-deps; Kokoro (tts-models) a /home/claude/tts_models; ln -s tools /home/claude/matias_tools; hyperframes con npx skills add heygen-com/hyperframes en /home/claude/hf_try (v0.10.81); render -w 2 ~2 min.
