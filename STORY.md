@@ -495,3 +495,7 @@ Decisión: ¿CON QUIÉN JUEGA SAMUEL? A) con el Real Andino  B) con la ladera.
 Hilos tras el cap 29: Santi llegó: CERRADO (promesa cumplida). NUEVO hilo único: el torneo de barrios y Samuel dividido entre Real Andino y ladera.
 - Cap 30, bosquejo (CIERRE DE TEMPORADA 3 y FIN DE SERIE): A) Samuel juega con el Real Andino: final contra la ladera, Matías y Santi lo felicitan; gana el mejor juego y todos abrazan a Samuel. B) Samuel juega con la ladera: junto a Santi ganan el torneo; Carolina acepta que la cantera juegue los sábados en la ladera. Cierre con "juegue con alegría" y agradecimiento final.
 Nota técnica: entorno nuevo; pip sherpa-onnx==1.12.40 pyworld, tinysoundfont --no-deps; Kokoro (tts-models) a /home/claude/tts_models; ln -s tools /home/claude/matias_tools; hyperframes con npx skills add heygen-com/hyperframes en /home/claude/hf_try (v0.10.81); render -w 2 ~2 min.
+
+
+## Promo 29-dic (ángulo a: votación abierta / recordar la decisión actual)
+Archivo: promo/promo_2026-12-29.mp4 (14,0 s) + promo/promo_2026-12-29.png. Gancho amarillo "HOY LLEGA SANTI A LA LADERA", botones SÍGUEME y COMENTA A o B. Voz: "¡Hoy a las doce y cuarto llega Santi a la ladera! / Sígueme, que la votación se abre hoy. / Comenta A o B: ¿Samuel juega con el Real Andino o con la ladera?" Programado mar 29-dic 10:30 Bogotá SOLO en IG (reel) y TikTok. Próximo ángulo en la rotación: (b) qué opción ganó y que Matías decidió.

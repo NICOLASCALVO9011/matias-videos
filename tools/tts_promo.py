@@ -37,9 +37,9 @@ VOICES = {
 CHILD = {"M": (1.75, 1.22), "S": (1.5, 1.14)}
 
 LINES = [
-    ("p1_m", 1, "¡Gracias por tantos comentarios, los leo todos!", "¡Gracias por tantos comentarios, los leo todos!", "M"),
-    ("p2_m", 1, "Sígueme, que ya viene el final de mi historia.", "Sígueme, que ya viene el final de mi historia.", "M"),
-    ("p3_m", 1, "Y comenta A o B: ¿escojo al más talentoso o al más alegre?", "Y comenta A o B: ¿escojo al más talentoso o al más alegre?", "M"),
+    ("p1_m", 1, "¡Hoy a las doce y cuarto llega Santi a la ladera!", "¡Hoy a las doce y cuarto llega Santi a la ladera!", "M"),
+    ("p2_m", 1, "Sígueme, que la votación se abre hoy.", "Sígueme, que la votación se abre hoy.", "M"),
+    ("p3_m", 1, "Comenta A o B: ¿Samuel juega con el Real Andino o con la ladera?", "Comenta A o B: ¿Samuel juega con el Real Andino o con la ladera?", "M"),
 ]
 START = {1: 0.1}
 TAIL = {1: 4.8}
