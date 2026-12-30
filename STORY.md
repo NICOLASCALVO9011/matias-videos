@@ -499,3 +499,13 @@ Nota técnica: entorno nuevo; pip sherpa-onnx==1.12.40 pyworld, tinysoundfont --
 
 ## Promo 29-dic (ángulo a: votación abierta / recordar la decisión actual)
 Archivo: promo/promo_2026-12-29.mp4 (14,0 s) + promo/promo_2026-12-29.png. Gancho amarillo "HOY LLEGA SANTI A LA LADERA", botones SÍGUEME y COMENTA A o B. Voz: "¡Hoy a las doce y cuarto llega Santi a la ladera! / Sígueme, que la votación se abre hoy. / Comenta A o B: ¿Samuel juega con el Real Andino o con la ladera?" Programado mar 29-dic 10:30 Bogotá SOLO en IG (reel) y TikTok. Próximo ángulo en la rotación: (b) qué opción ganó y que Matías decidió.
+
+
+## Cap 30 (CIERRE DE LA TEMPORADA 3; ganó B del cap 29: Samuel juega con la ladera) — 30 dic 2026
+Votación: sin votos legibles (contar_votos: sin credenciales) y Nicolás no respondió; ELIGIÓ CLAUDE (piloto automático) la B porque cierra la temporada con el barrio unido. Archivo: cap30/cap30_hf.mp4 (copia cap30_v1.mp4), 39,9 s, HyperFrames (tools/*_cap30.py + tools/hyperframes_cap30/gen.py). Gancho: "SAMUEL JUEGA CON LA LADERA / ¿GANARÁ LA FINAL?"; en el s 1,3 "¿QUIÉN GANA LA FINAL?".
+Samuel: "¡Profe, yo juego con la ladera!" / Matías: "¡Bienvenido al equipo, Samuel!" Don Hernán: "Mijo, empieza la final del torneo." / "Contra el Real Andino. Todo el barrio mira." Santi: "¡Pásala, socio! ¡Samuel está solo!" / Matías: "¡Toma, Samuel! ¡Es tuya!" / Santi: "¡Golazo de Samuel! ¡Ganó la ladera!" Carolina: "Gran final, Matías. Los sábados, la cantera juega en la ladera." / Matías: "Gracias, seño. Juegue con alegría."
+Decisión: ¿QUIERES UNA TEMPORADA 4? A) que siga la historia  B) así está perfecto (cerrar la serie).
+Hilos tras el cap 30: torneo de barrios: CERRADO (gana la ladera). Samuel dividido: CERRADO. Cantera los sábados en la ladera: CERRADO. Único hilo abierto: temporada 4 (según el voto).
+- Cap 31, bosquejo (solo si gana A): temporada 4, capítulo 1, conflicto nuevo y corto (2 capítulos). Si gana B: serie cerrada; publicar agradecimiento final.
+Nota técnica: entorno nuevo; pip sherpa-onnx==1.12.40 pyworld, tinysoundfont --no-deps; Kokoro (tts-models) a /home/claude/tts_models; ln -s matias-videos/tools /home/claude/matias_tools; hyperframes con npx skills add heygen-com/hyperframes en /home/claude/hf_try (v0.10.82); render -w 2 ~2 min.
+Programado mié 30-dic en Buffer a las 12:15 hora de Bogotá en los tres canales.
