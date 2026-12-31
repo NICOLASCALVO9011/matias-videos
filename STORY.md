@@ -509,3 +509,13 @@ Hilos tras el cap 30: torneo de barrios: CERRADO (gana la ladera). Samuel dividi
 - Cap 31, bosquejo (solo si gana A): temporada 4, capítulo 1, conflicto nuevo y corto (2 capítulos). Si gana B: serie cerrada; publicar agradecimiento final.
 Nota técnica: entorno nuevo; pip sherpa-onnx==1.12.40 pyworld, tinysoundfont --no-deps; Kokoro (tts-models) a /home/claude/tts_models; ln -s matias-videos/tools /home/claude/matias_tools; hyperframes con npx skills add heygen-com/hyperframes en /home/claude/hf_try (v0.10.82); render -w 2 ~2 min.
 Programado mié 30-dic en Buffer a las 12:15 hora de Bogotá en los tres canales.
+
+
+## Cap 31 (TEMPORADA 4, cap 1; ganó A del cap 30: que siga la historia) — 31 dic 2026
+Votación: sin votos legibles (contar_votos: sin credenciales) y Nicolás no respondió; ELIGIÓ CLAUDE (piloto automático) la A para abrir la temporada 4, corta (2 capítulos). Archivo: cap31/cap31_hf.mp4 (copia cap31_v1.mp4), 40,7 s, HyperFrames (tools/*_cap31.py + tools/hyperframes_cap31/gen.py). Gancho: "CARTA DESDE CARTAGENA / ¿VAN AL TORNEO?"; en el s 1,3 "¿QUÉ DICE LA CARTA?".
+Samuel: "¡Profe, llegó una carta de Cartagena!" / Don Hernán: "Mijo, es el Torneo Nacional de Laderas." / "Mañana a las seis cierran las inscripciones. Y nos falta un jugador." Santi: "Conozco a dos que nos salvan: Tomás, un zurdo goleador, y Valentina, una portera de hierro." (Tomás y Valentina son NUEVOS, aún sin aparecer en pantalla.) Carolina: "El campeón entrena con el Real Andino. No te equivoques." / Matías: "Solo cabe uno."
+Decisión: ¿A QUIÉN LLAMA PRIMERO? A) a Tomás, el goleador  B) a Valentina, la portera.
+Hilos tras el cap 31: NUEVO hilo único: completar el equipo para el Torneo Nacional de Laderas (inscripción mañana a las 6; el campeón entrena con el Real Andino). Resto de hilos: cerrados.
+- Cap 32, bosquejo (CIERRE DE TEMPORADA 4 y FIN DE SERIE): A) Tomás llega, no pasa el balón; Matías le enseña a pasar y la ladera gana en Cartagena con un gol en equipo. B) Valentina llega y ataja todo; la ladera gana en penales. Cierre con "juegue con alegría" y agradecimiento final.
+Nota técnica: entorno nuevo; pip sherpa-onnx==1.12.40 pyworld, tinysoundfont --no-deps; Kokoro a /home/claude/tts_models; ln -s matias-videos/tools /home/claude/matias_tools; hyperframes_skeleton + npx hyperframes init hf31; render -w 2 ~1 min. Gancho de 2 líneas: máx. ~22 caracteres por línea a 52 px para que no se corte.
+Programado jue 31-dic en Buffer a las 12:15 hora de Bogotá en los tres canales.
